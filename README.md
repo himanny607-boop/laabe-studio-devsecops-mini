@@ -1,30 +1,85 @@
-# Laabe Studio — DevSecOps Mini CLI Suite (MIT Open Source)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.0.0-complete`)
 
-Seven single-file, zero-dependency, 100% offline **Python 3.11+ DevSecOps & FinOps security scanners** released under the **MIT License** by **Laabe Studio** (QuanTong Master Inc).
+**52 free, MIT-licensed open-source developer & security utilities** (**51 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-- **Official Website & 284 Free Offline Web Tools**: https://laabe-studio.pages.dev/
-- **Full 129 Zero-Dep Pro CLI Suite (Enterprise Rulesets, SARIF/CI Gates & Remediation)**: https://laabe-studio.pages.dev/
-- **Release Bundles (`v1.0.0-wave61`)**: Download individual deterministic `.zip` archives on the [Releases](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v1.0.0-wave61) page.
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **1,769 passing offline unit tests** across 49 test suites.
 
 ---
 
-## Included Open-Source CLI Tools (Product 52 – Product 58)
+## Laabe Studio Open-Source & Enterprise Ecosystem
 
-| # | Tool | Directory | Entry Script | Rules | Domain & Offline Scope |
+- **Official Website & Enterprise Pro CLI Suite (129+ Zero-Dep Pro CLIs with SARIF 2.1.0, CI Gates & Remediation)**: https://laabe-studio.pages.dev/
+- **284+ Free Offline Browser DevTools (GitHub Pages Mirror)**: https://himanny607-boop.github.io/laabe-studio-site/
+- **Cyber-Noir Interactive Arcade (HTML5 Canvas Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
+- **KDP Technical Book Companion Code Labs (12 Hardcore DevSecOps Books)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
+- **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.0.0-complete`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.0.0-complete) — 45 newly published deterministic `.zip` archives (`Product07`–`Product10`, `Product12`–`Product51`, `Product59`)
+  - [`v1.0.0-wave61`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v1.0.0-wave61) — Wave 61 deterministic `.zip` archives (`Product52`–`Product58`)
+
+---
+
+## Complete Catalog of All 52 Free MIT Tools
+
+| # | Tool | Directory | Entry Script | Tests | Domain & Offline Scope |
 |---|---|---|---|---|---|
-| 52 | **PostgresRLS Mini** | [`tools/product52-postgres-rls-mini`](./tools/product52-postgres-rls-mini) | `postgres_rls_mini.py` | `PGRM001`–`PGRM008` | PostgreSQL multi-tenant Row Level Security (RLS), PII column checks & `pg_hba.conf` hardening |
-| 53 | **CloudflareWAF Mini** | [`tools/product53-cloudflare-waf-mini`](./tools/product53-cloudflare-waf-mini) | `cloudflare_waf_mini.py` | `CFZM001`–`CFZM008` | Cloudflare WAF rules, Zero Trust Access policies & `cloudflared` tunnel TLS configs |
-| 54 | **GitLabArgoCD Mini** | [`tools/product54-gitlab-argocd-mini`](./tools/product54-gitlab-argocd-mini) | `gitlab_argocd_mini.py` | `GLGM001`–`GLGM008` | GitLab CI pipelines, ArgoCD manifests & Helm deployment supply-chain checks |
-| 55 | **CloudFinOps Mini** | [`tools/product55-cloud-finops-mini`](./tools/product55-cloud-finops-mini) | `cloud_finops_mini.py` | `FINM001`–`FINM008` | Multi-cloud Terraform (AWS/GCP/Azure) & Kubernetes cost-waste auditing |
-| 56 | **VaultHCL Mini** | [`tools/product56-vault-hcl-mini`](./tools/product56-vault-hcl-mini) | `vault_hcl_mini.py` | `VLTM001`–`VLTM008` | HashiCorp Vault `config.hcl`, ACL policies, PKI roles & K8s Vault Agent Injector |
-| 57 | **CiliumEBPF Mini** | [`tools/product57-cilium-ebpf-mini`](./tools/product57-cilium-ebpf-mini) | `cilium_ebpf_mini.py` | `EBPM001`–`EBPM008` | Cilium eBPF NetworkPolicies, Falco rules & Tetragon `TracingPolicy` egress blast radius |
-| 58 | **PostQuantumCBOM Mini** | [`tools/product58-post-quantum-cbom-mini`](./tools/product58-post-quantum-cbom-mini) | `pqc_cbom_mini.py` | `PQCM001`–`PQCM008` | Post-Quantum Cryptography (PQC), TLS 1.3 hybrid KEM readiness & HNDL exposure |
+| 07 | **Local AI Quickstart Pack** | [`tools/product07-local-ai-quickstart-pack`](./tools/product07-local-ai-quickstart-pack) | Guide / Pack | CLI / Kit | Local AI hardware sizing cheatsheet (Apple Silicon/Ollama), solopreneur prompts & 7-day launch checklist |
+| 08 | **LocalDoc Mini** | [`tools/product08-localdoc-mini`](./tools/product08-localdoc-mini) | `LocalDoc_Mini_Diagnostic.py` | CLI / Kit | Local Ollama / Docker bridge diagnostic (`11434`) & offline document search starter |
+| 09 | **ShipCLI Preflight Mini** | [`tools/product09-shipcli-preflight-mini`](./tools/product09-shipcli-preflight-mini) | `shipcli_preflight_mini.py` | CLI / Kit | Zero-dependency repository preflight & release hygiene checker |
+| 10 | **AgentGuard Mini** | [`tools/product10-agentguard-mini`](./tools/product10-agentguard-mini) | `agentguard_mini.py` | 8 PASS | 15-rule offline PII, secret key & prompt-injection scanner for AI agents |
+| 12 | **SubStudio Mini** | [`tools/product12-substudio-mini`](./tools/product12-substudio-mini) | `substudio_mini.py` | 8 PASS | SRT/VTT subtitle cleaner, timestamp validator & YouTube chapter generator |
+| 13 | **PromptBench Mini** | [`tools/product13-promptbench-mini`](./tools/product13-promptbench-mini) | `promptbench_mini.py` | 8 PASS | Offline deterministic LLM prompt benchmark & regression evaluator |
+| 14 | **DocForge Mini** | [`tools/product14-docforge-mini`](./tools/product14-docforge-mini) | `docforge_mini.py` | 10 PASS | EPUB 3.0 `mimetype` / OPF / ZIP preflight & Amazon KDP delivery fee estimator |
+| 15 | **LogPulse Mini** | [`tools/product15-logpulse-mini`](./tools/product15-logpulse-mini) | `logpulse_mini.py` | 14 PASS | High-speed offline log anomaly, latency & error-burst CLI analyzer |
+| 16 | **SchemaDiff Mini** | [`tools/product16-schemadiff-mini`](./tools/product16-schemadiff-mini) | `schemadiff_mini.py` | 16 PASS | JSON / SQL schema breaking-change & drift diff detector |
+| 17 | **ReleaseGate Mini** | [`tools/product17-releasegate-mini`](./tools/product17-releasegate-mini) | `releasegate_mini.py` | 18 PASS | Offline ZIP integrity, SHA-256 manifest & dual-directory mirror verifier |
+| 18 | **SQLiteVault Mini** | [`tools/product18-sqlitevault-mini`](./tools/product18-sqlitevault-mini) | `sqlitevault_mini.py` | 20 PASS | SQLite integrity check, schema/index overview & atomic SHA-256 snapshot tool |
+| 19 | **CostPulse Mini** | [`tools/product19-costpulse-mini`](./tools/product19-costpulse-mini) | `costpulse_mini.py` | 20 PASS | Offline LLM token cost calculator & Cloud API vs local Ollama payback estimator |
+| 20 | **SitePulse Mini** | [`tools/product20-sitepulse-mini`](./tools/product20-sitepulse-mini) | `sitepulse_mini.py` | 22 PASS | Static site SEO, meta tags, broken-link & sitemap preflight auditor |
+| 21 | **EnvGuard Mini** | [`tools/product21-envguard-mini`](./tools/product21-envguard-mini) | `envguard_mini.py` | 20 PASS | Dotenv `.env` diff, secret hygiene & required-key contract checker |
+| 22 | **CronLint Mini** | [`tools/product22-cronlint-mini`](./tools/product22-cronlint-mini) | `cronlint_mini.py` | 20 PASS | Cron expression syntax validator & deterministic next-run schedule forecaster |
+| 23 | **CSVGuard Mini** | [`tools/product23-csvguard-mini`](./tools/product23-csvguard-mini) | `csvguard_mini.py` | 24 PASS | CSV header contract validator, missing-value profiler & duplicate PK detector |
+| 24 | **SQLBench Mini** | [`tools/product24-sqlbench-mini`](./tools/product24-sqlbench-mini) | `sqlbench_mini.py` | 24 PASS | SQLite `EXPLAIN QUERY PLAN` & PRAGMA performance/WAL auditor |
+| 25 | **LicenseAudit Mini** | [`tools/product25-licenseaudit-mini`](./tools/product25-licenseaudit-mini) | `licenseaudit_mini.py` | 24 PASS | OSS dependency license, SPDX & copyleft compliance scanner |
+| 26 | **KubeGuard Mini** | [`tools/product26-kubeguard-mini`](./tools/product26-kubeguard-mini) | `kubeguard_mini.py` | 26 PASS | Kubernetes manifest YAML security, privilege escalation & pod hardening scanner |
+| 27 | **TerraformGuard Mini** | [`tools/product27-terraformguard-mini`](./tools/product27-terraformguard-mini) | `terraformguard_mini.py` | 28 PASS | Terraform HCL security, public exposure & misconfiguration fast scanner |
+| 28 | **JWTGuard Mini** | [`tools/product28-jwtguard-mini`](./tools/product28-jwtguard-mini) | `jwtguard_mini.py` | 28 PASS | Offline JWT / JOSE algorithm confusion (`alg:none`), weak secret & claim auditor |
+| 29 | **CertGuard Mini** | [`tools/product29-certguard-mini`](./tools/product29-certguard-mini) | `certguard_mini.py` | 28 PASS | X.509 PEM TLS certificate expiry, weak key & chain hygiene scanner |
+| 30 | **PasskeyGuard Mini** | [`tools/product30-passkeyguard-mini`](./tools/product30-passkeyguard-mini) | `passkeyguard_mini.py` | 30 PASS | WebAuthn Passkey & CBOR attestation / RP-ID security auditor |
+| 31 | **OAuthGate Mini** | [`tools/product31-oauthgate-mini`](./tools/product31-oauthgate-mini) | `oauthgate_mini.py` | 30 PASS | OAuth 2.1, PKCE, redirect URI & OIDC discovery security scanner |
+| 32 | **ProtoGate Mini** | [`tools/product32-protogate-mini`](./tools/product32-protogate-mini) | `protogate_mini.py` | 30 PASS | Protobuf / gRPC schema wire-safety & breaking-change linter |
+| 33 | **NetPolGuard Mini** | [`tools/product33-netpolguard-mini`](./tools/product33-netpolguard-mini) | `netpolguard_mini.py` | 30 PASS | Kubernetes `NetworkPolicy` default-deny & egress blast-radius scanner |
+| 34 | **SBOMDiff Mini** | [`tools/product34-sbomdiff-mini`](./tools/product34-sbomdiff-mini) | `sbomdiff_mini.py` | 30 PASS | CycloneDX / SPDX SBOM diff, license drift & supply-chain delta scanner |
+| 35 | **MCPShield Mini** | [`tools/product35-mcpshield-mini`](./tools/product35-mcpshield-mini) | `mcpshield_mini.py` | 30 PASS | Model Context Protocol (MCP) tool poisoning & prompt-injection scanner |
+| 36 | **KubeRBAC Mini** | [`tools/product36-kuberbac-mini`](./tools/product36-kuberbac-mini) | `kuberbac_mini.py` | 34 PASS | Kubernetes RBAC wildcard privilege & cluster-admin escalation scanner |
+| 37 | **GitHubActions Mini** | [`tools/product37-github-actions-mini`](./tools/product37-github-actions-mini) | `ghaguard_mini.py` | 35 PASS | GitHub Actions workflow supply-chain, script injection & unpinned action scanner |
+| 38 | **PostgresRLS Guard Mini** | [`tools/product38-postgres-rls-guard-mini`](./tools/product38-postgres-rls-guard-mini) | `pg_rls_mini.py` | 36 PASS | PostgreSQL / Supabase Row Level Security (RLS) policy & migration auditor |
+| 39 | **CloudIAMDrift Mini** | [`tools/product39-cloud-iam-drift-mini`](./tools/product39-cloud-iam-drift-mini) | `iam_drift_mini.py` | 38 PASS | Multi-cloud (AWS / GCP / Azure) IAM wildcard & cross-account drift scanner |
+| 40 | **SOC2Evidence Mini** | [`tools/product40-soc2-evidence-mini`](./tools/product40-soc2-evidence-mini) | `soc2_mini.py` | 40 PASS | SOC 2 Type II evidence chain & repository control readiness scanner |
+| 41 | **SecretVault Mini** | [`tools/product41-secret-vault-mini`](./tools/product41-secret-vault-mini) | `vault_mini.py` | 40 PASS | HashiCorp Vault HCL & AWS KMS key policy least-privilege scanner |
+| 42 | **CloudTrailSIEM Mini** | [`tools/product42-cloudtrail-siem-mini`](./tools/product42-cloudtrail-siem-mini) | `cloudtrail_mini.py` | 42 PASS | AWS CloudTrail JSON threat detection & SIEM detection-as-code scanner |
+| 43 | **K8sAdmission Mini** | [`tools/product43-k8s-admission-mini`](./tools/product43-k8s-admission-mini) | `k8s_admission_mini.py` | 44 PASS | Kubernetes ValidatingWebhook, Kyverno & admission-bypass scanner |
+| 44 | **TerraformDrift Mini** | [`tools/product44-terraform-drift-mini`](./tools/product44-terraform-drift-mini) | `terraform_drift_mini.py` | 48 PASS | Terraform `.tfstate` plaintext secret leak, backend encryption & drift scanner |
+| 45 | **eBPFRuntime Mini** | [`tools/product45-ebpf-runtime-mini`](./tools/product45-ebpf-runtime-mini) | `ebpf_runtime_mini.py` | 48 PASS | Tetragon, Falco & Seccomp eBPF runtime policy security scanner |
+| 46 | **ServiceMeshMTLS Mini** | [`tools/product46-service-mesh-mtls-mini`](./tools/product46-service-mesh-mtls-mini) | `servicemesh_mtls_mini.py` | 52 PASS | Istio, Linkerd & Cilium east-west mTLS & AuthZ policy scanner |
+| 47 | **ContainerImageSBOM Mini** | [`tools/product47-container-image-sbom-mini`](./tools/product47-container-image-sbom-mini) | `container_sbom_mini.py` | 52 PASS | Dockerfile hardening, root-user & container image supply-chain scanner |
+| 48 | **SovereignGDPR Mini** | [`tools/product48-sovereign-gdpr-mini`](./tools/product48-sovereign-gdpr-mini) | `sovereign_gdpr_mini.py` | 54 PASS | EU GDPR data residency, sovereign region & cross-border Terraform scanner |
+| 49 | **TerraformRegistry Mini** | [`tools/product49-terraform-registry-mini`](./tools/product49-terraform-registry-mini) | `terraform_registry_mini.py` | 54 PASS | Terraform registry module/provider pinning & `.terraform.lock.hcl` scanner |
+| 50 | **PostQuantumPQC Mini** | [`tools/product50-post-quantum-pqc-mini`](./tools/product50-post-quantum-pqc-mini) | `pqc_readiness_mini.py` | 54 PASS | Post-Quantum Cryptography (NIST FIPS 203/204/205) & CBOM readiness scanner (50th Edition) |
+| 51 | **KafkaSecurity Mini** | [`tools/product51-kafka-security-mini`](./tools/product51-kafka-security-mini) | `kafka_security_mini.py` | 54 PASS | Apache Kafka & Strimzi plaintext listener, ACL & durability auditor |
+| 52 | **PostgresRLS Mini** | [`tools/product52-postgres-rls-mini`](./tools/product52-postgres-rls-mini) | `postgres_rls_mini.py` | 62 PASS | PostgreSQL multi-tenant RLS, PII column checks & `pg_hba.conf` hardening |
+| 53 | **CloudflareWAF Mini** | [`tools/product53-cloudflare-waf-mini`](./tools/product53-cloudflare-waf-mini) | `cloudflare_waf_mini.py` | 62 PASS | Cloudflare WAF rules, Zero Trust Access policies & `cloudflared` tunnel TLS |
+| 54 | **GitLabArgoCD Mini** | [`tools/product54-gitlab-argocd-mini`](./tools/product54-gitlab-argocd-mini) | `gitlab_argocd_mini.py` | 62 PASS | GitLab CI pipelines, ArgoCD manifests & Helm deployment supply-chain checks |
+| 55 | **CloudFinOps Mini** | [`tools/product55-cloud-finops-mini`](./tools/product55-cloud-finops-mini) | `cloud_finops_mini.py` | 64 PASS | Multi-cloud Terraform (AWS/GCP/Azure) & Kubernetes cost-waste FinOps auditing |
+| 56 | **VaultHCL Mini** | [`tools/product56-vault-hcl-mini`](./tools/product56-vault-hcl-mini) | `vault_hcl_mini.py` | 62 PASS | HashiCorp Vault `config.hcl`, ACL policies, PKI roles & K8s Agent Injector |
+| 57 | **CiliumEBPF Mini** | [`tools/product57-cilium-ebpf-mini`](./tools/product57-cilium-ebpf-mini) | `cilium_ebpf_mini.py` | 62 PASS | Cilium eBPF NetworkPolicies, Falco rules & Tetragon `TracingPolicy` egress audit |
+| 58 | **PostQuantumCBOM Mini** | [`tools/product58-post-quantum-cbom-mini`](./tools/product58-post-quantum-cbom-mini) | `pqc_cbom_mini.py` | 62 PASS | Post-Quantum Cryptography CBOM, TLS 1.3 hybrid KEM readiness & HNDL exposure |
+| 59 | **GitHubSLSA Mini** | [`tools/product59-github-slsa-mini`](./tools/product59-github-slsa-mini) | `github_slsa_mini.py` | 62 PASS | GitHub Actions OIDC, SLSA Level 3 provenance, `dependabot.yml` & runner hardening |
 
 ---
 
 ## Requirements
 
-- **Python 3.11+** (Standard library only — **0 third-party packages**, **0 network calls**, **100% air-gapped ready**)
+- **Python 3.11+** (Standard library only — **0 third-party packages**, **0 network calls**, **0 `.pyc` artifacts** when run with `python3 -B`)
 
 ## Quick Start
 
@@ -33,49 +88,48 @@ git clone https://github.com/himanny607-boop/laabe-studio-devsecops-mini.git
 cd laabe-studio-devsecops-mini
 ```
 
-Run any scanner directly with `python3 -B` (zero `.pyc` bytecode artifacts):
+Run any scanner directly with `PYTHONDONTWRITEBYTECODE=1 python3 -B`:
 
 ```bash
-# Example 1: PostgreSQL RLS & pg_hba.conf
-PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product52-postgres-rls-mini/postgres_rls_mini.py --list-rules
-PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product52-postgres-rls-mini/postgres_rls_mini.py tools/product52-postgres-rls-mini/sample_vulnerable_schema.sql
+# Example 1: GitHub Actions OIDC & SLSA Level 3 Supply-Chain Scanner (Product 59)
+PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product59-github-slsa-mini/github_slsa_mini.py --list-rules
 
-# Example 2: Cloudflare WAF & Tunnel
-PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product53-cloudflare-waf-mini/cloudflare_waf_mini.py --list-rules
+# Example 2: Post-Quantum Cryptography CBOM & TLS 1.3 Hybrid KEM (Product 58)
+PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product58-post-quantum-cbom-mini/pqc_cbom_mini.py --list-rules
 
-# Example 3: GitLab CI & ArgoCD
-PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product54-gitlab-argocd-mini/gitlab_argocd_mini.py --list-rules
-
-# Example 4: Cloud FinOps & Kubernetes Cost Waste
-PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_finops_mini.py --list-rules
-
-# Example 5: HashiCorp Vault HCL & PKI
-PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product56-vault-hcl-mini/vault_hcl_mini.py --list-rules
-
-# Example 6: Cilium eBPF, Falco & Tetragon
+# Example 3: Cilium eBPF, Falco & Tetragon Runtime Security (Product 57)
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product57-cilium-ebpf-mini/cilium_ebpf_mini.py --list-rules
 
-# Example 7: Post-Quantum CBOM & TLS 1.3 Hybrid KEM
-PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product58-post-quantum-cbom-mini/pqc_cbom_mini.py --list-rules
+# Example 4: HashiCorp Vault HCL & PKI Auditing (Product 56)
+PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product56-vault-hcl-mini/vault_hcl_mini.py --list-rules
+
+# Example 5: Multi-Cloud FinOps & Kubernetes Cost Waste (Product 55)
+PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_finops_mini.py --list-rules
+
+# Example 6: MCP Agent Tool Poisoning Scanner (Product 35)
+PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running the Built-In Test Suites
-
-Every tool ships with a standalone `unittest` suite covering vulnerable and hardened fixtures:
+## Running All Built-In Unit Test Suites (1,769 Tests)
 
 ```bash
 for d in tools/*; do
-  echo "=== Testing $d ==="
-  (cd "$d" && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -p "test_*.py")
+  if find "$d" -maxdepth 2 -name "test_*.py" | grep -q .; then
+    echo "=== Testing $d ==="
+    (cd "$d" && PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover -s . -p "test_*.py")
+  fi
 done
 ```
 
-## Upgrade to Laabe Studio Pro (129 Zero-Dep CLI Toolkits)
+## Upgrade to Laabe Studio Enterprise Pro Suite
 
-Need expanded 25–40+ enterprise rule packs, SARIF 2.1.0 GitHub Code Scanning output, CI policy gates, compliance mappings (SOC 2 / ISO 27001 / NIST PQC), and automated remediation playbooks?
+Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Code Scanning** integration, multi-repo CI/CD policy gates, compliance crosswalks (**SOC 2 / ISO 27001 / EU GDPR / NIST PQC FIPS 203–205 / SLSA v1.0**), and automated remediation playbooks?
 
-- Explore the full **129 Zero-Dep Pro CLI Suite** and **284 Free Offline Web Tools** at **https://laabe-studio.pages.dev/**.
+- Explore the full **129+ Zero-Dep Enterprise Pro CLI Suite** at **https://laabe-studio.pages.dev/**
+- Try **284+ Free Offline Web Utilities** at **https://himanny607-boop.github.io/laabe-studio-site/**
+- Practice with our **12 KDP Technical Book Code Labs** at **https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs**
 
 ## License
 
-Licensed under the [MIT License](./LICENSE). Copyright © QuanTong Master Inc (Laabe Studio).
+All 52 utilities in this repository are released under the [MIT License](./LICENSE).
+Copyright © QuanTong Master Inc (Laabe Studio).

@@ -1,0 +1,43 @@
+# Sample multi-document Kubernetes manifest for testing KubeGuard Mini
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: demo-api
+  namespace: staging
+spec:
+  replicas: 1
+  template:
+    spec:
+      hostNetwork: true
+      volumes:
+        - name: host-logs
+          hostPath:
+            path: /var/log
+      containers:
+        - name: api
+          image: acme/demo-api:latest
+          securityContext:
+            privileged: true
+            runAsUser: 0
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: demo-wildcard-role
+rules:
+  - apiGroups: ["*"]
+    resources: ["*"]
+    verbs: ["*"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: demo-cluster-admin
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: cluster-admin
+subjects:
+  - kind: ServiceAccount
+    name: default
+    namespace: staging

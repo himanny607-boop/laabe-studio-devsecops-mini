@@ -1,0 +1,49 @@
+{
+  "artifacts": [
+    {
+      "RoleName": "LegacyOpsRole",
+      "AccountId": "111122223333",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Sid": "CrossAccountNoExtId",
+            "Effect": "Allow",
+            "Principal": {"AWS": "arn:aws:iam::999988887777:root"},
+            "Action": "sts:AssumeRole"
+          },
+          {
+            "Sid": "PublicTrust",
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      },
+      "InlinePolicies": [
+        {
+          "PolicyName": "OverprivilegedOps",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {"Sid": "FullAdmin", "Effect": "Allow", "Action": "*", "Resource": "*"},
+              {"Sid": "PassRoleEsc", "Effect": "Allow", "Action": ["iam:PassRole", "kms:Decrypt"], "Resource": "*"}
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "project": "demo-prod-gcp",
+      "bindings": [
+        {"role": "roles/storage.objectViewer", "members": ["allUsers"]},
+        {"role": "roles/owner", "members": ["user:dev@example.com"]}
+      ]
+    },
+    {
+      "Name": "OverbroadAzureCustomRole",
+      "Actions": ["*"],
+      "AssignableScopes": ["/subscriptions/sub-demo-01"]
+    }
+  ]
+}

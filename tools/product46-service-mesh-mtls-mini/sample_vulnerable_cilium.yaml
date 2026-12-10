@@ -1,0 +1,15 @@
+apiVersion: cilium.io/v2
+kind: CiliumNetworkPolicy
+metadata:
+  name: open-cnp
+  namespace: checkout
+spec:
+  endpointSelector:
+    matchLabels:
+      app: checkout
+  ingress:
+    - fromEntities: ["world"]
+      fromCIDR: ["0.0.0.0/0"]
+  egress:
+    - toEntities: ["world"]
+      toCIDR: ["0.0.0.0/0"]

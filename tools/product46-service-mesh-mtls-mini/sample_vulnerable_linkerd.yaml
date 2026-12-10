@@ -1,0 +1,19 @@
+apiVersion: policy.linkerd.io/v1beta3
+kind: Server
+metadata:
+  name: billing-srv
+  namespace: billing
+spec:
+  port: 8080
+  accessPolicy: all-unauthenticated
+---
+apiVersion: policy.linkerd.io/v1beta1
+kind: ServerAuthorization
+metadata:
+  name: billing-sauth
+  namespace: billing
+spec:
+  client:
+    unauthenticated: true
+    meshTLS:
+      identities: ["*"]

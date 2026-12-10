@@ -1,0 +1,27 @@
+apiVersion: kyverno.io/v1
+kind: ClusterPolicy
+metadata:
+  name: hardened-demo-kyverno
+spec:
+  validationFailureAction: Enforce
+  failurePolicy: Fail
+  rules:
+    - name: check-signed-images
+      match:
+        any:
+          - resources:
+              kinds: ["Pod"]
+      exclude:
+        any:
+          - resources:
+              namespaces: ["kube-system"]
+      verifyImages:
+        - imageReferences: ["ghcr.io/acme/*"]
+          verifyDigest: true
+          mutateDigest: true
+      validate:
+        message: "Must run as non-root"
+        pattern:
+          spec:
+            securityContext:
+              runAsNonRoot: true

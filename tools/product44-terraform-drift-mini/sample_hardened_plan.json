@@ -1,0 +1,11 @@
+{
+  "format_version": "1.2",
+  "resource_drift": [],
+  "resource_changes": [
+    {
+      "address": "aws_cloudwatch_log_group.app",
+      "type": "aws_cloudwatch_log_group",
+      "change": {"actions": ["update"]}
+    }
+  ]
+}

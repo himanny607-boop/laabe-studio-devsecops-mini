@@ -1,0 +1,23 @@
+Laabe Studio Free Personal & Commercial Software License — LogPulse Mini (SKU: Product15)
+Copyright (c) 2026 QuanTong Master Inc (Brand: Laabe Studio)
+Website: https://laabe-studio.pages.dev/ | Tools: https://laabe-studio.pages.dev/tools/
+Support: quantong100001@gmail.com
+
+GRANT OF LICENSE
+LogPulse Mini is provided free ($0+ Pay What You Want) for personal and commercial use:
+
+1. Permitted Use:
+   - You may use, copy, and modify LogPulse Mini internally across unlimited servers,
+     local workstations, and CI jobs for offline Nginx and JSONL log health checks.
+
+2. Restrictions:
+   - You may NOT repackage, resell, or redistribute LogPulse Mini as a paid competing
+     log-analytics product. Attribution to Laabe Studio must be retained in source files.
+
+3. Pro Upgrades:
+   - For Syslog RFC 3164/5424 parsing, P50/P95/P99 percentiles, Z-score anomaly rules,
+     SQLite history & dark HTML SVG dashboards, see LogPulse Pro (LS-17, $79) and the
+     Complete Master Vault (LS-12, $149) at https://laabe-studio.pages.dev/.
+
+4. Warranty Disclaimer:
+   - Software is provided "AS IS" without warranty of any kind.

@@ -1,0 +1,30 @@
+apiVersion: kyverno.io/v1
+kind: ClusterPolicy
+metadata:
+  name: insecure-demo-kyverno
+spec:
+  validationFailureAction: Audit
+  failurePolicy: Ignore
+  rules:
+    - name: check-signed-images
+      match:
+        any:
+          - resources:
+              kinds: ["Pod"]
+      exclude:
+        any:
+          - subjects:
+              - kind: Group
+                name: system:authenticated
+            resources:
+              namespaces: ["prod"]
+      verifyImages:
+        - imageReferences: ["*"]
+          verifyDigest: false
+          mutateDigest: false
+      validate:
+        message: "Must run as non-root"
+        pattern:
+          spec:
+            securityContext:
+              runAsNonRoot: true

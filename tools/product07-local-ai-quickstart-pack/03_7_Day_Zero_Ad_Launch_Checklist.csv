@@ -1,0 +1,21 @@
+﻿Step_ID,Day,Phase,Action_Item,Channel_or_Tool,Est_Minutes,Deliverable_or_Metric,Status
+01,Day 1,Local Setup,Install Ollama on Mac and verify Unified Memory budget using the HTML Cheat Sheet,Ollama / Terminal,15,ollama --version verified,Todo
+02,Day 1,Local Setup,Set OLLAMA_FLASH_ATTENTION=1 and OLLAMA_KV_CACHE_TYPE=q8_0 in shell profile,macOS zsh / env,10,KV cache optimization active,Todo
+03,Day 1,Local Setup,Pull primary workhorse model (qwen2.5:7b for 16GB or qwen2.5:14b for 32GB+),Ollama CLI,15,Local inference >20 tok/s,Todo
+04,Day 2,Offer Design,Run Prompt 01 & Prompt 03 locally to pick 1 narrow pain point and 1 flagship SKU,Local LLM + Notes,30,1 locked product spec,Todo
+05,Day 2,Offer Design,Design a 3-file $0 Pay-What-You-Want lead magnet that bridges to the flagship SKU,Prompt 02,30,Lead magnet file outline,Todo
+06,Day 3,Build Assets,Create 1 printable one-page cheat sheet (HTML/PDF) with clean print CSS,HTML / Browser Print,45,1-page high-value cheat sheet,Todo
+07,Day 3,Build Assets,Draft curated prompt pack (MD) and editable tracker (CSV UTF-8-SIG for Excel/Notion),Markdown / CSV,45,Zero-error MD + CSV files,Todo
+08,Day 3,Build Assets,Write README_AND_UPGRADE_PATH.md with ethical upgrade links and educational notice,Markdown,20,README with clean CTA,Todo
+09,Day 4,Packaging & QA,"Run Prompt 12 QA audit to eliminate broken placeholders, typos, or inconsistent numbers",Local LLM QA,20,0 QA failures,Todo
+10,Day 4,Packaging & QA,Bundle flat single-layer ZIP (no nested archives) and verify archive integrity,ZIP testzip,10,Clean verified .zip archive,Todo
+11,Day 4,Visuals,Create crisp 1280x720 cover and 600x600 square thumbnail with readable mobile typography,Design Tool / PIL,30,Cover + Thumbnail inspected,Todo
+12,Day 5,Storefront,Publish $0+ Pay-What-You-Want product on Gumroad with SEO copy from Prompt 04 & 05,Gumroad,25,Live $0+ product URL,Todo
+13,Day 5,Storefront,Configure Gumroad Post-Purchase Upsell linking $0 downloaders to flagship paid bundle,Gumroad Upsells,15,Upsell funnel active,Todo
+14,Day 5,Storefront,Run a live test checkout ($0) and confirm instant email receipt + ZIP extraction,Incognito Browser,10,End-to-end download verified,Todo
+15,Day 6,Zero-Ad Launch,"Publish 1 value-first technical tutorial on a relevant subreddit (90% tutorial, soft footer)",Reddit,30,1 compliant value post,Todo
+16,Day 6,Zero-Ad Launch,Publish a 5-post build-in-public benchmark thread on X and LinkedIn using Prompt 08,X / LinkedIn,25,Thread live + link in reply,Todo
+17,Day 6,Zero-Ad Launch,Submit a Show HN / IndieHackers milestone post highlighting $0-API local workflow lessons,HN / IndieHackers,25,Community feedback started,Todo
+18,Day 7,Email & Iterate,Set up 3-email automated welcome workflow in Gumroad Workflows using Prompt 09,Gumroad Workflows,25,Day 0 / Day 3 / Day 6 live,Todo
+19,Day 7,Email & Iterate,Reply to every community comment with real help (never paste raw spam links),Community Inbox,20,100% genuine replies,Todo
+20,Day 7,Analytics,"Export Week-1 views, opt-ins, and upsell clicks and run Prompt 14 for Week-2 iteration",Gumroad Analytics,20,Week-2 optimization plan,Todo

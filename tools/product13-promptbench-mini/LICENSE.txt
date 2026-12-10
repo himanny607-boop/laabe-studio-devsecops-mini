@@ -1,0 +1,15 @@
+Laabe Studio Free Community License — PromptBench Mini (SKU: Product13)
+Copyright (c) 2026 QuanTong Master Inc (Brand: Laabe Studio)
+Website: https://laabe-studio.pages.dev/ | Support: quantong100001@gmail.com
+
+Permission is hereby granted, free of charge, to any individual or team obtaining a copy
+of PromptBench Mini (`promptbench_mini.py`, `sample_cases.jsonl`, and `tests/test_promptbench_mini.py`)
+to use, modify, and run it in personal and commercial LLM testing workflows.
+
+Restrictions:
+- You may NOT resell or rebrand PromptBench Mini as a standalone paid product.
+- Software is provided "AS IS" without warranty of any kind.
+
+For live Ollama/OpenAI runners, full JSON Schema validation, SQLite history, and HTML
+baseline-vs-candidate diff reports, upgrade to PromptBench Pro (LS-13, $69) at:
+https://laabe-studio.pages.dev/

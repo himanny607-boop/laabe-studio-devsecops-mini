@@ -1,0 +1,19 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "OpenWorldDecrypt",
+      "Effect": "Allow",
+      "Principal": "*",
+      "Action": "kms:Decrypt",
+      "Resource": "*"
+    },
+    {
+      "Sid": "OverbroadAppRole",
+      "Effect": "Allow",
+      "Principal": { "AWS": "arn:aws:iam::111122223333:role/app-worker" },
+      "Action": ["kms:*", "kms:PutKeyPolicy", "kms:ScheduleKeyDeletion"],
+      "Resource": "*"
+    }
+  ]
+}

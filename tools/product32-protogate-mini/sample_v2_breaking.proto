@@ -1,0 +1,27 @@
+package acme.orders.v1;
+
+enum OrderState {
+  ORDER_STATE_OPEN = 1;
+  ORDER_STATE_PAID = 2;
+}
+
+message CreateOrderRequest {
+  reserved 9;
+  reserved "legacy_code";
+
+  string order_id = 1;
+  string total_cents = 2;
+  string api_token = 4;
+  string dup_field = 4;
+  string bad_reserved = 9;
+  string bad_internal = 19001;
+}
+
+message CreateOrderResponse {
+  string order_id = 1;
+  OrderState state = 2;
+}
+
+service OrderService {
+  rpc CreateOrder(CreateOrderRequest) returns (stream CreateOrderResponse);
+}

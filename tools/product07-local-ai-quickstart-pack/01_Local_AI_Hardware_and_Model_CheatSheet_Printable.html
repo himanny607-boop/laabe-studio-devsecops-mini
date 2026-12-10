@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local AI Hardware &amp; Ollama Model Cheat Sheet — Laabe Studio</title>
+<style>
+  :root {
+    --bg: #0b1220;
+    --card: #111b2e;
+    --line: #233352;
+    --gold: #eab308;
+    --gold-soft: #fde68a;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --ok: #34d399;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #070c16;
+    color: var(--text);
+    line-height: 1.48;
+    padding: 24px 16px 40px;
+  }
+  .sheet {
+    max-width: 980px;
+    margin: 0 auto;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 28px 32px;
+    box-shadow: 0 24px 64px rgba(0,0,0,0.55);
+  }
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+  }
+  .badge {
+    display: inline-block;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+  }
+  h1 {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+  }
+  .subtitle {
+    color: var(--muted);
+    font-size: 13.5px;
+    margin-top: 4px;
+  }
+  .brand-box {
+    text-align: right;
+    font-size: 12px;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .brand-box strong { color: var(--gold-soft); font-size: 13px; display: block; }
+  .print-btn {
+    margin-top: 8px;
+    background: var(--gold);
+    color: #0b1220;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  h2 {
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--gold);
+    margin: 20px 0 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  h2::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.8px;
+    background: var(--card);
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+  }
+  th, td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  th {
+    background: #16233b;
+    color: var(--gold-soft);
+    font-size: 11.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  tr:last-child td { border-bottom: none; }
+  .tier {
+    font-weight: 800;
+    color: #ffffff;
+    white-space: nowrap;
+  }
+  .pill {
+    display: inline-block;
+    background: rgba(56, 189, 248, 0.14);
+    color: var(--accent);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 11.5px;
+    margin: 1px 2px 2px 0;
+  }
+  .pill-ok {
+    background: rgba(52, 211, 153, 0.14);
+    color: var(--ok);
+    border-color: rgba(52, 211, 153, 0.35);
+  }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 10px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .card h3 {
+    font-size: 13.5px;
+    color: #ffffff;
+    margin-bottom: 8px;
+  }
+  pre {
+    background: #080f1c;
+    border: 1px solid #1e2d48;
+    border-radius: 7px;
+    padding: 10px 12px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 11.5px;
+    color: #e2e8f0;
+    overflow-x: auto;
+    line-height: 1.5;
+  }
+  ul.compact {
+    list-style: none;
+    font-size: 12.5px;
+    color: #cbd5e1;
+  }
+  ul.compact li {
+    padding: 4px 0 4px 16px;
+    position: relative;
+  }
+  ul.compact li::before {
+    content: "•";
+    color: var(--gold);
+    font-weight: 900;
+    position: absolute;
+    left: 2px;
+  }
+  .upgrade-banner {
+    margin-top: 22px;
+    background: linear-gradient(135deg, #162440 0%, #1e293b 65%, #2b2310 100%);
+    border: 1px solid var(--gold);
+    border-radius: 10px;
+    padding: 16px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+  .upgrade-banner h3 {
+    color: var(--gold-soft);
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+  .upgrade-banner p {
+    font-size: 12.5px;
+    color: #e2e8f0;
+  }
+  .cta-link {
+    display: inline-block;
+    background: var(--gold);
+    color: #0b1220;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 12.5px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    white-space: nowrap;
+  }
+  footer {
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: var(--muted);
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  @media (max-width: 720px) {
+    .grid-2 { grid-template-columns: 1fr; }
+    .topbar, .upgrade-banner { flex-direction: column; }
+    .brand-box { text-align: left; }
+  }
+  @media print {
+    @page { size: A4 portrait; margin: 10mm; }
+    body { background: #ffffff; color: #0f172a; padding: 0; }
+    .sheet {
+      background: #ffffff;
+      border: none;
+      box-shadow: none;
+      padding: 0;
+      max-width: 100%;
+    }
+    .print-btn { display: none; }
+    h1, .tier, .card h3 { color: #0f172a; }
+    h2 { color: #92400e; margin: 14px 0 6px; }
+    h2::after { background: #cbd5e1; }
+    .badge { border-color: #92400e; color: #92400e; }
+    .brand-box, .subtitle, footer { color: #475569; }
+    .brand-box strong { color: #0f172a; }
+    table, .card { background: #ffffff; border-color: #cbd5e1; }
+    th { background: #f1f5f9; color: #0f172a; border-bottom: 1px solid #94a3b8; }
+    td { border-bottom-color: #e2e8f0; color: #1e293b; }
+    .pill { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
+    .pill-ok { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
+    pre { background: #f8fafc; color: #0f172a; border-color: #cbd5e1; }
+    ul.compact { color: #334155; }
+    .upgrade-banner { background: #fffbeb; border-color: #d97706; }
+    .upgrade-banner h3 { color: #92400e; }
+    .upgrade-banner p { color: #1e293b; }
+    .cta-link { background: #0f172a; color: #ffffff; }
+  }
+</style>
+</head>
+<body>
+<main class="sheet">
+  <header class="topbar">
+    <div>
+      <span class="badge">Free Quickstart Cheat Sheet • Apple Silicon + Ollama</span>
+      <h1>Local AI Hardware &amp; Model Selection Matrix</h1>
+      <p class="subtitle">Run $0-API-cost solo digital product workflows privately on Mac (M1 / M2 / M3 / M4 Unified Memory)</p>
+    </div>
+    <div class="brand-box">
+      <strong>Laabe Studio</strong>
+      <span>QuanTong Master Inc</span><br>
+      <span>quantong4.gumroad.com</span><br>
+      <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+    </div>
+  </header>
+
+  <h2>1. Apple Silicon Unified Memory → Ollama Model Sizing Guide</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:15%;">Mac RAM Tier</th>
+        <th style="width:17%;">Safe Model Budget</th>
+        <th style="width:26%;">Recommended Ollama Models</th>
+        <th style="width:18%;">Quantization &amp; Context</th>
+        <th style="width:24%;">Best Solopreneur Workload</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="tier">16 GB Unified<br><span style="font-weight:400;font-size:11px;color:#94a3b8;">M1/M2/M3/M4 Base</span></td>
+        <td><strong>6–10 GB VRAM</strong><br><span style="font-size:11px;color:#94a3b8;">Leave 6 GB for macOS + browser</span></td>
+        <td>
+          <span class="pill">qwen2.5:7b</span>
+          <span class="pill">qwen3:8b</span>
+          <span class="pill">llama3.1:8b</span>
+          <span class="pill">gemma3:4b</span>
+        </td>
+        <td><strong>Q4_K_M</strong><br>Context: 8K–16K<br><span class="pill pill-ok">35–55 tok/s</span></td>
+        <td>Daily copywriting, CSV metadata tagging, listing SEO titles, fast JSON classification, Anki card drafting.</td>
+      </tr>
+      <tr>
+        <td class="tier">32 GB – 36 GB<br><span style="font-weight:400;font-size:11px;color:#94a3b8;">M1/M2/M3/M4 Pro/Max</span></td>
+        <td><strong>18–24 GB VRAM</strong><br><span style="font-size:11px;color:#94a3b8;">Sweet spot for solo studios</span></td>
+        <td>
+          <span class="pill">qwen2.5:14b</span>
+          <span class="pill">qwen2.5-coder:14b</span>
+          <span class="pill">gemma3:27b</span>
+          <span class="pill">deepseek-r1:14b</span>
+        </td>
+        <td><strong>Q4_K_M / Q6_K</strong><br>Context: 16K–32K<br><span class="pill pill-ok">20–38 tok/s</span></td>
+        <td>Long-form eBook chapters, structured 3-episode scripts, bilingual EN/ZH translation, Python/OpenSCAD generation.</td>
+      </tr>
+      <tr>
+        <td class="tier">64 GB – 128 GB<br><span style="font-weight:400;font-size:11px;color:#94a3b8;">M2/M3/M4 Max/Ultra</span></td>
+        <td><strong>42–96 GB VRAM</strong><br><span style="font-size:11px;color:#94a3b8;">Full local studio server</span></td>
+        <td>
+          <span class="pill">qwen2.5:32b</span>
+          <span class="pill">qwen3:32b</span>
+          <span class="pill">llama3.3:70b</span>
+          <span class="pill">qwen2.5-coder:32b</span>
+        </td>
+        <td><strong>Q4_K_M – Q8_0</strong><br>Context: 32K–64K<br><span class="pill pill-ok">12–28 tok/s</span></td>
+        <td>Multi-agent QA editorial audits, 30,000-word continuity checks, batch JSONL dataset synthesis, offline RAG pipelines.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2. Production Ollama Environment Flags &amp; Speed Levers</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3>Recommended Launch Config (~/.zshrc or launchctl)</h3>
+<pre># Enable Flash Attention &amp; 8-bit KV Cache (cuts RAM ~40%)
+export OLLAMA_FLASH_ATTENTION=1
+export OLLAMA_KV_CACHE_TYPE=q8_0
+export OLLAMA_KEEP_ALIVE=15m
+export OLLAMA_MAX_LOADED_MODELS=1
+
+# Pull your starter workhorse model
+ollama pull qwen2.5:14b
+ollama run qwen2.5:14b</pre>
+    </div>
+    <div class="card">
+      <h3>5 Engineering Rules for Reliable $0-API Batch Runs</h3>
+      <ul class="compact">
+        <li><strong>Disable Hidden Thinking for Batch JSON:</strong> Pass <code>"think": false</code> on reasoning models (e.g., Qwen3) when extracting CSV/JSON to avoid 5x–10x latency waste.</li>
+        <li><strong>Pin Strict JSON Schema:</strong> Use Ollama's <code>format</code> parameter + temperature <code>0.1–0.2</code> for machine-parsed pipelines.</li>
+        <li><strong>Keep Context Lean:</strong> Set <code>num_ctx</code> to <code>8192</code> or <code>16384</code> instead of default huge windows to prevent memory swap thrashing.</li>
+        <li><strong>Single-Model Residency:</strong> Run 1 strong model through all stages before swapping weights to save SSD wear and reload pauses.</li>
+        <li><strong>Always Verify Outputs:</strong> Automate JSON schema, word-count, and UTF-8 checks in Python before publishing any digital asset.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>3. Quick-Reference Task Routing Cheat Table</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Task Type</th>
+        <th>Temperature</th>
+        <th>Recommended Output Format</th>
+        <th>Model Class (Min RAM)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>SEO Titles, Tags, Product Descriptions</td>
+        <td><code>0.4 – 0.6</code></td>
+        <td>Structured Markdown + Bullet Limits</td>
+        <td>7B–14B (16 GB+)</td>
+      </tr>
+      <tr>
+        <td>CSV / JSONL / Anki TSV Batch Synthesis</td>
+        <td><code>0.1 – 0.2</code></td>
+        <td>Strict JSON Schema → Python Export</td>
+        <td>14B–32B (32 GB+)</td>
+      </tr>
+      <tr>
+        <td>Fiction / Short-Drama Dialogue &amp; Hooks</td>
+        <td><code>0.7 – 0.85</code></td>
+        <td>Scene-by-Scene Outline + Continuity Sheet</td>
+        <td>14B–32B (32 GB+)</td>
+      </tr>
+      <tr>
+        <td>Code, OpenSCAD, HTML5 &amp; QA Audits</td>
+        <td><code>0.0 – 0.2</code></td>
+        <td>Single-file Artifact + Automated Lint</td>
+        <td>Coder 14B–32B (32 GB+)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <section class="upgrade-banner">
+    <div>
+      <h3>Ready to Scale from 15 Free Prompts to the Full $0-API Solo Studio?</h3>
+      <p>Upgrade to the <strong>Local AI Automation &amp; 120 Bilingual Prompts System ($29.99)</strong> — or unlock all 5 flagship kits (37 production files, $124.95 standalone value) in the <strong>Laabe Studio 5-in-1 All-Access Vault for $39.99 (Save 68%)</strong>.</p>
+    </div>
+    <a class="cta-link" href="https://quantong4.gumroad.com/" target="_blank" rel="noopener">Explore Laabe Studio →</a>
+  </section>
+
+  <footer>
+    <span>© Laabe Studio (QuanTong Master Inc) • Contact: quantong100001@gmail.com</span>
+    <span>Educational &amp; technical reference only. Verify hardware specs and model licenses locally.</span>
+  </footer>
+</main>
+</body>
+</html>

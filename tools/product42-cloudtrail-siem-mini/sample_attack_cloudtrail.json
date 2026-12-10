@@ -1,0 +1,13 @@
+{
+  "Records": [
+    {
+      "eventTime": "2026-05-12T03:00:00Z",
+      "eventSource": "cloudtrail.amazonaws.com",
+      "eventName": "DeleteTrail",
+      "awsRegion": "us-west-2",
+      "sourceIPAddress": "198.51.100.88",
+      "userIdentity": {"type": "IAMUser", "userName": "intruder", "arn": "arn:aws:iam::111122223333:user/intruder"},
+      "requestParameters": {"name": "security-audit-trail"}
+    }
+  ]
+}

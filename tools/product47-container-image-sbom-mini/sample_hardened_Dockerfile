@@ -1,0 +1,5 @@
+FROM gcr.io/distroless/static-debian12:nonroot@sha256:1111111111111111111111111111111111111111111111111111111111111111
+COPY bin/server /app/server
+USER 65532:65532
+HEALTHCHECK --interval=30s CMD ["/app/server", "--health"]
+ENTRYPOINT ["/app/server"]

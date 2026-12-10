@@ -1,0 +1,24 @@
+Laabe Studio Free Commercial Starter License — EnvGuard Mini (Product 21)
+Copyright (c) 2026 QuanTong Master Inc (Brand: Laabe Studio)
+Website: https://laabe-studio.pages.dev/ | Support: quantong100001@gmail.com
+
+PERMISSION
+Permission is hereby granted, free of charge, to any individual or organization
+obtaining a copy of EnvGuard Mini (`envguard_mini.py` and accompanying tests and docs)
+to use, copy, modify, and integrate the software in personal, open-source, internal
+corporate, and commercial CI/CD workflows subject to the following conditions:
+
+1. Attribution:
+   - Keep this copyright notice and license file in copies or substantial portions
+     of the software.
+
+2. Restrictions:
+   - You may NOT rebrand and resell EnvGuard Mini as a paid standalone product.
+
+3. Upgrade Options:
+   - For typed JSON schema contracts, multi-environment drift matrices, SARIF 2.1.0
+     output, or JSONL anomaly profiling, see LS-29 EnvGuard Pro ($89), LS-30 LogLens
+     Pro ($99), and LS-28 Complete Agency Vault ($249) at https://laabe-studio.pages.dev/.
+
+4. Warranty Disclaimer:
+   - Software is provided "AS IS", without warranty of any kind.

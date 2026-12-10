@@ -1,0 +1,7 @@
+AGENTGUARD MINI — FREE STARTER LICENSE (v1.0)
+Copyright (c) 2026 QuanTong Master Inc (Laabe Studio)
+Website: https://laabe-studio.pages.dev/
+
+Permission is granted to use AgentGuard Mini for personal, educational, and internal
+developer evaluation purposes at $0+. Do not resell or repackage as a standalone paid product.
+Provided "AS IS" without warranty; does not constitute legal advice or regulatory certification.

@@ -1,0 +1,22 @@
+Laabe Studio Free / PWYW License — DocForge Mini (Product14)
+Copyright (c) 2026 QuanTong Master Inc (Brand: Laabe Studio)
+Website: https://laabe-studio.pages.dev/ | Support: quantong100001@gmail.com
+
+GRANT OF LICENSE
+DocForge Mini is distributed free / Pay-What-You-Want ($0+ USD) via Gumroad:
+
+1. Permitted Use:
+   - You may use and run DocForge Mini free of charge for personal and commercial
+     EPUB 3.0 preflight checks and Amazon KDP delivery fee estimates.
+
+2. Restrictions:
+   - You may NOT repackage, resell, or redistribute DocForge Mini as a paid standalone
+     product or competing template bundle.
+
+3. Upgrade Options:
+   - For full multi-format Markdown -> EPUB 3.0 + Offline HTML5 + Vector PDF 1.4
+     compilation and 6-channel royalty audits, see DocForge Pro (LS-15, $79) and
+     Markdown to EPUB3 Publishing QA Studio (LS-04, $79) at https://laabe-studio.pages.dev/.
+
+4. Warranty Disclaimer:
+   - Software is provided "AS IS" without warranty of any kind.

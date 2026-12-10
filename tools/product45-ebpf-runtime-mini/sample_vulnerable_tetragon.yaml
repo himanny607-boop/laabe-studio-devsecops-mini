@@ -1,0 +1,36 @@
+apiVersion: cilium.io/v1alpha1
+kind: TracingPolicy
+metadata:
+  name: vuln-tetragon-mini
+spec:
+  kprobes:
+    - call: "sys_execve"
+      syscall: true
+      selectors:
+        - matchActions:
+            - action: Sigkill
+    - call: "security_bprm_check"
+      syscall: false
+      selectors:
+        - matchBinaries:
+            - operator: In
+              values: ["*"]
+          matchActions:
+            - action: Override
+              argError: 0
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: vuln-workload-mini
+spec:
+  template:
+    spec:
+      securityContext:
+        seccompProfile:
+          type: Unconfined
+      containers:
+        - name: web
+          image: example.com/web:1.0
+          securityContext:
+            privileged: true

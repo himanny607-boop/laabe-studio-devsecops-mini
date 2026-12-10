@@ -1,0 +1,8 @@
+- list: trusted_binaries
+  items: ["/usr/local/bin/worker", "/usr/bin/healthcheck"]
+
+- rule: Terminal shell in container
+  enabled: true
+  condition: spawned_process and container and proc.name in (bash, sh)
+  output: "Shell spawned (user=%user.name container=%container.id cmd=%proc.cmdline)"
+  priority: CRITICAL

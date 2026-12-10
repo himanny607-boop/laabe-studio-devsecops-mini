@@ -1,0 +1,22 @@
+Laabe Studio Free Community License — SchemaDiff Mini (Product 16)
+Copyright (c) 2026 QuanTong Master Inc (Brand: Laabe Studio)
+Website: https://laabe-studio.pages.dev/ | Free Tools: https://laabe-studio.pages.dev/tools/
+Support: quantong100001@gmail.com
+
+1. PERMITTED USE
+SchemaDiff Mini (Product 16, $0+ Pay What You Want) is licensed free of charge for
+unlimited personal, educational, and internal commercial use across local workstations
+and CI/CD pipelines.
+
+2. RESTRICTIONS
+You may NOT repackage, resell, or redistribute SchemaDiff Mini as a paid competing product
+or strip the Laabe Studio copyright notice.
+
+3. PRO UPGRADES
+For full SQLite-vs-SQLite migration diffing, CSV sampled type-drift profiling, idempotent
+SQL rollback scripts, and dark HTML SVG reports, upgrade to SchemaDiff Pro (LS-18, $99) or
+the Complete 18-Toolkit Enterprise Vault (LS-20, $199, 5-Seat Team License) at
+https://laabe-studio.pages.dev/.
+
+4. WARRANTY DISCLAIMER
+Provided "AS IS" without warranty of any kind. 16 automated unit tests are included.

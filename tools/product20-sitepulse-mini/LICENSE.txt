@@ -1,0 +1,25 @@
+Laabe Studio Free Community Software License — SitePulse Mini (SKU: Product20)
+Copyright (c) 2026 QuanTong Master Inc (Brand: Laabe Studio)
+Website: https://laabe-studio.pages.dev/ | Free Tools: https://laabe-studio.pages.dev/tools/
+Support: quantong100001@gmail.com
+
+GRANT OF LICENSE
+SitePulse Mini is distributed free of charge ($0+ Pay-What-You-Want on Gumroad):
+
+1. Permitted Use:
+   - Grants individuals and engineering teams a perpetual, worldwide, royalty-free right
+     to run, inspect, and integrate SitePulse Mini into personal, open-source, or internal
+     commercial static-site workflows and CI pipelines.
+
+2. Restrictions:
+   - You may NOT re-sell SitePulse Mini as a standalone paid product or strip copyright
+     and attribution notices when sharing internally.
+
+3. Upgrade Notice:
+   - Full Sitemap/Robots automation, zero-CDN & leakage hygiene gates, orphan page crawl,
+     and dark HTML5 + SVG dashboards are licensed separately under SitePulse Pro (LS-27, $89)
+     and the 10-Seat Laabe Complete 250-SKU Agency Vault (LS-28, $249).
+
+4. Warranty Disclaimer:
+   - Software is provided "AS IS" without warranty of any kind. 22 automated unit tests
+     are bundled for independent offline verification.

@@ -1,0 +1,43 @@
+apiVersion: cilium.io/v1alpha1
+kind: TracingPolicyNamespaced
+metadata:
+  name: hardened-tetragon-mini
+  namespace: production
+spec:
+  podSelector:
+    matchLabels:
+      app: payments
+  kprobes:
+    - call: "sys_execve"
+      syscall: true
+      selectors:
+        - matchNamespaces:
+            - namespace: Pid
+              operator: NotIn
+              values: ["host_ns"]
+          matchBinaries:
+            - operator: In
+              values: ["/usr/bin/curl"]
+          matchArgs:
+            - index: 0
+              operator: Prefix
+              values: ["/tmp/"]
+          matchActions:
+            - action: Sigkill
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hardened-workload-mini
+spec:
+  template:
+    spec:
+      securityContext:
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: web
+          image: example.com/web:1.0
+          securityContext:
+            privileged: false
+            allowPrivilegeEscalation: false

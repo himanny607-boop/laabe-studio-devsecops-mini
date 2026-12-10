@@ -1,0 +1,16 @@
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingWebhookConfiguration
+metadata:
+  name: insecure-demo-webhook
+webhooks:
+  - name: validate.demo.example.com
+    admissionReviewVersions: ["v1"]
+    sideEffects: None
+    failurePolicy: Ignore
+    clientConfig:
+      url: http://webhook.demo.svc/validate
+    rules:
+      - apiGroups: ["*"]
+        apiVersions: ["v1"]
+        operations: ["*"]
+        resources: ["*"]

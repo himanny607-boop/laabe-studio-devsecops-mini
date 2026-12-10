@@ -1,0 +1,7 @@
+FROM ubuntu:latest
+ENV DB_PASSWORD=demo_hardcoded_pw
+ADD https://example.invalid/tool.tar.gz /tmp/
+RUN curl -sSL https://example.invalid/setup.sh | bash && chmod 777 /tmp/app
+COPY .env /app/.env
+USER root
+CMD ["python3", "app.py"]

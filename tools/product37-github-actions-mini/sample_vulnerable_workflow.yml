@@ -1,0 +1,22 @@
+name: Sample Vulnerable PR Workflow
+
+on:
+  pull_request_target:
+    types: [opened, synchronize]
+
+permissions: write-all
+
+jobs:
+  pr_check:
+    runs-on: self-hosted
+    steps:
+      - name: Checkout PR head
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+
+      - name: Echo PR title and run installer
+        run: |
+          echo "Checking PR: ${{ github.event.pull_request.title }}"
+          curl -fsSL https://example.com/install.sh | bash
+          echo "${{ secrets.RELEASE_TOKEN }}"

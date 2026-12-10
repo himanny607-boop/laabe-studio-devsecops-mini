@@ -1,0 +1,25 @@
+Laabe Studio Free Community License — SQLiteVault Mini (Product 18)
+Copyright (c) 2026 QuanTong Master Inc (Brand: Laabe Studio)
+Website: https://laabe-studio.pages.dev/ | Free Tools: https://laabe-studio.pages.dev/tools/
+Support: quantong100001@gmail.com
+
+GRANT OF LICENSE
+SQLiteVault Mini is provided free of charge ($0+ PWYW) for personal, educational,
+and commercial use across your own local machines, servers, and CI/CD pipelines.
+
+1. Permitted Use:
+   - Run, inspect, and customize SQLiteVault Mini on unlimited personal or commercial
+     SQLite databases.
+
+2. Restrictions:
+   - You may NOT re-package, resell, or redistribute SQLiteVault Mini as a standalone
+     paid product or competing lead-magnet bundle.
+
+3. Commercial Pro Upgrade:
+   - For WAL & redundant index audits, EXPLAIN QUERY PLAN index advisor, VACUUM capacity
+     planning, --strict CI exit codes, and zero-external-link dark HTML SVG dashboards,
+     upgrade to SQLiteVault Pro (LS-23, $89) or the Laabe Complete Enterprise Vault
+     (LS-20, $199) at https://laabe-studio.pages.dev/.
+
+4. Warranty Disclaimer:
+   - Provided "AS IS" without warranty of any kind. 20 automated unit tests are bundled.

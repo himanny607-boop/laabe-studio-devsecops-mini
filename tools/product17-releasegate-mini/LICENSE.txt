@@ -1,0 +1,23 @@
+Laabe Studio Free Developer Tool License — ReleaseGate Mini (Product 17)
+Copyright (c) 2026 QuanTong Master Inc (Brand: Laabe Studio)
+Website: https://laabe-studio.pages.dev/ | Free Tools: https://laabe-studio.pages.dev/tools/
+Support: quantong100001@gmail.com
+
+PERMISSION GRANTED
+Permission is hereby granted, free of charge, to any individual or organization
+obtaining a copy of ReleaseGate Mini ("the Software") to use, copy, modify, and
+run the Software for personal, educational, and internal commercial workflows,
+subject to the following conditions:
+
+1. Attribution:
+   - Keep this copyright notice and attribution to Laabe Studio (QuanTong Master Inc)
+     in any copies or internal adaptations.
+
+2. No Competing Resale:
+   - You may NOT repackage or sell ReleaseGate Mini as a competing standalone paid
+     product without prior written consent.
+
+3. Warranty Disclaimer:
+   - The Software is provided "AS IS", without warranty of any kind.
+   - For enterprise CI gates, POSIX permission locks, SQLite audit ledgers & dark HTML
+     SVG release certificates, see ReleaseGate Pro (LS-21) at https://laabe-studio.pages.dev/.

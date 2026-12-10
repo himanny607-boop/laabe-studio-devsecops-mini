@@ -1,0 +1,17 @@
+apiVersion: cilium.io/v2
+kind: CiliumNetworkPolicy
+metadata:
+  name: strict-cnp
+  namespace: checkout
+spec:
+  endpointSelector:
+    matchLabels:
+      app: checkout
+  ingress:
+    - fromEndpoints:
+        - matchLabels:
+            app: api-gateway
+  egress:
+    - toEndpoints:
+        - matchLabels:
+            app: ledger

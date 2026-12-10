@@ -1,0 +1,21 @@
+apiVersion: kafka.strimzi.io/v1beta2
+kind: Kafka
+metadata:
+  name: hardened-strimzi
+spec:
+  kafka:
+    listeners:
+      - name: tls
+        port: 9093
+        type: internal
+        tls: true
+        authentication:
+          type: tls
+    authorization:
+      type: simple
+    config:
+      allow.everyone.if.no.acl.found: false
+      auto.create.topics.enable: false
+      unclean.leader.election.enable: false
+      min.insync.replicas: 2
+      default.replication.factor: 3

@@ -1,0 +1,39 @@
+apiVersion: security.istio.io/v1beta1
+kind: PeerAuthentication
+metadata:
+  name: legacy-permissive
+  namespace: payments
+spec:
+  mtls:
+    mode: PERMISSIVE
+  portLevelMtls:
+    8080:
+      mode: DISABLE
+---
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: ledger-insecure
+  namespace: payments
+spec:
+  host: ledger.payments.svc.cluster.local
+  trafficPolicy:
+    tls:
+      mode: DISABLE
+      insecureSkipVerify: true
+---
+apiVersion: security.istio.io/v1beta1
+kind: AuthorizationPolicy
+metadata:
+  name: wide-open-allow
+  namespace: payments
+spec:
+  action: ALLOW
+  rules:
+    - from:
+        - source:
+            principals: ["*"]
+      to:
+        - operation:
+            methods: ["*"]
+            paths: ["/*"]

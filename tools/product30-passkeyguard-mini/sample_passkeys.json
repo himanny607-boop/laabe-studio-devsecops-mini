@@ -1,0 +1,30 @@
+{
+  "expectedRpId": "auth.laabe.example",
+  "records": [
+    {
+      "id": "hardened-es256-reg",
+      "ceremony": "registration",
+      "response": {
+        "clientDataJSON": "eyJ0eXBlIjogIndlYmF1dGhuLmNyZWF0ZSIsICJjaGFsbGVuZ2UiOiAiQng0MVRHTjZrYWlfMXUwRUd6SkpZSGVPcGJ6VDZnRVlMMFpkZEl1aXVkQSIsICJvcmlnaW4iOiAiaHR0cHM6Ly9hdXRoLmxhYWJlLmV4YW1wbGUiLCAiY3Jvc3NPcmlnaW4iOiBmYWxzZX0",
+        "attestationObject": "o2NmbXRmcGFja2VkZ2F0dFN0bXSiY2FsZyZjc2lnWCCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqmhhdXRoRGF0YVik-MnoLuTTluwe3L4vi4s9RuLOTX-4wwMhOtjRm7Tc-otFAAAAAS_AV5-BE0fqsRa7Wo25ICoAIAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gpQECAyYgASFYIBERERERERERERERERERERERERERERERERERERERERERIlggIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiI"
+      }
+    },
+    {
+      "id": "legacy-weak-reg",
+      "ceremony": "registration",
+      "response": {
+        "clientDataJSON": "eyJ0eXBlIjogIndlYmF1dGhuLmNyZWF0ZSIsICJjaGFsbGVuZ2UiOiAiTURBd01EQXdNREEiLCAib3JpZ2luIjogImh0dHA6Ly9ldmlsLmV4YW1wbGUiLCAiY3Jvc3NPcmlnaW4iOiB0cnVlfQ",
+        "attestationObject": "o2NmbXRoZmlkby11MmZnYXR0U3RtdKFjc2lnQQFoYXV0aERhdGFY5AdFQmsh55LjOnqMq2rCI4rxpKBhyl1YDMJfe_yMe-XjUAAAAAAvwFefgRNH6rEWu1qNuSAqACABAgMEBQYHCAkKCwwNDg8QERITFBUWFxgZGhscHR4fIKQBAwM5__4gWICAEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEiFBAw"
+      }
+    },
+    {
+      "id": "cloned-replayed-auth",
+      "ceremony": "assertion",
+      "previousSignCount": 9,
+      "response": {
+        "clientDataJSON": "eyJ0eXBlIjogIndlYmF1dGhuLmdldCIsICJjaGFsbGVuZ2UiOiAiTURBd01EQXdNREEiLCAib3JpZ2luIjogImh0dHBzOi8vYXV0aC5sYWFiZS5leGFtcGxlIn0",
+        "authenticatorData": "-MnoLuTTluwe3L4vi4s9RuLOTX-4wwMhOtjRm7Tc-osBAAAAAw"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "organization": "Demo Startup (Pre-SOC2 Gaps)",
+  "access_control": {
+    "last_access_review_date": "2025-10-01",
+    "access_review_approved": false,
+    "mfa_coverage_percent": 75,
+    "sso_enforced": false
+  },
+  "change_management": {
+    "branch_protection_enabled": false,
+    "allow_force_push": true,
+    "peer_review_required": false,
+    "self_merged_prs_count": 3
+  },
+  "data_protection": {
+    "encryption_at_rest": false,
+    "min_tls_version": "1.0"
+  },
+  "logging_monitoring": {
+    "audit_log_retention_days": 60,
+    "immutable_log_storage": false,
+    "irp_documented": false,
+    "security_md_present": false
+  },
+  "availability_governance": {
+    "automated_backups_encrypted": false,
+    "last_dr_restore_drill_date": "2025-04-01",
+    "last_vendor_risk_review_date": "2024-01-01"
+  }
+}

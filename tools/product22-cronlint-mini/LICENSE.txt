@@ -1,0 +1,21 @@
+Laabe Studio Free Commercial Starter License — CronLint Mini (Product 22)
+Copyright (c) 2026 QuanTong Master Inc (Brand: Laabe Studio)
+Website: https://laabe-studio.pages.dev/ | Support: quantong100001@gmail.com
+
+PERMISSION
+Permission is hereby granted, free of charge, to any individual or organization
+obtaining a copy of CronLint Mini (`cronlint_mini.py` and accompanying tests and docs)
+to use, copy, modify, and integrate the software in personal, open-source, internal
+corporate, and commercial engineering workflows, subject to the following conditions:
+
+1. The above copyright notice and this permission notice shall be retained in all
+   copies or substantial portions of the software.
+2. You may NOT repackage and resell CronLint Mini as a standalone paid product
+   without prior written authorization from QuanTong Master Inc.
+
+DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+QUANTONG MASTER INC OR LAABE STUDIO BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.

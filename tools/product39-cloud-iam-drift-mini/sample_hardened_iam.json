@@ -1,0 +1,53 @@
+{
+  "artifacts": [
+    {
+      "RoleName": "ScopedAppReaderRole",
+      "AccountId": "111122223333",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Sid": "PartnerWithExternalId",
+            "Effect": "Allow",
+            "Principal": {"AWS": "arn:aws:iam::444455556666:role/CICD"},
+            "Action": "sts:AssumeRole",
+            "Condition": {"StringEquals": {"sts:ExternalId": "ext-2026-safe"}}
+          }
+        ]
+      },
+      "InlinePolicies": [
+        {
+          "PolicyName": "ScopedRead",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Sid": "ReadOneBucket",
+                "Effect": "Allow",
+                "Action": ["s3:GetObject"],
+                "Resource": ["arn:aws:s3:::prod-assets-bucket/*"]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "project": "demo-prod-gcp",
+      "bindings": [
+        {"role": "roles/logging.viewer", "members": ["user:auditor@example.com"]}
+      ]
+    },
+    {
+      "subscriptionId": "sub-demo-01",
+      "roleAssignments": [
+        {
+          "roleDefinitionName": "Reader",
+          "scope": "/subscriptions/sub-demo-01/resourceGroups/rg-prod",
+          "principalName": "auditor@example.com",
+          "pimEligible": true
+        }
+      ]
+    }
+  ]
+}

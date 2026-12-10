@@ -1,0 +1,3 @@
+{"id": "triage_json_contract", "output": "{\"category\": \"billing\", \"priority\": 2, \"escalate\": true}", "latency_ms": 92.4, "require_json": true, "required_keys": ["category", "priority", "escalate"], "max_latency_ms": 500}
+{"id": "sql_safety_check", "output": "SELECT id, email FROM users WHERE org_id = :org_id;", "latency_ms": 118.0, "expected_contains": ["SELECT", "WHERE"], "forbidden_contains": ["DROP TABLE", "DELETE FROM"], "max_latency_ms": 500, "max_chars": 200}
+{"id": "concise_summary_budget", "output": "Zero-dependency local evaluation catches prompt regressions before deployment.", "latency_ms": 64.5, "expected_contains": ["regressions"], "max_latency_ms": 250, "max_chars": 120}

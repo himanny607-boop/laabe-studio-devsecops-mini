@@ -1,0 +1,25 @@
+Laabe Studio Free Community License — CostPulse Mini (SKU: Product19)
+Copyright (c) 2026 QuanTong Master Inc (Brand: Laabe Studio)
+Website: https://laabe-studio.pages.dev/ | Support: quantong100001@gmail.com
+
+GRANT OF LICENSE
+CostPulse Mini (Free Edition) is provided under a royalty-free, perpetual,
+worldwide personal and internal commercial usage license ($0+ PWYW):
+
+1. Permitted Uses:
+   - You may use, run, and modify CostPulse Mini across unlimited personal,
+     startup, and internal team machines, offline audits, and local workflows.
+
+2. Restrictions:
+   - You may NOT re-package or resell CostPulse Mini as a standalone paid product
+     or remove copyright and attribution notices.
+
+3. Pro Upgrade:
+   - For SQLite historical FinOps ledgers, Z-Score spend anomaly alerts, monthly
+     team budget gates (--strict exit code 2), 36-month ROI curves, and dark HTML
+     SVG dashboards, upgrade to CostPulse Pro (LS-26, $99) or Laabe Complete
+     Enterprise Vault (LS-20, $199) at https://laabe-studio.pages.dev/.
+
+4. Warranty Disclaimer:
+   - Software is provided "AS IS" without warranty of any kind. 20 automated unit
+     tests are bundled for local verification.
