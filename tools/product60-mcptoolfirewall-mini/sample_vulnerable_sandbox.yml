@@ -1,0 +1,9 @@
+services:
+  agent-sandbox:
+    image: python:3.12
+    privileged: true
+    network_mode: host
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      - METADATA_URL=http://169.254.169.254/latest/meta-data/

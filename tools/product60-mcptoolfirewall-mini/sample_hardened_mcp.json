@@ -1,0 +1,20 @@
+{
+  "manifest_sha256": "pinned-verified-sha256-digest",
+  "mcpServers": {
+    "docs-readonly": {
+      "command": "/usr/local/bin/mcp-docs-v1.4.2",
+      "args": ["--root", "/srv/workspace/docs", "--readonly"],
+      "env": {
+        "DOCS_API_TOKEN": "${DOCS_API_TOKEN}"
+      },
+      "alwaysAllow": ["list_docs"],
+      "url": "https://mcp.internal.example.com/sse",
+      "tools": [
+        {
+          "name": "list_docs",
+          "description": "List documentation files in the read-only workspace."
+        }
+      ]
+    }
+  }
+}

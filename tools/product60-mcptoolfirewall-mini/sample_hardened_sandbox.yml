@@ -1,0 +1,11 @@
+services:
+  agent-sandbox:
+    image: gcr.io/distroless/python3-debian12:nonroot
+    privileged: false
+    network_mode: none
+    user: "65532:65532"
+    read_only: true
+    cap_drop:
+      - ALL
+    mem_limit: 512m
+    pids_limit: 64
