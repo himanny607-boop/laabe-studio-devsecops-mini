@@ -1,0 +1,12 @@
+{
+  "entries": [
+    {
+      "spiffe_id": "spiffe://prod.example.com/ns/payments/sa/app",
+      "parent_id": "spiffe://prod.example.com/spire/agent/node-1",
+      "selectors": ["k8s:ns:*", "unix:uid:0"],
+      "admin": true,
+      "x509_svid_ttl": 86400,
+      "federates_with": ["*"]
+    }
+  ]
+}

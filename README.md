@@ -1,8 +1,8 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.1.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.2.0`)
 
-**53 free, MIT-licensed open-source developer & security utilities** (**52 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**54 free, MIT-licensed open-source developer & security utilities** (**53 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **1,833 passing offline unit tests** across 50 test suites.
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **1,899 passing offline unit tests** across 51 test suites.
 
 ---
 
@@ -13,13 +13,14 @@ Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready*
 - **Cyber-Noir Interactive Arcade (HTML5 Canvas Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (12 Hardcore DevSecOps Books)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.2.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.2.0) — Wave 64 release adding `Product61` (`SPIFFEIdentity Mini` — 8 core rules `SPFM001`–`SPFM008`, 66/66 PASS)
   - [`v2.1.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.1.0) — Historic 60th Edition release adding `Product60` (`MCPToolFirewall Mini` — 8 core rules, 64/64 PASS)
   - [`v2.0.0-complete`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.0.0-complete) — 45 newly published deterministic `.zip` archives (`Product07`–`Product10`, `Product12`–`Product51`, `Product59`)
   - [`v1.0.0-wave61`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v1.0.0-wave61) — Wave 61 deterministic `.zip` archives (`Product52`–`Product58`)
 
 ---
 
-## Complete Catalog of All 53 Free MIT Tools
+## Complete Catalog of All 54 Free MIT Tools
 
 | # | Tool | Directory | Entry Script | Tests | Domain & Offline Scope |
 |---|---|---|---|---|---|
@@ -76,6 +77,7 @@ Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready*
 | 58 | **PostQuantumCBOM Mini** | [`tools/product58-post-quantum-cbom-mini`](./tools/product58-post-quantum-cbom-mini) | `pqc_cbom_mini.py` | 62 PASS | Post-Quantum Cryptography CBOM, TLS 1.3 hybrid KEM readiness & HNDL exposure |
 | 59 | **GitHubSLSA Mini** | [`tools/product59-github-slsa-mini`](./tools/product59-github-slsa-mini) | `github_slsa_mini.py` | 62 PASS | GitHub Actions OIDC, SLSA Level 3 provenance, `dependabot.yml` & runner hardening |
 | 60 | **MCPToolFirewall Mini** | [`tools/product60-mcptoolfirewall-mini`](./tools/product60-mcptoolfirewall-mini) | `mcp_firewall_mini.py` | 64 PASS | AI Agent MCP tool-poisoning, prompt-injection & Docker sandbox security scanner (60th Edition) |
+| 61 | **SPIFFEIdentity Mini** | [`tools/product61-spiffe-identity-mini`](./tools/product61-spiffe-identity-mini) | `spiffe_identity_mini.py` | 66 PASS | SPIFFE/SPIRE `server.conf`, SVID TTL, workload selectors, NodeAttestor & federation zero-trust scanner |
 
 ---
 
@@ -93,29 +95,32 @@ cd laabe-studio-devsecops-mini
 Run any scanner directly with `PYTHONDONTWRITEBYTECODE=1 python3 -B`:
 
 ```bash
-# Example 1: AI Agent MCP Tool Firewall & Sandbox Scanner (Product 60 — 60th Edition)
+# Example 1: SPIFFE/SPIRE Workload Identity & SVID Security Scanner (Product 61)
+PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product61-spiffe-identity-mini/spiffe_identity_mini.py --list-rules
+
+# Example 2: AI Agent MCP Tool Firewall & Sandbox Scanner (Product 60 — 60th Edition)
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product60-mcptoolfirewall-mini/mcp_firewall_mini.py --list-rules
 
-# Example 2: GitHub Actions OIDC & SLSA Level 3 Supply-Chain Scanner (Product 59)
+# Example 3: GitHub Actions OIDC & SLSA Level 3 Supply-Chain Scanner (Product 59)
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product59-github-slsa-mini/github_slsa_mini.py --list-rules
 
-# Example 3: Post-Quantum Cryptography CBOM & TLS 1.3 Hybrid KEM (Product 58)
+# Example 4: Post-Quantum Cryptography CBOM & TLS 1.3 Hybrid KEM (Product 58)
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product58-post-quantum-cbom-mini/pqc_cbom_mini.py --list-rules
 
-# Example 4: Cilium eBPF, Falco & Tetragon Runtime Security (Product 57)
+# Example 5: Cilium eBPF, Falco & Tetragon Runtime Security (Product 57)
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product57-cilium-ebpf-mini/cilium_ebpf_mini.py --list-rules
 
-# Example 5: HashiCorp Vault HCL & PKI Auditing (Product 56)
+# Example 6: HashiCorp Vault HCL & PKI Auditing (Product 56)
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product56-vault-hcl-mini/vault_hcl_mini.py --list-rules
 
-# Example 6: Multi-Cloud FinOps & Kubernetes Cost Waste (Product 55)
+# Example 7: Multi-Cloud FinOps & Kubernetes Cost Waste (Product 55)
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_finops_mini.py --list-rules
 
-# Example 7: MCP Agent Tool Poisoning Scanner (Product 35)
+# Example 8: MCP Agent Tool Poisoning Scanner (Product 35)
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (1,833 Tests)
+## Running All Built-In Unit Test Suites (1,899 Tests)
 
 ```bash
 for d in tools/*; do
@@ -136,5 +141,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 53 utilities in this repository are released under the [MIT License](./LICENSE).
+All 54 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
