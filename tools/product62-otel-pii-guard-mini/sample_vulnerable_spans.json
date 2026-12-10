@@ -1,0 +1,19 @@
+{
+  "resourceSpans": [
+    {
+      "scopeSpans": [
+        {
+          "spans": [
+            {
+              "name": "POST /checkout",
+              "attributes": [
+                {"key": "user.email", "value": {"stringValue": "alice@example.com"}},
+                {"key": "customer.ssn", "value": {"stringValue": "123-45-6789"}}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

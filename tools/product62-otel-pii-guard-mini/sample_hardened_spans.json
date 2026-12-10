@@ -1,0 +1,19 @@
+{
+  "resourceSpans": [
+    {
+      "scopeSpans": [
+        {
+          "spans": [
+            {
+              "name": "POST /checkout",
+              "attributes": [
+                {"key": "http.method", "value": {"stringValue": "POST"}},
+                {"key": "http.status_code", "value": {"stringValue": "200"}}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

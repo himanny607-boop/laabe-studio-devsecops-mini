@@ -1,0 +1,28 @@
+receivers:
+  otlp:
+    protocols:
+      grpc:
+        endpoint: 0.0.0.0:4317
+
+connectors:
+  spanmetrics:
+    dimensions:
+      - name: user_id
+      - name: session_id
+
+exporters:
+  otlp:
+    endpoint: http://ingest.example.com:4317
+    tls:
+      insecure: true
+    headers:
+      authorization: Bearer demo-mini-plaintext-token-0001
+  debug:
+    verbosity: detailed
+
+service:
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: [batch]
+      exporters: [otlp, debug]

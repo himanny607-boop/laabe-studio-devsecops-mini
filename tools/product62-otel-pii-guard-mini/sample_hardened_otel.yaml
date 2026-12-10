@@ -1,0 +1,37 @@
+receivers:
+  otlp:
+    protocols:
+      grpc:
+        endpoint: 127.0.0.1:4317
+        tls:
+          cert_file: /etc/otel/server.crt
+          key_file: /etc/otel/server.key
+
+processors:
+  memory_limiter:
+    limit_mib: 512
+  redaction:
+    allow_all_keys: false
+    allowed_keys: [http.method, http.status_code]
+    blocked_values: ["\\b\\d{3}-\\d{2}-\\d{4}\\b"]
+
+connectors:
+  spanmetrics:
+    dimensions:
+      - name: http.method
+
+exporters:
+  otlp:
+    endpoint: https://ingest.internal.example.com:4317
+    tls:
+      insecure: false
+      insecure_skip_verify: false
+    headers:
+      authorization: ${env:OTEL_BACKEND_TOKEN}
+
+service:
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: [memory_limiter, redaction]
+      exporters: [otlp]
