@@ -1,0 +1,23 @@
+apiVersion: cilium.io/v2
+kind: CiliumNetworkPolicy
+metadata:
+  name: hardened-zero-trust
+  namespace: payments
+spec:
+  endpointSelector:
+    matchLabels:
+      app: checkout
+  egressDeny:
+    - toCIDR:
+        - 169.254.169.254/32
+  egress:
+    - toFQDNs:
+        - matchName: "api.stripe.com"
+      toPorts:
+        - ports:
+            - port: "443"
+              protocol: TCP
+          rules:
+            http:
+              - method: "POST"
+                path: "/v1/charges"

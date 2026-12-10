@@ -1,0 +1,25 @@
+- rule: Privileged Container Escape
+  condition: container.privileged=true or proc.name in (nsenter, unshare)
+  output: "Escape (pod=%k8s.pod.name container=%container.id cmd=%proc.cmdline)"
+  priority: CRITICAL
+  tags: [escape]
+- rule: Kernel Module Load
+  condition: evt.type in (init_module, finit_module)
+  output: "LKM (pod=%k8s.pod.name container=%container.id cmd=%proc.cmdline)"
+  priority: CRITICAL
+  tags: [kernel]
+---
+json_output: true
+stdout_output:
+  enabled: true
+---
+apiVersion: cilium.io/v1alpha1
+kind: TracingPolicy
+metadata:
+  name: enforce-sigkill-kprobe
+spec:
+  kprobes:
+    - call: "commit_creds"
+      selectors:
+        - matchActions:
+            - action: Sigkill

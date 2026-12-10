@@ -1,0 +1,30 @@
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: open-project
+spec:
+  sourceRepos:
+    - '*'
+  clusterResourceWhitelist:
+    - group: '*'
+      kind: '*'
+---
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: payments
+spec:
+  source:
+    repoURL: https://gitlab.acme.com/gitops.git
+    targetRevision: v1.0.0
+  syncPolicy:
+    automated:
+      prune: true
+      allowEmpty: true
+---
+image:
+  repository: docker.io/acme/payments
+  tag: latest
+securityContext:
+  privileged: true
+  runAsNonRoot: false

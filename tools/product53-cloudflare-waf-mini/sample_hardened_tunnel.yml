@@ -1,0 +1,7 @@
+tunnel: hardened-tunnel
+originRequest:
+  noTLSVerify: false
+ingress:
+  - hostname: app.example.com
+    service: https://10.0.0.10:8443
+  - service: http_status:404

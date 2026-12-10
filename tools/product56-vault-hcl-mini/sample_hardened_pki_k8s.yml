@@ -1,0 +1,11 @@
+# Hardened PKI Role & Kubernetes Vault Agent Injector sample
+pki_role:
+  allow_any_name: false
+  allowed_domains: ["orders.svc.cluster.local"]
+  max_ttl: "168h"
+
+metadata:
+  annotations:
+    vault.hashicorp.com/agent-inject: "true"
+    vault.hashicorp.com/role: "orders-api"
+    vault.hashicorp.com/tls-skip-verify: "false"

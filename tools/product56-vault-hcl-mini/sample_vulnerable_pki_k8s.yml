@@ -1,0 +1,12 @@
+# Vulnerable PKI Role & Kubernetes Vault Agent Injector sample
+pki_role:
+  allow_any_name: true
+  max_ttl: "8760h"
+
+metadata:
+  annotations:
+    vault.hashicorp.com/agent-inject: "true"
+    vault.hashicorp.com/tls-skip-verify: "true"
+env:
+  - name: VAULT_TOKEN
+    value: "demo-static-insecure-vault-token-value"

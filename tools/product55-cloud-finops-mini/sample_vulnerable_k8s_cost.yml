@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: api-no-limits
+spec:
+  replicas: 5
+  template:
+    spec:
+      containers:
+        - name: api
+          image: ghcr.io/corp/api:v1
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: giant-pvc
+spec:
+  resources:
+    requests:
+      storage: 1Ti

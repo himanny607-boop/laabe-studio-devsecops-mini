@@ -1,0 +1,23 @@
+- rule: Disabled Runtime Alert
+  condition: container and evt.type = ptrace
+  output: "ptrace"
+  priority: CRITICAL
+  enabled: false
+---
+json_output: false
+stdout_output:
+  enabled: false
+syslog_output:
+  enabled: false
+---
+apiVersion: cilium.io/v1alpha1
+kind: TracingPolicy
+metadata:
+  name: log-only-kprobe
+spec:
+  kprobes:
+    - call: "sys_mount"
+      syscall: true
+      selectors:
+        - matchActions:
+            - action: Post

@@ -1,0 +1,28 @@
+stages:
+  - build
+  - deploy
+
+include:
+  - project: 'acme/ci'
+    ref: '0123456789abcdef0123456789abcdef01234567'
+    file: '/kaniko.yml'
+
+variables:
+  DOCKER_TLS_CERTDIR: "/certs"
+
+image: registry.gitlab.com/acme/kaniko@sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
+
+build_job:
+  stage: build
+  script:
+    - ./scripts/build.sh
+
+deploy_prod:
+  stage: deploy
+  environment:
+    name: production
+  rules:
+    - if: '$CI_COMMIT_REF_PROTECTED == "true"'
+      when: manual
+  script:
+    - argocd app sync app-prod

@@ -1,0 +1,36 @@
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: payments-project
+spec:
+  sourceRepos:
+    - 'https://gitlab.acme.com/platform/gitops.git'
+  destinations:
+    - server: https://kubernetes.default.svc
+      namespace: payments-prod
+  clusterResourceWhitelist: []
+  namespaceResourceBlacklist:
+    - group: ''
+      kind: ResourceQuota
+---
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: payments
+spec:
+  source:
+    repoURL: https://gitlab.acme.com/platform/gitops.git
+    targetRevision: v2.4.1
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+      allowEmpty: false
+---
+image:
+  repository: registry.gitlab.com/acme/payments
+  digest: "sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+securityContext:
+  privileged: false
+  runAsNonRoot: true
+  runAsUser: 10001
