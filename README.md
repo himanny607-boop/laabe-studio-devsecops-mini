@@ -1,8 +1,8 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.4.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.5.0`)
 
-**56 free, MIT-licensed open-source developer & security utilities** (**55 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**60 free, MIT-licensed open-source developer & security utilities** (**59 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **2,033 passing offline unit tests** across 53 test suites.
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **2,497 passing offline unit tests** across 57 test suites.
 
 ---
 
@@ -18,6 +18,22 @@ Need full production rulesets, automated remediation modules, executive complian
 | **`LS-139` (`$99`)** | **OpenTelemetry & Observability PII Vault Guard Pro** — Span/log PII redaction & OTLP collector hardening | [**Instant Checkout (`$99`) →**](https://buy.stripe.com/00w8wR0Mvdgv88H3zpfQI2e) |
 | **`LS-130` (`$999`)** | **500-Seat Global Enterprise Security Suite** — Sovereign Master Vault, multi-org policies & 500-seat license | [**Enterprise Checkout (`$999`) →**](https://buy.stripe.com/4gM00l9j1gsH74D7PFfQI25) |
 | **Free Tools Hub** | **316 Zero-Backend Offline Browser Tools** — DevSecOps, FinOps, SBOM, MCP, OTel & SaaS calculators | [**Open 316 Free Tools →**](https://himanny607-boop.github.io/laabe-studio-site/tools/) |
+
+
+---
+
+## `$9–$29` AI Developer Tripwire Icebreaker Zone (Wave-67 Instant Buyout)
+
+Want instant-impact, low-friction production packs for **Claude Code, Cursor, MCP Servers & n8n** before upgrading to Enterprise Pro? Start with our one-time buyout Tripwire lineup (zero subscription, 100% offline, cleanroom verified):
+
+| SKU | Price | Production Pack & Core Deliverables | Open-Source Mini Companion |
+|---|---:|---|---|
+| **`Product64`** | **`$9`** | **100 Battle-Tested Claude Code & Cursor Debugging Prompts + Prompt Caching Cost Calculator** (MD/JSON/CSV + Offline Zero-CDN HTML Explorer + 7-Model CLI + PDF) | [`tools/product64-prompt-cache-calc-mini`](./tools/product64-prompt-cache-calc-mini) |
+| **`LS-145`** | **`$19`** | **Claude Code `SKILL.md` & Cursor `.cursorrules/.mdc` Production Pack** (25 Modular Skills + 5 `.mdc` Rules + 16-Rule `token_budget_guard.py` SARIF/HTML CLI + PDF) | [`tools/tripwire-ls145-token-budget-mini`](./tools/tripwire-ls145-token-budget-mini) |
+| **`LS-147`** | **`$24`** | **n8n + AI Agent + MCP Automation Blueprint Pack** (15 Ready-to-Import JSON Workflows + Hardened Postgres/Redis Docker Compose + 18-Rule Validator CLI + PDF) | [`tools/tripwire-ls147-n8n-validator-mini`](./tools/tripwire-ls147-n8n-validator-mini) |
+| **`LS-146`** | **`$29`** | **Secure MCP Server Starter Boilerplate (Python + TypeScript)** (Tool Poisoning Firewall, Read-Only SQL/File Sandbox, Schema Guard, Rate Limiter, Redactor & `.mcp.json` Auditor) | [`tools/tripwire-ls146-mcp-starter-mini`](./tools/tripwire-ls146-mcp-starter-mini) |
+
+Explore all `$9–$29` Tripwire Packs & Pro Editions at **[https://laabe-studio.pages.dev/](https://laabe-studio.pages.dev/)** or **[Whop Flagship Store →](https://whop.com/laabe-studio/)**
 
 ---
 
@@ -37,7 +53,7 @@ Need full production rulesets, automated remediation modules, executive complian
 
 ---
 
-## Complete Catalog of All 56 Free MIT Tools
+## Complete Catalog of All 60 Free MIT Tools
 
 | # | Tool | Directory | Entry Script | Tests | Domain & Offline Scope |
 |---|---|---|---|---|---|
@@ -97,6 +113,10 @@ Need full production rulesets, automated remediation modules, executive complian
 | 61 | **SPIFFEIdentity Mini** | [`tools/product61-spiffe-identity-mini`](./tools/product61-spiffe-identity-mini) | `spiffe_identity_mini.py` | 66 PASS | SPIFFE/SPIRE `server.conf`, SVID TTL, workload selectors, NodeAttestor & federation zero-trust scanner |
 | 62 | **OtelPIIGuard Mini** | [`tools/product62-otel-pii-guard-mini`](./tools/product62-otel-pii-guard-mini) | `otel_pii_mini.py` | 66 PASS | OpenTelemetry Collector `0.0.0.0`/TLS, PII redaction processors, Span PII/secret leaks, high-cardinality labels & `memory_limiter` scanner |
 | 63 | **EdgeWAFGuard Mini** | [`tools/product63-edge-waf-guard-mini`](./tools/product63-edge-waf-guard-mini) | `edge_waf_mini.py` | 68 PASS | Cloudflare Workers `wrangler.toml` secrets, public `r2.dev` buckets, D1 SQLi, Zero-Trust `everyone` bypass, `flexible` SSL, WAF skips, CORS/SSRF & rate-limiting/DDoS scanner |
+| 64 | **PromptCacheCalc Mini** | [`tools/product64-prompt-cache-calc-mini`](./tools/product64-prompt-cache-calc-mini) | `prompt_cache_calc_mini.py` | 115 PASS | 3-model Prompt Caching ROI estimator & 3 sample debugging prompts (companion to `$9 Product64`) |
+| 65 | **TokenBudgetGuard Mini** | [`tools/tripwire-ls145-token-budget-mini`](./tools/tripwire-ls145-token-budget-mini) | `token_budget_mini.py` | 114 PASS | 6-rule Claude Code `CLAUDE.md` & Cursor `.cursorrules/.mdc` bloat & secret scanner (companion to `$19 LS-145`) |
+| 66 | **MCPStarterGuard Mini** | [`tools/tripwire-ls146-mcp-starter-mini`](./tools/tripwire-ls146-mcp-starter-mini) | `mcp_starter_guard_mini.py` | 120 PASS | 6-rule MCP read-only SQL/path/firewall & `.mcp.json` validator (companion to `$29 LS-146`) |
+| 67 | **n8nValidator Mini** | [`tools/tripwire-ls147-n8n-validator-mini`](./tools/tripwire-ls147-n8n-validator-mini) | `n8n_validator_mini.py` | 115 PASS | 6-rule n8n workflow JSON topology, webhook auth & secret hygiene validator (companion to `$24 LS-147`) |
 
 ---
 
@@ -145,7 +165,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (2,033 Tests)
+## Running All Built-In Unit Test Suites (2,497 Tests)
 
 ```bash
 for d in tools/*; do
@@ -166,5 +186,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 56 utilities in this repository are released under the [MIT License](./LICENSE).
+All 60 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
