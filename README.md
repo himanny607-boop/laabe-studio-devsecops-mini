@@ -1,8 +1,8 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.6.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.7.0`)
 
-**64 free, MIT-licensed open-source developer & security utilities** (**63 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**68 free, MIT-licensed open-source developer & security utilities** (**67 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **2,957 passing offline unit tests** across 61 test suites.
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **3,389 passing offline unit tests** across 65 test suites.
 
 ---
 
@@ -34,6 +34,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-145`** | **`$19`** | **Claude Code `SKILL.md` & Cursor `.cursorrules/.mdc` Production Pack** (25 Modular Skills + 5 `.mdc` Rules + 16-Rule `token_budget_guard.py` SARIF/HTML CLI + PDF) | [**Buy Now (`$19`) →**](https://buy.stripe.com/14A3cx9j13FV4Wvd9ZfQI2k) | [`tools/tripwire-ls145-token-budget-mini`](./tools/tripwire-ls145-token-budget-mini) |
 | **`LS-147`** | **`$24`** | **n8n + AI Agent + MCP Automation Blueprint Pack** (15 Ready-to-Import JSON Workflows + Hardened Postgres/Redis Docker Compose + 18-Rule Validator CLI + PDF) | [**Buy Now (`$24`) →**](https://buy.stripe.com/4gM7sN2UDb8ngFdgmbfQI2m) | [`tools/tripwire-ls147-n8n-validator-mini`](./tools/tripwire-ls147-n8n-validator-mini) |
 | **`LS-146`** | **`$29`** | **Secure MCP Server Starter Boilerplate (Python + TypeScript)** (Tool Poisoning Firewall, Read-Only SQL/File Sandbox, Schema Guard, Rate Limiter, Redactor & `.mcp.json` Auditor) | [**Buy Now (`$29`) →**](https://buy.stripe.com/8x228tan56S70Gf9XNfQI2l) | [`tools/tripwire-ls146-mcp-starter-mini`](./tools/tripwire-ls146-mcp-starter-mini) |
+| **`Product66`** | **`$9`** | **2027 AI Agent Prompt Injection Defense — 100 Red-Team Vectors + Auditor & Offline Lab** (MD/JSON/CSV Parity + 16-Rule CLI + Zero-CDN Offline HTML + PDF) | [**Storefront / Whop (`$9`) →**](https://whop.com/laabe-studio/) | [`tools/product66-prompt-injection-mini`](./tools/product66-prompt-injection-mini) |
+| **`LS-151`** | **`$19`** | **Codex / Windsurf / Cursor / Claude Code / Antigravity Multi-Agent Rules Pack** (25 Production Blueprints + 20-Rule CostGuard SARIF/HTML CLI + Cost Estimator + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls151-multiagent-cost-mini`](./tools/tripwire-ls151-multiagent-cost-mini) |
+| **`LS-153`** | **`$24`** | **Multi-PSP (Stripe / Paddle / Polar.sh) Webhook Idempotency & 3-Layer Ledger Starter** (Python + TypeScript Node 22 Parity + SQLite WAL/PG + L1/L2/L3 Reconciler + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls153-multipsps-webhook-mini`](./tools/tripwire-ls153-multipsps-webhook-mini) |
+| **`LS-152`** | **`$29`** | **Self-Hosted Docker & VPS Security Hardening + Encrypted Auto-Backup Kit** (UFW+DOCKER-USER/SSH/Fail2ban/Sysctl Scripts + Non-Root Compose + 24-Rule Auditor CLI + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls152-vps-docker-hardening-mini`](./tools/tripwire-ls152-vps-docker-hardening-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -54,6 +58,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.7.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.7.0) — Wave 69 release adding 4 AI & Self-Hosting Tripwire MIT Mini validators for `LS-151` (`MultiAgentCostGuard Mini`), `LS-152` (`VPSDockerHardening Mini`), `LS-153` (`MultiPSPWebhook Mini`), and `Product66` (`PromptInjection Mini`) — **68 tools / 3,389/3,389 PASS**
   - [`v2.6.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.6.0) — Wave 68 release adding 4 MIT Mini validators for `LS-148` (`AgentFinOps Mini`), `LS-149` (`MicroSaaS Guard Mini`), `LS-150` (`150th Edition Agent Governance Mini`), and `Product65` (`Solo Tax Calc Mini`) — **64 tools / 2,957/2,957 PASS**
   - [`v2.5.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.5.0) — Wave 67 release adding 4 AI Developer Tripwire MIT Mini validators (`LS-145/146/147` + `Product64`, 2,497/2,497 PASS)
   - [`v2.4.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.4.0) — Wave 66 release adding `Product63` (`EdgeWAFGuard Mini` — 8 core rules `EDGEM001`–`EDGEM008`, 68/68 PASS)
@@ -65,7 +70,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 
 ---
 
-## Complete Catalog of All 64 Free MIT Tools
+## Complete Catalog of All 68 Free MIT Tools
 
 | # | Tool | Directory | Entry Script | Tests | Domain & Offline Scope |
 |---|---|---|---|---|---|
@@ -133,6 +138,10 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 | 69 | **MicroSaaSGuard Mini** | [`tools/pro-ls149-microsaas-guard-mini`](./tools/pro-ls149-microsaas-guard-mini) | `microsaas_guard_mini.py` | 115 PASS | 6-rule Next.js App Router, Stripe HMAC webhook, RBAC & MCP route guard auditor (companion to `$119 LS-149`) |
 | 70 | **AgentGov 150th Mini** | [`tools/pro-ls150-agent-gov-150th-mini`](./tools/pro-ls150-agent-gov-150th-mini) | `agent_gov_150_mini.py` | 120 PASS | 8-rule 150th Edition Enterprise AI Agent Governance & MCP Zero-Trust scanner (companion to `$129 LS-150`) |
 | 71 | **SoloTaxCalc Mini** | [`tools/product65-solo-tax-calc-mini`](./tools/product65-solo-tax-calc-mini) | `solo_tax_calc_mini.py` | 112 PASS | Schedule C SE tax, QBI 20% & quarterly 1040-ES estimator + 4-rule LLC expense red-flag checker (companion to `$12 Product65`) |
+| 72 | **MultiAgentCostGuard Mini** | [`tools/tripwire-ls151-multiagent-cost-mini`](./tools/tripwire-ls151-multiagent-cost-mini) | `multiagent_cost_mini.py` | 108 PASS | 8-rule Codex/Windsurf/Cursor/Claude/Antigravity context bloat & loop scanner (companion to `$19 LS-151`) |
+| 73 | **VPSDockerHardening Mini** | [`tools/tripwire-ls152-vps-docker-hardening-mini`](./tools/tripwire-ls152-vps-docker-hardening-mini) | `vps_docker_hardening_mini.py` | 108 PASS | 8-rule Ubuntu/Docker VPS SSH, UFW `DOCKER-USER`, privileged container & backup scanner (companion to `$29 LS-152`) |
+| 74 | **MultiPSPWebhook Mini** | [`tools/tripwire-ls153-multipsps-webhook-mini`](./tools/tripwire-ls153-multipsps-webhook-mini) | `multipsps_webhook_mini.py` | 108 PASS | Zero-dep Stripe, Paddle & Polar.sh constant-time HMAC verifier + 3-layer balance check (companion to `$24 LS-153`) |
+| 75 | **PromptInjection Mini** | [`tools/product66-prompt-injection-mini`](./tools/product66-prompt-injection-mini) | `prompt_injection_mini.py` | 108 PASS | 8-rule AI Agent direct override, RAG poisoning, RCE, SSRF & Unicode obfuscation scanner (companion to `$9 Product66`) |
 
 ---
 
@@ -181,7 +190,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (2,957 Tests)
+## Running All Built-In Unit Test Suites (3,389 Tests)
 
 ```bash
 for d in tools/*; do
@@ -202,5 +211,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 64 utilities in this repository are released under the [MIT License](./LICENSE).
+All 68 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
