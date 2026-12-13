@@ -1,8 +1,8 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.8.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.9.0`)
 
-**72 free, MIT-licensed open-source developer & security utilities** (**71 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**76 free, MIT-licensed open-source developer & security utilities** (**75 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **3,837 passing offline unit tests** across 69 test suites.
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **4,296 passing offline unit tests** across 73 test suites.
 
 ---
 
@@ -42,6 +42,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-154`** | **`$19`** | **AI Short-Form Video & FFmpeg 9:16 Script-to-Render Pipeline Kit** (Storyboard Validator + Dynamic SRT/ASS Aligner + Two-Pass EBU R128 `-14.5 LUFS` + 20-Rule FTC/Safe-Zone CLI + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls154-shortform-ffmpeg-mini`](./tools/tripwire-ls154-shortform-ffmpeg-mini) |
 | **`LS-156`** | **`$24`** | **PostgreSQL + pgvector RAG Production Tuning, HNSW/IVFFlat Index & CostGuard Kit** (Multi-Tenant RLS + `halfvec` HNSW + Hybrid RRF SQL Blueprints + 22-Rule RAM/Latency CLI + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls156-pgvector-rag-mini`](./tools/tripwire-ls156-pgvector-rag-mini) |
 | **`LS-155`** | **`$29`** | **Cloudflare Workers + D1 SQLite + R2 Zero-Cost SaaS API & Webhook Starter Kit** (Hardened TS Boilerplate + `wrangler.toml` + 24-Rule Security & Free-Tier Quota Auditor CLI + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls155-cf-edge-saas-mini`](./tools/tripwire-ls155-cf-edge-saas-mini) |
+| **`Product68`** | **`$9`** | **2027 SaaS Pricing, Churn & NRR Unit Economics — 100-Metric Playbook + Offline Simulator** (MD/JSON/CSV Parity + 10-Rule CLI + Zero-CDN Interactive HTML + PDF) | [**Storefront / Whop (`$9`) →**](https://whop.com/laabe-studio/) | [`tools/product68-saas-unit-econ-mini`](./tools/product68-saas-unit-econ-mini) |
+| **`LS-157`** | **`$19`** | **GitHub Actions CI/CD Supply-Chain Security & SecretGuard Kit** (20 SHA-Pinned Hardened Workflows + 24-Rule `gha_supplychain_guard_cli.py` SARIF/HTML CLI + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls157-gha-cicd-guard-mini`](./tools/tripwire-ls157-gha-cicd-guard-mini) |
+| **`LS-159`** | **`$24`** | **Python FastAPI AsyncWorker RateLimit, Idempotent Queue & MemoryGuard Starter** (Zero-Dep Token Bucket, DLQ Queue & MemoryWatchdog + 22-Rule AST CLI + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls159-fastapi-worker-guard-mini`](./tools/tripwire-ls159-fastapi-worker-guard-mini) |
+| **`LS-158`** | **`$29`** | **Next.js + Supabase PostgreSQL RLS Multi-Tenant SaaS Audit Starter** (4 FORCE-RLS SQL Blueprints + Hardened Next.js 15 SSR + 24-Rule SQL+TS Auditor CLI + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls158-supabase-rls-guard-mini`](./tools/tripwire-ls158-supabase-rls-guard-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -62,6 +66,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.9.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.9.0) — Wave 71 release adding 4 AI Tripwire MIT Mini validators for `LS-157` (`GHACICDGuard Mini`), `LS-158` (`SupabaseRLSGuard Mini`), `LS-159` (`FastAPIWorkerGuard Mini`), and `Product68` (`SaaSUnitEcon Mini`) — **76 tools / 4,296/4,296 PASS**
   - [`v2.8.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.8.0) — Wave 70 release adding 4 AI Tripwire MIT Mini validators for `LS-154` (`ShortFormFFmpeg Mini`), `LS-155` (`CFEdgeSaaS Mini`), `LS-156` (`PgvectorRAG Mini`), and `Product67` (`IndieFunnel Mini`) — **72 tools / 3,837/3,837 PASS**
   - [`v2.7.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.7.0) — Wave 69 release adding 4 AI & Self-Hosting Tripwire MIT Mini validators for `LS-151` (`MultiAgentCostGuard Mini`), `LS-152` (`VPSDockerHardening Mini`), `LS-153` (`MultiPSPWebhook Mini`), and `Product66` (`PromptInjection Mini`) — **68 tools / 3,389/3,389 PASS**
   - [`v2.6.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.6.0) — Wave 68 release adding 4 MIT Mini validators for `LS-148` (`AgentFinOps Mini`), `LS-149` (`MicroSaaS Guard Mini`), `LS-150` (`150th Edition Agent Governance Mini`), and `Product65` (`Solo Tax Calc Mini`) — **64 tools / 2,957/2,957 PASS**
@@ -151,6 +156,10 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 | 77 | **CFEdgeSaaS Mini** | [`tools/tripwire-ls155-cf-edge-saas-mini`](./tools/tripwire-ls155-cf-edge-saas-mini) | `cf_edge_saas_mini.py` | 112 PASS | 8-rule Cloudflare Workers/D1/R2 `wrangler.toml`, SQLi, quota, CORS, HMAC & free-tier validator (companion to `$29 LS-155`) |
 | 78 | **PgvectorRAG Mini** | [`tools/tripwire-ls156-pgvector-rag-mini`](./tools/tripwire-ls156-pgvector-rag-mini) | `pgvector_rag_mini.py` | 112 PASS | 8-rule PostgreSQL + pgvector HNSW/IVFFlat, >2000-dim `halfvec`, RLS, LIMIT & RAM estimator (companion to `$24 LS-156`) |
 | 79 | **IndieFunnel Mini** | [`tools/product67-indie-funnel-mini`](./tools/product67-indie-funnel-mini) | `indie_funnel_mini.py` | 112 PASS | 4-rung indie pricing ladder net-margin calculator (Stripe/LS/Whop/Gumroad) + 8-rule launch readiness checker (companion to `$9 Product67`) |
+| 80 | **GHACICDGuard Mini** | [`tools/tripwire-ls157-gha-cicd-guard-mini`](./tools/tripwire-ls157-gha-cicd-guard-mini) | `gha_cicd_guard_mini.py` | 115 PASS | 8-rule GitHub Actions 40-hex SHA pinning, `pull_request_target`, script injection, `curl\|bash` & secret leak validator (companion to `$19 LS-157`) |
+| 81 | **SupabaseRLSGuard Mini** | [`tools/tripwire-ls158-supabase-rls-guard-mini`](./tools/tripwire-ls158-supabase-rls-guard-mini) | `supabase_rls_guard_mini.py` | 114 PASS | 8-rule Next.js + Supabase Postgres `ENABLE/FORCE RLS`, `USING(true)`, `user_metadata`, `search_path` & `getSession()` validator (companion to `$29 LS-158`) |
+| 82 | **FastAPIWorkerGuard Mini** | [`tools/tripwire-ls159-fastapi-worker-guard-mini`](./tools/tripwire-ls159-fastapi-worker-guard-mini) | `fastapi_worker_guard_mini.py` | 115 PASS | 8-rule Python FastAPI/AsyncIO blocking calls, unbounded queue, `create_task`, CORS & `pickle` AST validator + capacity planner (companion to `$24 LS-159`) |
+| 83 | **SaaSUnitEcon Mini** | [`tools/product68-saas-unit-econ-mini`](./tools/product68-saas-unit-econ-mini) | `saas_unit_econ_mini.py` | 115 PASS | Zero-dep SaaS LTV:CAC, Payback, GRR/NRR & Rule of 40 calculator + 8-rule unit economics guardrail checker (companion to `$9 Product68`) |
 
 ---
 
@@ -199,7 +208,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (3,837 Tests)
+## Running All Built-In Unit Test Suites (4,296 Tests)
 
 ```bash
 for d in tools/*; do
@@ -220,5 +229,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 72 utilities in this repository are released under the [MIT License](./LICENSE).
+All 76 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
