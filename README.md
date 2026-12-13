@@ -6,12 +6,27 @@ Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready*
 
 ---
 
+## Instant Pro Upgrade & Direct Checkout
+
+Need full production rulesets, automated remediation modules, executive compliance packs, or commercial multi-seat licensing? All **Pro Editions** are zero-dependency, offline-first, and available for instant download via **Stripe Direct Checkout** or **Whop**:
+
+| Edition | Scope & Commercial License | Direct Checkout |
+|---|---|---|
+| **Whop Flagship Store** | **80+ Instant-Download Pro Editions** — Complete DevSecOps, FinOps, Cloud & AI Toolkits | [**Browse All 80+ Pro SKUs →**](https://whop.com/laabe-studio/) |
+| **`LS-140` (`$129`)** | **AI Agent Sandbox & MCP Gateway Enterprise Guard Pro** — Schema pinning, sandbox isolation & SARIF 2.1.0 | [**Instant Checkout (`$129`) →**](https://buy.stripe.com/3cIfZjfHp2BR2On6LBfQI2f) |
+| **`LS-137` (`$129`)** | **Zero-Trust SPIFFE/SPIRE & Workload Identity Guard Pro** — X.509/JWT-SVID & trust-domain enforcement | [**Instant Checkout (`$129`) →**](https://buy.stripe.com/8x28wR2UD4JZ60zfi7fQI2c) |
+| **`LS-139` (`$99`)** | **OpenTelemetry & Observability PII Vault Guard Pro** — Span/log PII redaction & OTLP collector hardening | [**Instant Checkout (`$99`) →**](https://buy.stripe.com/00w8wR0Mvdgv88H3zpfQI2e) |
+| **`LS-130` (`$999`)** | **500-Seat Global Enterprise Security Suite** — Sovereign Master Vault, multi-org policies & 500-seat license | [**Enterprise Checkout (`$999`) →**](https://buy.stripe.com/4gM00l9j1gsH74D7PFfQI25) |
+| **Free Tools Hub** | **316 Zero-Backend Offline Browser Tools** — DevSecOps, FinOps, SBOM, MCP, OTel & SaaS calculators | [**Open 316 Free Tools →**](https://himanny607-boop.github.io/laabe-studio-site/tools/) |
+
+---
+
 ## Laabe Studio Open-Source & Enterprise Ecosystem
 
-- **Official Website & Enterprise Pro CLI Suite (129+ Zero-Dep Pro CLIs with SARIF 2.1.0, CI Gates & Remediation)**: https://laabe-studio.pages.dev/
-- **284+ Free Offline Browser DevTools (GitHub Pages Mirror)**: https://himanny607-boop.github.io/laabe-studio-site/
-- **Cyber-Noir Interactive Arcade (HTML5 Canvas Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
-- **KDP Technical Book Companion Code Labs (12 Hardcore DevSecOps Books)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
+- **Official Website & Enterprise Pro CLI Suite (141 Live Stripe Checkouts with SARIF 2.1.0, CI Gates & Remediation)**: https://laabe-studio.pages.dev/
+- **316 Free Offline Browser DevTools (GitHub Pages Mirror)**: https://himanny607-boop.github.io/laabe-studio-site/tools/
+- **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
+- **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
   - [`v2.3.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.3.0) — Wave 65 release adding `Product62` (`OtelPIIGuard Mini` — 8 core rules `OTELM001`–`OTELM008`, 66/66 PASS)
   - [`v2.2.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.2.0) — Wave 64 release adding `Product61` (`SPIFFEIdentity Mini` — 8 core rules `SPFM001`–`SPFM008`, 66/66 PASS)
