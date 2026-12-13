@@ -1,8 +1,8 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.12.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.13.0`)
 
-**88 free, MIT-licensed open-source developer & security utilities** (**87 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**92 free, MIT-licensed open-source developer & security utilities** (**91 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **5,720 passing offline unit tests** across 85 test suites.
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **6,238 passing offline unit tests** across 89 test suites.
 
 ---
 
@@ -58,6 +58,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-166`** | **`$19`** | **Playwright Headless E2E FlakeGuard, VisualDiff & CI CostSaver Kit** (22-Rule SARIF/HTML CLI + CI Shard Cost Estimator + Flake Quarantine + Hardened `playwright.config.ts` & GHA YAML + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls166-playwright-flakeguard-mini`](./tools/tripwire-ls166-playwright-flakeguard-mini) |
 | **`LS-168`** | **`$24`** | **Redis / Valkey Cache Stampede, HotKey & Memory Eviction Guard Kit** (24-Rule SARIF/HTML CLI + Hardened LFU/LazyFree Config + Atomic Lua Lock & Rate-Limit + XFetch Python Guard + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls168-redis-valkey-guard-mini`](./tools/tripwire-ls168-redis-valkey-guard-mini) |
 | **`LS-167`** | **`$29`** | **Kubernetes HPA/VPA FinOps Right-Sizing & Spot Failover Audit Kit** (24-Rule SARIF/HTML CLI + P95 Right-Sizing & Spot Mix Planner + Hardened HPA/VPA/PDB/Karpenter YAML + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls167-k8s-hpa-vpa-spot-mini`](./tools/tripwire-ls167-k8s-hpa-vpa-spot-mini) |
+| **`Product72`** | **`$9`** | **2027 Linux Server, Systemd, Nginx & Caddy Hardening — 100-Ref Playbook + Offline Generator** (100 Controls MD/JSON/CSV 100% Parity + 20-Rule CLI & 5-Stack Generator + Zero-CDN HTML + PDF) | [**Storefront / Whop (`$9`) →**](https://whop.com/laabe-studio/) | [`tools/product72-linux-hardening-ref-mini`](./tools/product72-linux-hardening-ref-mini) |
+| **`LS-169`** | **`$19`** | **Webhook Security, HMAC-SHA256 Replay Defense & DLQ Kit (Py + TS)** (22-Rule SARIF/HTML CLI + Dual-Secret Py/TS Verifiers + SQLite Idempotency + Circuit-Breaker DLQ Worker + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls169-webhook-hmac-dlq-mini`](./tools/tripwire-ls169-webhook-hmac-dlq-mini) |
+| **`LS-171`** | **`$24`** | **DuckDB + Parquet Local Analytics Zero-Warehouse BI Pipeline & Cost Auditor Kit** (24-Rule SARIF/HTML CLI + Warehouse ROI Comparator + Partition Planner + Atomic Staging & DQ Gate + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls171-duckdb-parquet-bi-mini`](./tools/tripwire-ls171-duckdb-parquet-bi-mini) |
+| **`LS-170`** | **`$29`** | **170th Edition Dark-Gold Milestone: Zero-Trust Auth, JWT, Passkey & Session Hardening Kit** (28-Rule SARIF/Dark-Gold HTML CLI + JWKS Rotator + WebAuthn SignCount Guard + OAuth 2.1 PKCE TS + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls170-zerotrust-auth-passkey-mini`](./tools/tripwire-ls170-zerotrust-auth-passkey-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -78,6 +82,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.13.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.13.0) — Wave 75 Diamond Jubilee (`170th Edition LS-170` Milestone) release adding 4 MIT Mini validators for `LS-169` (`WebhookHMACDLQ Mini`), `LS-170` (`ZeroTrustAuthPasskey Mini`), `LS-171` (`DuckDBParquetBI Mini`), and `Product72` (`LinuxHardeningRef Mini`) — **92 tools / 6,238/6,238 PASS**
   - [`v2.12.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.12.0) — Wave 74 Tripwire release adding 4 MIT Mini validators for `LS-166` (`PlaywrightFlakeGuard Mini`), `LS-167` (`K8sHPAVPASpot Mini`), `LS-168` (`RedisValkeyGuard Mini`), and `Product71` (`DBSlowSQLIndex Mini`) — **88 tools / 5,720/5,720 PASS**
   - [`v2.11.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.11.0) — Wave 73 (`70th Edition Product70` Milestone) release adding 4 MIT Mini validators for `LS-163` (`LLMEvalGuard Mini`), `LS-164` (`S3CloudFrontCostGuard Mini`), `LS-165` (`OTelLogPIIGuard Mini`), and `Product70` (`SoloDevOps100Audit Mini`) — **84 tools / 5,242/5,242 PASS**
   - [`v2.10.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.10.0) — Wave 72 (`1,200 SKU` Milestone) release adding 4 MIT Mini validators for `LS-160` (`160th Edition AgentSecFinOps Mini`), `LS-161` (`StripeDunning Mini`), `LS-162` (`SQLiteWALLitestream Mini`), and `Product69` (`APIP99Latency Mini`) — **80 tools / 4,761/4,761 PASS**
@@ -95,7 +100,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 
 ---
 
-## Complete Catalog of All 88 Free MIT Tools
+## Complete Catalog of All 92 Free MIT Tools
 
 | # | Tool | Directory | Entry Script | Tests | Domain & Offline Scope |
 |---|---|---|---|---|---|
@@ -187,6 +192,10 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 | 93 | **K8sHPAVPASpot Mini** | [`tools/tripwire-ls167-k8s-hpa-vpa-spot-mini`](./tools/tripwire-ls167-k8s-hpa-vpa-spot-mini) | `k8s_hpa_vpa_spot_mini.py` | 120 PASS | 8-rule Kubernetes HPA/VPA FinOps, PDB deadlock & Spot failover validator (`K8FM001`–`K8FM008`) + Spot mix calculator (companion to `$29 LS-167`) |
 | 94 | **RedisValkeyGuard Mini** | [`tools/tripwire-ls168-redis-valkey-guard-mini`](./tools/tripwire-ls168-redis-valkey-guard-mini) | `redis_valkey_guard_mini.py` | 118 PASS | 8-rule Redis/Valkey stampede, HotKey, BigKey & eviction validator (`RVGM001`–`RVGM008`) + stampede burst estimator (companion to `$24 LS-168`) |
 | 95 | **DBSlowSQLIndex Mini** | [`tools/product71-db-slowsql-index-mini`](./tools/product71-db-slowsql-index-mini) | `db_slowsql_index_mini.py` | 117 PASS | 8-rule SlowSQL & non-concurrent index validator (`SQLM001`–`SQLM008`) + PostgreSQL `EXPLAIN` plan diagnostic checker (companion to `$9 Product71`) |
+| 96 | **WebhookHMACDLQ Mini** | [`tools/tripwire-ls169-webhook-hmac-dlq-mini`](./tools/tripwire-ls169-webhook-hmac-dlq-mini) | `webhook_hmac_dlq_mini.py` | 129 PASS | 8-rule Py+TS Webhook HMAC-SHA256, replay window & DLQ validator (`WHKM001`–`WHKM008`) + constant-time signature verifier (companion to `$19 LS-169`) |
+| 97 | **ZeroTrustAuthPasskey Mini** | [`tools/tripwire-ls170-zerotrust-auth-passkey-mini`](./tools/tripwire-ls170-zerotrust-auth-passkey-mini) | `zerotrust_auth_passkey_mini.py` | 131 PASS | 8-rule JWT, WebAuthn Passkey, OAuth 2.1 PKCE & Cookie validator (`ZTAM001`–`ZTAM008`) + JWKS rotation buffer planner (companion to `$29 LS-170` 170th Edition) |
+| 98 | **DuckDBParquetBI Mini** | [`tools/tripwire-ls171-duckdb-parquet-bi-mini`](./tools/tripwire-ls171-duckdb-parquet-bi-mini) | `duckdb_parquet_bi_mini.py` | 130 PASS | 8-rule DuckDB + Parquet ZSTD, pruning, OOM & S3 egress validator (`DKPM001`–`DKPM008`) + Zero-Warehouse ROI estimator (companion to `$24 LS-171`) |
+| 99 | **LinuxHardeningRef Mini** | [`tools/product72-linux-hardening-ref-mini`](./tools/product72-linux-hardening-ref-mini) | `linux_hardening_ref_mini.py` | 128 PASS | 8-rule Linux SSH, Sysctl, Systemd, Nginx & Caddy hardening validator (`LNXM001`–`LNXM008`) + Systemd sandbox scorer (companion to `$9 Product72`) |
 
 ---
 
@@ -235,7 +244,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (5,720 Tests)
+## Running All Built-In Unit Test Suites (6,238 Tests)
 
 ```bash
 for d in tools/*; do
@@ -256,5 +265,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 88 utilities in this repository are released under the [MIT License](./LICENSE).
+All 92 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
