@@ -1,10 +1,10 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.16.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.17.0`)
 
-> **💎 Wave-78 Milestone Release (`v2.16.0` — 180th Dark-Gold + 75th Diamond Companions)** · **104 Free MIT Utilities** · **7,846 / 7,846 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
+> **🚀 Wave-79 Release (`v2.17.0` — Edge RateLimit + SOC2/ISO27001 + Zero-Trust APIKey/RBAC + SQLite WAL/FTS5)** · **108 Free MIT Utilities** · **8,390 / 8,390 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
 
-**104 free, MIT-licensed open-source developer & security utilities** (**103 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**108 free, MIT-licensed open-source developer & security utilities** (**107 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **7,846 passing offline unit tests** across 101 test suites.
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **8,390 passing offline unit tests** across 105 test suites.
 
 ---
 
@@ -76,6 +76,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-178`** | **`$24`** | **Local-First Obsidian + SQLite FTS5 Private RAG Bridge Kit (Py + TS)** (24-Rule SARIF/HTML CLI + Live SQLite FTS5 BM25/Tag Hybrid Engine + Frontmatter `private:true` Guard & PII Redactor + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls178-obsidian-sqlite-rag-mini`](./tools/tripwire-ls178-obsidian-sqlite-rag-mini) |
 | **`LS-179`** | **`$29`** | **Stripe Webhook Idempotency, Metering & Churn Recovery Kit (Py + TS)** (26-Rule SARIF/HTML CLI + Constant-Time HMAC Verifier + Atomic SQLite `BEGIN IMMEDIATE` Ledger + Integer-Cent Metering & 3-Stage Dunning + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls179-stripe-webhook-billing-mini`](./tools/tripwire-ls179-stripe-webhook-billing-mini) |
 | **`LS-180`** | **`$29`** | **🏆 180th Edition Luxury Dark-Gold Milestone: Multi-Cloud IAM Least-Privilege & Policy Drift Auditor (Py + TS)** (28-Rule AWS/GCP/Cloudflare SARIF CLI + SHA-256 Baseline Drift Diff Engine + Dark-Gold Offline Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls180-multicloud-iam-drift-mini`](./tools/tripwire-ls180-multicloud-iam-drift-mini) |
+| **`Product76`** | **`$9`** | **2027 SQLite WAL, FTS5, JSON1 & PRAGMA Production Tuning — 100-Ref Playbook + Offline Generator** (100 Recipes `SQLT001`–`SQLT100` MD/JSON/CSV 100% Parity + 20-Rule Schema/PRAGMA CLI & Live `--inspect-db` + Zero-CDN HTML Generator + PDF) | [**Storefront / Whop (`$9`) →**](https://whop.com/laabe-studio/) | [`tools/product76-sqlite-wal-fts5-tuning-mini`](./tools/product76-sqlite-wal-fts5-tuning-mini) |
+| **`LS-181`** | **`$24`** | **Cloudflare Workers, D1 & R2 Edge Rate-Limit & Bot Defense Kit (Py + TS)** (24-Rule SARIF/HTML CLI + Sliding-Window Limiter, Turnstile/HMAC Verifier & R2 Path Sanitizer Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls181-cf-edge-ratelimit-mini`](./tools/tripwire-ls181-cf-edge-ratelimit-mini) |
+| **`LS-182`** | **`$29`** | **SOC2 Type II & ISO 27001:2022 Automated Evidence & Control Auditor Kit (Py + TS · B2B Flagship)** (26-Rule Dual-Framework Crosswalk CLI + SHA-256 Evidence Sealer & 90-Day Freshness Gate + Zero-CDN Workbench + PDF; Educational Readiness Utility Only — Not Formal CPA Attestation) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls182-soc2-iso27001-evidence-mini`](./tools/tripwire-ls182-soc2-iso27001-evidence-mini) |
+| **`LS-183`** | **`$19`** | **FastAPI & Next.js Zero-Trust API Key Rotation, RBAC & Tamper-Evident AuditLog Kit (Py + TS)** (22-Rule SARIF/HTML CLI + Dual-Key Grace Rotation, Deny-by-Default RBAC & SHA-256 Hash-Chain Verifier + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls183-zerotrust-apikey-rbac-mini`](./tools/tripwire-ls183-zerotrust-apikey-rbac-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -96,6 +100,8 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.17.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.17.0) — **🚀 Wave-79 Release** adding 4 MIT Mini validators for `LS-181` (`CFEdgeRateLimit Mini`), `LS-182` (`SOC2ISO27001Evidence Mini`), `LS-183` (`ZeroTrustAPIKeyRBAC Mini`), and `Product76` (`SQLiteWALFTS5Tuning Mini`) — **108 tools / 8,390/8,390 PASS**
+  - [`v2.16.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.16.0) — **💎 Wave-78 Milestone Release** adding 4 MIT Mini validators for `LS-178`, `LS-179`, `LS-180` (180th Dark-Gold), and `Product75` (75th Diamond) — **104 tools / 7,846/7,846 PASS**
   - [`v2.15.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.15.0) — **🏆 Historic 100th Open-Source Tool Milestone (Wave-77)** release adding 4 MIT Mini validators for `LS-175` (`MCPScaffoldGuardrail Mini`), `LS-176` (`TokenCostWatchdog Mini`), `LS-177` (`ScheduleCCSVCategorizer Mini`), and `Product74` (`ObsidianVaultAI Mini`) — **100 tools / 7,302/7,302 PASS**
   - [`v2.14.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.14.0) — Wave 76 Dual-Milestone Celebration release adding 4 MIT Mini validators for `LS-172` (`PG18IndexPgBouncer Mini`), `LS-173` (`K8sFinOpsEviction Mini`), `LS-174` (`RAGChunkEvalShield Mini`), and `Product73` (`DockerComposeSecurity Mini`) — **96 tools / 6,766/6,766 PASS**
   - [`v2.13.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.13.0) — Wave 75 Diamond Jubilee (`170th Edition LS-170` Milestone) release adding 4 MIT Mini validators for `LS-169` (`WebhookHMACDLQ Mini`), `LS-170` (`ZeroTrustAuthPasskey Mini`), `LS-171` (`DuckDBParquetBI Mini`), and `Product72` (`LinuxHardeningRef Mini`) — **92 tools / 6,238/6,238 PASS**
@@ -272,7 +278,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (7,846 Tests)
+## Running All Built-In Unit Test Suites (8,390 Tests)
 
 ```bash
 for d in tools/*; do
@@ -293,5 +299,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 104 utilities in this repository are released under the [MIT License](./LICENSE).
+All 108 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
