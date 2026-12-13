@@ -1,8 +1,8 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.11.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.12.0`)
 
-**84 free, MIT-licensed open-source developer & security utilities** (**83 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**88 free, MIT-licensed open-source developer & security utilities** (**87 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **5,242 passing offline unit tests** across 81 test suites.
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **5,720 passing offline unit tests** across 85 test suites.
 
 ---
 
@@ -54,6 +54,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-163`** | **`$19`** | **LLM Eval & Hallucination Regression Benchmark CI Suite** (Unbiased Pass@k + Semantic & Numeric Drift + Citation Grounding + 22-Rule SARIF/JUnit/HTML CLI + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls163-llm-eval-mini`](./tools/tripwire-ls163-llm-eval-mini) |
 | **`LS-165`** | **`$24`** | **OpenTelemetry Structured JSON Logging, W3C Trace Correlation & PII Redaction Kit** (Python + TypeScript Zero-Dep Middleware + OTel Collector YAML + 24-Rule SARIF/HTML CLI + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls165-otel-log-pii-mini`](./tools/tripwire-ls165-otel-log-pii-mini) |
 | **`LS-164`** | **`$29`** | **AWS S3 + CloudFront Presigned URL Security, Anti-Hotlink & Egress CostGuard Kit** (Terraform OAC + Least-Privilege IAM + CF Function JS + 24-Rule SARIF/HTML CLI + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls164-s3-cf-egress-mini`](./tools/tripwire-ls164-s3-cf-egress-mini) |
+| **`Product71`** | **`$9`** | **2027 Database Indexing, QueryPlan & SlowSQL — 100-Fix Playbook + Offline Analyzer** (100 Fixes MD/JSON/CSV 100% Parity + 14-Rule CLI + EXPLAIN Diagnostics + Zero-CDN HTML + PDF) | [**Storefront / Whop (`$9`) →**](https://whop.com/laabe-studio/) | [`tools/product71-db-slowsql-index-mini`](./tools/product71-db-slowsql-index-mini) |
+| **`LS-166`** | **`$19`** | **Playwright Headless E2E FlakeGuard, VisualDiff & CI CostSaver Kit** (22-Rule SARIF/HTML CLI + CI Shard Cost Estimator + Flake Quarantine + Hardened `playwright.config.ts` & GHA YAML + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls166-playwright-flakeguard-mini`](./tools/tripwire-ls166-playwright-flakeguard-mini) |
+| **`LS-168`** | **`$24`** | **Redis / Valkey Cache Stampede, HotKey & Memory Eviction Guard Kit** (24-Rule SARIF/HTML CLI + Hardened LFU/LazyFree Config + Atomic Lua Lock & Rate-Limit + XFetch Python Guard + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls168-redis-valkey-guard-mini`](./tools/tripwire-ls168-redis-valkey-guard-mini) |
+| **`LS-167`** | **`$29`** | **Kubernetes HPA/VPA FinOps Right-Sizing & Spot Failover Audit Kit** (24-Rule SARIF/HTML CLI + P95 Right-Sizing & Spot Mix Planner + Hardened HPA/VPA/PDB/Karpenter YAML + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls167-k8s-hpa-vpa-spot-mini`](./tools/tripwire-ls167-k8s-hpa-vpa-spot-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -74,6 +78,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.12.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.12.0) — Wave 74 Tripwire release adding 4 MIT Mini validators for `LS-166` (`PlaywrightFlakeGuard Mini`), `LS-167` (`K8sHPAVPASpot Mini`), `LS-168` (`RedisValkeyGuard Mini`), and `Product71` (`DBSlowSQLIndex Mini`) — **88 tools / 5,720/5,720 PASS**
   - [`v2.11.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.11.0) — Wave 73 (`70th Edition Product70` Milestone) release adding 4 MIT Mini validators for `LS-163` (`LLMEvalGuard Mini`), `LS-164` (`S3CloudFrontCostGuard Mini`), `LS-165` (`OTelLogPIIGuard Mini`), and `Product70` (`SoloDevOps100Audit Mini`) — **84 tools / 5,242/5,242 PASS**
   - [`v2.10.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.10.0) — Wave 72 (`1,200 SKU` Milestone) release adding 4 MIT Mini validators for `LS-160` (`160th Edition AgentSecFinOps Mini`), `LS-161` (`StripeDunning Mini`), `LS-162` (`SQLiteWALLitestream Mini`), and `Product69` (`APIP99Latency Mini`) — **80 tools / 4,761/4,761 PASS**
   - [`v2.9.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.9.0) — Wave 71 release adding 4 AI Tripwire MIT Mini validators for `LS-157` (`GHACICDGuard Mini`), `LS-158` (`SupabaseRLSGuard Mini`), `LS-159` (`FastAPIWorkerGuard Mini`), and `Product68` (`SaaSUnitEcon Mini`) — **76 tools / 4,296/4,296 PASS**
@@ -90,7 +95,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 
 ---
 
-## Complete Catalog of All 84 Free MIT Tools
+## Complete Catalog of All 88 Free MIT Tools
 
 | # | Tool | Directory | Entry Script | Tests | Domain & Offline Scope |
 |---|---|---|---|---|---|
@@ -178,6 +183,10 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 | 89 | **S3CloudFrontCostGuard Mini** | [`tools/tripwire-ls164-s3-cf-egress-mini`](./tools/tripwire-ls164-s3-cf-egress-mini) | `s3_cf_egress_mini.py` | 120 PASS | 8-rule AWS S3 + CloudFront OAC, presigned URL & egress validator (`S3GM001`–`S3GM008`) + savings estimator (companion to `$29 LS-164`) |
 | 90 | **OTelLogPIIGuard Mini** | [`tools/tripwire-ls165-otel-log-pii-mini`](./tools/tripwire-ls165-otel-log-pii-mini) | `otel_log_pii_mini.py` | 120 PASS | 8-rule OpenTelemetry structured JSON logging & PII leak validator (`OTLM001`–`OTLM008`) + W3C `traceparent` & scrubber (companion to `$24 LS-165`) |
 | 91 | **SoloDevOps100Audit Mini** | [`tools/product70-solo-devops-security-mini`](./tools/product70-solo-devops-security-mini) | `solo_devops_security_mini.py` | 121 PASS | 8-rule Micro-SaaS launch security red-flag validator (`SDVM001`–`SDVM008`) + 10-domain launch readiness scorer (companion to `$9 Product70` 70th Edition) |
+| 92 | **PlaywrightFlakeGuard Mini** | [`tools/tripwire-ls166-playwright-flakeguard-mini`](./tools/tripwire-ls166-playwright-flakeguard-mini) | `playwright_flakeguard_mini.py` | 123 PASS | 8-rule Playwright E2E flake, visual jitter & CI shard validator (`PWFM001`–`PWFM008`) + shard speedup estimator (companion to `$19 LS-166`) |
+| 93 | **K8sHPAVPASpot Mini** | [`tools/tripwire-ls167-k8s-hpa-vpa-spot-mini`](./tools/tripwire-ls167-k8s-hpa-vpa-spot-mini) | `k8s_hpa_vpa_spot_mini.py` | 120 PASS | 8-rule Kubernetes HPA/VPA FinOps, PDB deadlock & Spot failover validator (`K8FM001`–`K8FM008`) + Spot mix calculator (companion to `$29 LS-167`) |
+| 94 | **RedisValkeyGuard Mini** | [`tools/tripwire-ls168-redis-valkey-guard-mini`](./tools/tripwire-ls168-redis-valkey-guard-mini) | `redis_valkey_guard_mini.py` | 118 PASS | 8-rule Redis/Valkey stampede, HotKey, BigKey & eviction validator (`RVGM001`–`RVGM008`) + stampede burst estimator (companion to `$24 LS-168`) |
+| 95 | **DBSlowSQLIndex Mini** | [`tools/product71-db-slowsql-index-mini`](./tools/product71-db-slowsql-index-mini) | `db_slowsql_index_mini.py` | 117 PASS | 8-rule SlowSQL & non-concurrent index validator (`SQLM001`–`SQLM008`) + PostgreSQL `EXPLAIN` plan diagnostic checker (companion to `$9 Product71`) |
 
 ---
 
@@ -226,7 +235,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (5,242 Tests)
+## Running All Built-In Unit Test Suites (5,720 Tests)
 
 ```bash
 for d in tools/*; do
@@ -247,5 +256,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 84 utilities in this repository are released under the [MIT License](./LICENSE).
+All 88 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
