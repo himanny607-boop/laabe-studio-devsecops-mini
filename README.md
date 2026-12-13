@@ -1,10 +1,10 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.15.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.16.0`)
 
-> **🏆 100th Open-Source Tool Milestone (`v2.15.0`)** · **100 Free MIT Utilities** · **7,302 / 7,302 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
+> **💎 Wave-78 Milestone Release (`v2.16.0` — 180th Dark-Gold + 75th Diamond Companions)** · **104 Free MIT Utilities** · **7,846 / 7,846 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
 
-**100 free, MIT-licensed open-source developer & security utilities** (**99 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**104 free, MIT-licensed open-source developer & security utilities** (**103 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **7,302 passing offline unit tests** across 97 test suites.
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **7,846 passing offline unit tests** across 101 test suites.
 
 ---
 
@@ -72,6 +72,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-177`** | **`$19`** | **US SmallBiz Bank CSV AutoCategorizer & Schedule C Export Kit (Py + TS)** (22-Rule Offline Bookkeeping Audit CLI + IRS Schedule C CSV/HTML Exporter + Custom Merchant JSON Rules + Zero-CDN Workbench + PDF; Educational Utility Only — Not Tax/CPA Advice) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls177-schedulec-csv-categorizer-mini`](./tools/tripwire-ls177-schedulec-csv-categorizer-mini) |
 | **`LS-176`** | **`$24`** | **AI Agent Token Cost Watchdog & Budget Circuit-Breaker CLI Kit (Py + TS)** (24-Rule Claude/Codex/Cursor FinOps SARIF/HTML CLI + Multi-Model JSONL Ledger & Prompt Cache Hit-Rate Auditor + Auto-Degrade Circuit-Breaker + Zero-CDN Dashboard + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls176-token-cost-watchdog-mini`](./tools/tripwire-ls176-token-cost-watchdog-mini) |
 | **`LS-175`** | **`$29`** | **Production MCP Server Scaffold & Tool-Poisoning Guardrail Kit (Py + TS)** (26-Rule SARIF/HTML CLI + SHA-256 Tool Manifest Lock Sign/Verify + Least-Privilege Path Sandbox & Rate-Limited Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls175-mcp-scaffold-guardrail-mini`](./tools/tripwire-ls175-mcp-scaffold-guardrail-mini) |
+| **`Product75`** | **`$9`** | **💎 75th Edition Diamond Milestone: Git, GitHub Actions CI/CD & Supply-Chain Signing — 100-Ref Playbook + Offline Generator** (100 Recipes `CICD001`–`CICD100` MD/JSON/CSV 100% Parity + 20-Rule Workflow Auditor CLI + Zero-CDN YAML Generator + PDF) | [**Storefront / Whop (`$9`) →**](https://whop.com/laabe-studio/) | [`tools/product75-cicd-supplychain-ref-mini`](./tools/product75-cicd-supplychain-ref-mini) |
+| **`LS-178`** | **`$24`** | **Local-First Obsidian + SQLite FTS5 Private RAG Bridge Kit (Py + TS)** (24-Rule SARIF/HTML CLI + Live SQLite FTS5 BM25/Tag Hybrid Engine + Frontmatter `private:true` Guard & PII Redactor + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls178-obsidian-sqlite-rag-mini`](./tools/tripwire-ls178-obsidian-sqlite-rag-mini) |
+| **`LS-179`** | **`$29`** | **Stripe Webhook Idempotency, Metering & Churn Recovery Kit (Py + TS)** (26-Rule SARIF/HTML CLI + Constant-Time HMAC Verifier + Atomic SQLite `BEGIN IMMEDIATE` Ledger + Integer-Cent Metering & 3-Stage Dunning + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls179-stripe-webhook-billing-mini`](./tools/tripwire-ls179-stripe-webhook-billing-mini) |
+| **`LS-180`** | **`$29`** | **🏆 180th Edition Luxury Dark-Gold Milestone: Multi-Cloud IAM Least-Privilege & Policy Drift Auditor (Py + TS)** (28-Rule AWS/GCP/Cloudflare SARIF CLI + SHA-256 Baseline Drift Diff Engine + Dark-Gold Offline Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls180-multicloud-iam-drift-mini`](./tools/tripwire-ls180-multicloud-iam-drift-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -216,6 +220,10 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 | 105 | **TokenCostWatchdog Mini** | [`tools/tripwire-ls176-token-cost-watchdog-mini`](./tools/tripwire-ls176-token-cost-watchdog-mini) | `token_cost_watchdog_mini.py` | 134 PASS | 8-rule Claude/Codex/Cursor Token Cost & Circuit-Breaker validator (`TKCM001`–`TKCM008`) + budget evaluator (companion to `$24 LS-176`) |
 | 106 | **ScheduleCCSVCategorizer Mini** | [`tools/tripwire-ls177-schedulec-csv-categorizer-mini`](./tools/tripwire-ls177-schedulec-csv-categorizer-mini) | `schedulec_csv_categorizer_mini.py` | 134 PASS | 8-rule SmallBiz bank CSV bookkeeping hygiene validator (`SCAM001`–`SCAM008`) + Schedule C helper (educational utility only; companion to `$19 LS-177`) |
 | 107 | **ObsidianVaultAI Mini** | [`tools/product74-obsidian-vault-ai-mini`](./tools/product74-obsidian-vault-ai-mini) | `obsidian_vault_ai_mini.py` | 134 PASS | 🏆 **100th Tool Milestone**: 8-rule Obsidian Local-First vault, frontmatter & AI hygiene validator (`OBSM001`–`OBSM008`) (companion to `$9 Product74`) |
+| 108 | **ObsidianSQLiteRAG Mini** | [`tools/tripwire-ls178-obsidian-sqlite-rag-mini`](./tools/tripwire-ls178-obsidian-sqlite-rag-mini) | `obsidian_sqlite_rag_mini.py` | 136 PASS | 8-rule Obsidian + SQLite FTS5 Private RAG Bridge validator (`ORGM001`–`ORGM008`) + FTS5 query sanitizer (companion to `$24 LS-178`) |
+| 109 | **StripeWebhookBilling Mini** | [`tools/tripwire-ls179-stripe-webhook-billing-mini`](./tools/tripwire-ls179-stripe-webhook-billing-mini) | `stripe_webhook_billing_mini.py` | 136 PASS | 8-rule Stripe Webhook HMAC, SQLite idempotency, metering & churn recovery validator (`SBIM001`–`SBIM008`) (companion to `$29 LS-179`) |
+| 110 | **MultiCloudIAMDrift Mini** | [`tools/tripwire-ls180-multicloud-iam-drift-mini`](./tools/tripwire-ls180-multicloud-iam-drift-mini) | `multicloud_iam_drift_mini.py` | 136 PASS | 🏆 **180th Edition Dark-Gold Companion**: 8-rule AWS/GCP/Cloudflare IAM least-privilege & drift validator (`MIAM001`–`MIAM008`) (companion to `$29 LS-180`) |
+| 111 | **CICDSupplyChainRef Mini** | [`tools/product75-cicd-supplychain-ref-mini`](./tools/product75-cicd-supplychain-ref-mini) | `cicd_supplychain_ref_mini.py` | 136 PASS | 💎 **75th Edition Diamond Companion**: 8-rule GitHub Actions & supply-chain CI/CD validator (`CSCM001`–`CSCM008`) + SHA-pin checker (companion to `$9 Product75`) |
 
 ---
 
@@ -264,7 +272,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (7,302 Tests)
+## Running All Built-In Unit Test Suites (7,846 Tests)
 
 ```bash
 for d in tools/*; do
@@ -285,5 +293,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 100 utilities in this repository are released under the [MIT License](./LICENSE).
+All 104 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
