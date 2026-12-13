@@ -1,8 +1,8 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.3.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.4.0`)
 
-**55 free, MIT-licensed open-source developer & security utilities** (**54 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**56 free, MIT-licensed open-source developer & security utilities** (**55 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **1,965 passing offline unit tests** across 52 test suites.
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **2,033 passing offline unit tests** across 53 test suites.
 
 ---
 
@@ -28,6 +28,7 @@ Need full production rulesets, automated remediation modules, executive complian
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.4.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.4.0) — Wave 66 release adding `Product63` (`EdgeWAFGuard Mini` — 8 core rules `EDGEM001`–`EDGEM008`, 68/68 PASS)
   - [`v2.3.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.3.0) — Wave 65 release adding `Product62` (`OtelPIIGuard Mini` — 8 core rules `OTELM001`–`OTELM008`, 66/66 PASS)
   - [`v2.2.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.2.0) — Wave 64 release adding `Product61` (`SPIFFEIdentity Mini` — 8 core rules `SPFM001`–`SPFM008`, 66/66 PASS)
   - [`v2.1.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.1.0) — Historic 60th Edition release adding `Product60` (`MCPToolFirewall Mini` — 8 core rules, 64/64 PASS)
@@ -36,7 +37,7 @@ Need full production rulesets, automated remediation modules, executive complian
 
 ---
 
-## Complete Catalog of All 55 Free MIT Tools
+## Complete Catalog of All 56 Free MIT Tools
 
 | # | Tool | Directory | Entry Script | Tests | Domain & Offline Scope |
 |---|---|---|---|---|---|
@@ -95,6 +96,7 @@ Need full production rulesets, automated remediation modules, executive complian
 | 60 | **MCPToolFirewall Mini** | [`tools/product60-mcptoolfirewall-mini`](./tools/product60-mcptoolfirewall-mini) | `mcp_firewall_mini.py` | 64 PASS | AI Agent MCP tool-poisoning, prompt-injection & Docker sandbox security scanner (60th Edition) |
 | 61 | **SPIFFEIdentity Mini** | [`tools/product61-spiffe-identity-mini`](./tools/product61-spiffe-identity-mini) | `spiffe_identity_mini.py` | 66 PASS | SPIFFE/SPIRE `server.conf`, SVID TTL, workload selectors, NodeAttestor & federation zero-trust scanner |
 | 62 | **OtelPIIGuard Mini** | [`tools/product62-otel-pii-guard-mini`](./tools/product62-otel-pii-guard-mini) | `otel_pii_mini.py` | 66 PASS | OpenTelemetry Collector `0.0.0.0`/TLS, PII redaction processors, Span PII/secret leaks, high-cardinality labels & `memory_limiter` scanner |
+| 63 | **EdgeWAFGuard Mini** | [`tools/product63-edge-waf-guard-mini`](./tools/product63-edge-waf-guard-mini) | `edge_waf_mini.py` | 68 PASS | Cloudflare Workers `wrangler.toml` secrets, public `r2.dev` buckets, D1 SQLi, Zero-Trust `everyone` bypass, `flexible` SSL, WAF skips, CORS/SSRF & rate-limiting/DDoS scanner |
 
 ---
 
@@ -112,35 +114,38 @@ cd laabe-studio-devsecops-mini
 Run any scanner directly with `PYTHONDONTWRITEBYTECODE=1 python3 -B`:
 
 ```bash
-# Example 1: OpenTelemetry Collector & Span PII/Secret Scanner (Product 62)
+# Example 1: Cloudflare Workers, R2 & Edge WAF Security Scanner (Product 63)
+PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product63-edge-waf-guard-mini/edge_waf_mini.py --list-rules
+
+# Example 2: OpenTelemetry Collector & Span PII/Secret Scanner (Product 62)
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product62-otel-pii-guard-mini/otel_pii_mini.py --list-rules
 
-# Example 2: SPIFFE/SPIRE Workload Identity & SVID Security Scanner (Product 61)
+# Example 3: SPIFFE/SPIRE Workload Identity & SVID Security Scanner (Product 61)
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product61-spiffe-identity-mini/spiffe_identity_mini.py --list-rules
 
-# Example 3: AI Agent MCP Tool Firewall & Sandbox Scanner (Product 60 — 60th Edition)
+# Example 4: AI Agent MCP Tool Firewall & Sandbox Scanner (Product 60 — 60th Edition)
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product60-mcptoolfirewall-mini/mcp_firewall_mini.py --list-rules
 
-# Example 4: GitHub Actions OIDC & SLSA Level 3 Supply-Chain Scanner (Product 59)
+# Example 5: GitHub Actions OIDC & SLSA Level 3 Supply-Chain Scanner (Product 59)
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product59-github-slsa-mini/github_slsa_mini.py --list-rules
 
-# Example 5: Post-Quantum Cryptography CBOM & TLS 1.3 Hybrid KEM (Product 58)
+# Example 6: Post-Quantum Cryptography CBOM & TLS 1.3 Hybrid KEM (Product 58)
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product58-post-quantum-cbom-mini/pqc_cbom_mini.py --list-rules
 
-# Example 6: Cilium eBPF, Falco & Tetragon Runtime Security (Product 57)
+# Example 7: Cilium eBPF, Falco & Tetragon Runtime Security (Product 57)
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product57-cilium-ebpf-mini/cilium_ebpf_mini.py --list-rules
 
-# Example 7: HashiCorp Vault HCL & PKI Auditing (Product 56)
+# Example 8: HashiCorp Vault HCL & PKI Auditing (Product 56)
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product56-vault-hcl-mini/vault_hcl_mini.py --list-rules
 
-# Example 8: Multi-Cloud FinOps & Kubernetes Cost Waste (Product 55)
+# Example 9: Multi-Cloud FinOps & Kubernetes Cost Waste (Product 55)
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_finops_mini.py --list-rules
 
-# Example 9: MCP Agent Tool Poisoning Scanner (Product 35)
+# Example 10: MCP Agent Tool Poisoning Scanner (Product 35)
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (1,965 Tests)
+## Running All Built-In Unit Test Suites (2,033 Tests)
 
 ```bash
 for d in tools/*; do
@@ -161,5 +166,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 55 utilities in this repository are released under the [MIT License](./LICENSE).
+All 56 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).

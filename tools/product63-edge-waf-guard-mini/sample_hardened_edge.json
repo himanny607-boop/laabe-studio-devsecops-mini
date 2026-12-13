@@ -1,0 +1,42 @@
+{
+  "zone_settings": {
+    "ssl": "strict"
+  },
+  "r2_buckets": [
+    {
+      "name": "private-invoices-r2",
+      "public_access": false
+    }
+  ],
+  "access_policies": [
+    {
+      "name": "admin-portal-idp",
+      "include": [{"email_domain": {"domain": "corp.example"}}]
+    }
+  ],
+  "cors": {
+    "allowed_origins": ["https://app.corp.example"],
+    "allowed_methods": ["GET", "POST"],
+    "allow_credentials": false
+  },
+  "waf": {
+    "custom_rules": [],
+    "managed_rulesets": [
+      {
+        "name": "Cloudflare Managed Ruleset",
+        "enabled": true,
+        "action": "block"
+      }
+    ],
+    "rate_limiting": [
+      {
+        "expression": "(http.request.uri.path contains \"/auth\" or http.request.uri.path contains \"/graphql\")",
+        "action": "block"
+      }
+    ],
+    "ddos_protection": {
+      "sensitivity": "high",
+      "action": "block"
+    }
+  }
+}

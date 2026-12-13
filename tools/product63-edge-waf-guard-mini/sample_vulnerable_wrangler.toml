@@ -1,0 +1,13 @@
+name = "payments-edge-worker-vuln"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[vars]
+API_SECRET = "demo-plaintext-edge-secret-value"
+ENV_NAME = "production"
+
+[[r2_buckets]]
+binding = "USER_ASSETS"
+bucket_name = "corp-user-uploads"
+public_access = true
+public_url = "https://pub-demo123.r2.dev"

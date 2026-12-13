@@ -1,0 +1,43 @@
+{
+  "zone_settings": {
+    "ssl": "flexible"
+  },
+  "r2_buckets": [
+    {
+      "name": "public-invoices-r2",
+      "public_access": true
+    }
+  ],
+  "access_policies": [
+    {
+      "name": "admin-portal-bypass",
+      "include": [{"everyone": {}}]
+    }
+  ],
+  "cors": {
+    "allowed_origins": ["*"],
+    "allowed_methods": ["GET", "PUT", "DELETE"],
+    "allow_credentials": true
+  },
+  "waf": {
+    "custom_rules": [
+      {
+        "description": "Skip WAF on API",
+        "expression": "(http.request.uri.path contains \"/api\")",
+        "action": "skip"
+      }
+    ],
+    "managed_rulesets": [
+      {
+        "name": "Cloudflare Managed Ruleset",
+        "enabled": true,
+        "action": "log"
+      }
+    ],
+    "rate_limiting": [],
+    "ddos_protection": {
+      "sensitivity": "essentially_off",
+      "action": "log"
+    }
+  }
+}

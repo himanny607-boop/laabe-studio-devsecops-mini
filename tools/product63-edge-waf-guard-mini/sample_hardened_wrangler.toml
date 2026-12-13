@@ -1,0 +1,12 @@
+name = "payments-edge-worker-hardened"
+main = "src/index.ts"
+compatibility_date = "2026-10-01"
+workers_dev = false
+
+[vars]
+ENV_NAME = "production"
+
+[[r2_buckets]]
+binding = "USER_ASSETS"
+bucket_name = "corp-user-uploads"
+public_access = false
