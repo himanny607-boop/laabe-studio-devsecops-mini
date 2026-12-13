@@ -1,8 +1,8 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.13.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.14.0`)
 
-**92 free, MIT-licensed open-source developer & security utilities** (**91 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**96 free, MIT-licensed open-source developer & security utilities** (**95 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **6,238 passing offline unit tests** across 89 test suites.
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **6,766 passing offline unit tests** across 93 test suites.
 
 ---
 
@@ -62,6 +62,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-169`** | **`$19`** | **Webhook Security, HMAC-SHA256 Replay Defense & DLQ Kit (Py + TS)** (22-Rule SARIF/HTML CLI + Dual-Secret Py/TS Verifiers + SQLite Idempotency + Circuit-Breaker DLQ Worker + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls169-webhook-hmac-dlq-mini`](./tools/tripwire-ls169-webhook-hmac-dlq-mini) |
 | **`LS-171`** | **`$24`** | **DuckDB + Parquet Local Analytics Zero-Warehouse BI Pipeline & Cost Auditor Kit** (24-Rule SARIF/HTML CLI + Warehouse ROI Comparator + Partition Planner + Atomic Staging & DQ Gate + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls171-duckdb-parquet-bi-mini`](./tools/tripwire-ls171-duckdb-parquet-bi-mini) |
 | **`LS-170`** | **`$29`** | **170th Edition Dark-Gold Milestone: Zero-Trust Auth, JWT, Passkey & Session Hardening Kit** (28-Rule SARIF/Dark-Gold HTML CLI + JWKS Rotator + WebAuthn SignCount Guard + OAuth 2.1 PKCE TS + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls170-zerotrust-auth-passkey-mini`](./tools/tripwire-ls170-zerotrust-auth-passkey-mini) |
+| **`Product73`** | **`$9`** | **2027 Docker Compose, Container Security & Multi-Stage Builds — 100-Ref Playbook + Offline Generator** (100 Controls `DKR001`–`DKR100` MD/JSON/CSV 100% Parity + 20-Rule CLI & 4-Stack Generator + Zero-CDN HTML + PDF) | [**Storefront / Whop (`$9`) →**](https://whop.com/laabe-studio/) | [`tools/product73-docker-compose-security-mini`](./tools/product73-docker-compose-security-mini) |
+| **`LS-172`** | **`$19`** | **PostgreSQL 17/18 Indexing, EXPLAIN ANALYZE QueryPlan & PgBouncer Tuner Kit (Py + TS)** (24-Rule SARIF/HTML CLI + EXPLAIN JSON Slow-Query Analyzer + PgBouncer 1.23+ Pool Sizer + PG18 `uuidv7()` SQL + Zero-CDN HTML + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls172-pg18-index-pgbouncer-mini`](./tools/tripwire-ls172-pg18-index-pgbouncer-mini) |
+| **`LS-173`** | **`$24`** | **Kubernetes FinOps, HPA/VPA Elastic Quota & Spot Eviction Guardrail Kit (Py + TS)** (24-Rule SARIF/HTML CLI + P95 Right-Sizing & Spot Mix Savings Planner + Hardened HPA/VPA/PDB/Karpenter YAML + Zero-CDN HTML + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls173-k8s-finops-eviction-mini`](./tools/tripwire-ls173-k8s-finops-eviction-mini) |
+| **`LS-174`** | **`$29`** | **Production RAG ChunkEval, Vector Recall Benchmark & Prompt Injection Shield Kit (Py + TS)** (26-Rule SARIF/HTML CLI + Recall@K/MRR/nDCG Gate + Indirect Injection XML Firewall + Zero-CDN Workbench HTML + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls174-rag-chunkeval-shield-mini`](./tools/tripwire-ls174-rag-chunkeval-shield-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -82,6 +86,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.14.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.14.0) — Wave 76 Dual-Milestone Celebration release adding 4 MIT Mini validators for `LS-172` (`PG18IndexPgBouncer Mini`), `LS-173` (`K8sFinOpsEviction Mini`), `LS-174` (`RAGChunkEvalShield Mini`), and `Product73` (`DockerComposeSecurity Mini`) — **96 tools / 6,766/6,766 PASS**
   - [`v2.13.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.13.0) — Wave 75 Diamond Jubilee (`170th Edition LS-170` Milestone) release adding 4 MIT Mini validators for `LS-169` (`WebhookHMACDLQ Mini`), `LS-170` (`ZeroTrustAuthPasskey Mini`), `LS-171` (`DuckDBParquetBI Mini`), and `Product72` (`LinuxHardeningRef Mini`) — **92 tools / 6,238/6,238 PASS**
   - [`v2.12.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.12.0) — Wave 74 Tripwire release adding 4 MIT Mini validators for `LS-166` (`PlaywrightFlakeGuard Mini`), `LS-167` (`K8sHPAVPASpot Mini`), `LS-168` (`RedisValkeyGuard Mini`), and `Product71` (`DBSlowSQLIndex Mini`) — **88 tools / 5,720/5,720 PASS**
   - [`v2.11.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.11.0) — Wave 73 (`70th Edition Product70` Milestone) release adding 4 MIT Mini validators for `LS-163` (`LLMEvalGuard Mini`), `LS-164` (`S3CloudFrontCostGuard Mini`), `LS-165` (`OTelLogPIIGuard Mini`), and `Product70` (`SoloDevOps100Audit Mini`) — **84 tools / 5,242/5,242 PASS**
@@ -244,7 +249,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (6,238 Tests)
+## Running All Built-In Unit Test Suites (6,766 Tests)
 
 ```bash
 for d in tools/*; do
@@ -265,5 +270,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 92 utilities in this repository are released under the [MIT License](./LICENSE).
+All 96 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
