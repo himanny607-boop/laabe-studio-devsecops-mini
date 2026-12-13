@@ -8,47 +8,48 @@ Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready*
 
 ## Instant Pro Upgrade & Direct Checkout
 
-Need full production rulesets, automated remediation modules, executive compliance packs, or commercial multi-seat licensing? All **Pro Editions** are zero-dependency, offline-first, and available for instant download via **Stripe Direct Checkout** or **Whop**:
+Need full production rulesets, automated remediation modules, executive compliance packs, or commercial multi-seat licensing? All **150 Pro Editions** are zero-dependency, offline-first, and available for instant download via **Stripe Direct Checkout** (use promo code **`NEWYEAR2027`** or **`LAABE20`** for **20% OFF**) or **Whop**:
 
 | Edition | Scope & Commercial License | Direct Checkout |
 |---|---|---|
 | **Whop Flagship Store** | **80+ Instant-Download Pro Editions** — Complete DevSecOps, FinOps, Cloud & AI Toolkits | [**Browse All 80+ Pro SKUs →**](https://whop.com/laabe-studio/) |
+| **`LS-150` (`$129` · 150th Ed.)** | **2027 Enterprise AI Agent Governance & MCP Zero-Trust Security Suite** — 42 Rules, 4D Compliance & `--multi-repo` | [**Instant Checkout (`$129`) →**](https://buy.stripe.com/fZu7sN2UDgsH3Src5VfQI2p) |
+| **`LS-149` (`$119`)** | **One-Click Micro-SaaS AI Agent Boilerplate** — Next.js 15, Stripe Usage Metering, RBAC & MCP Guard | [**Instant Checkout (`$119`) →**](https://buy.stripe.com/aFadRbfHpa4j4Wv5HxfQI2o) |
+| **`LS-148` (`$99`)** | **AgentFinOps CLI Pro** — 16-Model Multi-LLM Cost Optimizer, Prompt Cache Auditor & Loop Breaker | [**Instant Checkout (`$99`) →**](https://buy.stripe.com/fZu8wR7aTgsH2On7PFfQI2n) |
 | **`LS-140` (`$129`)** | **AI Agent Sandbox & MCP Gateway Enterprise Guard Pro** — Schema pinning, sandbox isolation & SARIF 2.1.0 | [**Instant Checkout (`$129`) →**](https://buy.stripe.com/3cIfZjfHp2BR2On6LBfQI2f) |
-| **`LS-137` (`$129`)** | **Zero-Trust SPIFFE/SPIRE & Workload Identity Guard Pro** — X.509/JWT-SVID & trust-domain enforcement | [**Instant Checkout (`$129`) →**](https://buy.stripe.com/8x28wR2UD4JZ60zfi7fQI2c) |
-| **`LS-139` (`$99`)** | **OpenTelemetry & Observability PII Vault Guard Pro** — Span/log PII redaction & OTLP collector hardening | [**Instant Checkout (`$99`) →**](https://buy.stripe.com/00w8wR0Mvdgv88H3zpfQI2e) |
 | **`LS-130` (`$999`)** | **500-Seat Global Enterprise Security Suite** — Sovereign Master Vault, multi-org policies & 500-seat license | [**Enterprise Checkout (`$999`) →**](https://buy.stripe.com/4gM00l9j1gsH74D7PFfQI25) |
-| **Free Tools Hub** | **316 Zero-Backend Offline Browser Tools** — DevSecOps, FinOps, SBOM, MCP, OTel & SaaS calculators | [**Open 316 Free Tools →**](https://himanny607-boop.github.io/laabe-studio-site/tools/) |
+| **Free Tools Hub** | **332 Zero-Backend Offline Browser Tools** — DevSecOps, FinOps, SBOM, MCP, OTel & SaaS calculators | [**Open 332 Free Tools →**](https://himanny607-boop.github.io/laabe-studio-site/tools/) |
 
 
 ---
 
 ## `$9–$29` AI Developer Tripwire Icebreaker Zone (Wave-67 Instant Buyout)
 
-Want instant-impact, low-friction production packs for **Claude Code, Cursor, MCP Servers & n8n** before upgrading to Enterprise Pro? Start with our one-time buyout Tripwire lineup (zero subscription, 100% offline, cleanroom verified):
+Want instant-impact, low-friction production packs for **Claude Code, Cursor, MCP Servers & n8n** before upgrading to Enterprise Pro? Start with our one-time buyout Tripwire lineup (zero subscription, 100% offline, cleanroom verified — use promo code **`NEWYEAR2027`** for **20% OFF** at Stripe checkout):
 
-| SKU | Price | Production Pack & Core Deliverables | Open-Source Mini Companion |
-|---|---:|---|---|
-| **`Product64`** | **`$9`** | **100 Battle-Tested Claude Code & Cursor Debugging Prompts + Prompt Caching Cost Calculator** (MD/JSON/CSV + Offline Zero-CDN HTML Explorer + 7-Model CLI + PDF) | [`tools/product64-prompt-cache-calc-mini`](./tools/product64-prompt-cache-calc-mini) |
-| **`Product65`** | **`$12`** | **2027 Solo Founder US Tax Deduction & LLC Compliance QuickStart Kit** (60 Schedule C/LLC Deductions MD/JSON/CSV + Offline Zero-CDN HTML Checker + Tax & Ledger CLI + PDF) | [`tools/product65-solo-tax-calc-mini`](./tools/product65-solo-tax-calc-mini) |
-| **`LS-145`** | **`$19`** | **Claude Code `SKILL.md` & Cursor `.cursorrules/.mdc` Production Pack** (25 Modular Skills + 5 `.mdc` Rules + 16-Rule `token_budget_guard.py` SARIF/HTML CLI + PDF) | [`tools/tripwire-ls145-token-budget-mini`](./tools/tripwire-ls145-token-budget-mini) |
-| **`LS-147`** | **`$24`** | **n8n + AI Agent + MCP Automation Blueprint Pack** (15 Ready-to-Import JSON Workflows + Hardened Postgres/Redis Docker Compose + 18-Rule Validator CLI + PDF) | [`tools/tripwire-ls147-n8n-validator-mini`](./tools/tripwire-ls147-n8n-validator-mini) |
-| **`LS-146`** | **`$29`** | **Secure MCP Server Starter Boilerplate (Python + TypeScript)** (Tool Poisoning Firewall, Read-Only SQL/File Sandbox, Schema Guard, Rate Limiter, Redactor & `.mcp.json` Auditor) | [`tools/tripwire-ls146-mcp-starter-mini`](./tools/tripwire-ls146-mcp-starter-mini) |
+| SKU | Price | Production Pack & Core Deliverables | Direct Stripe Checkout | Open-Source Mini Companion |
+|---|---:|---|---|---|
+| **`Product64`** | **`$9`** | **100 Battle-Tested Claude Code & Cursor Debugging Prompts + Prompt Caching Cost Calculator** (MD/JSON/CSV + Offline Zero-CDN HTML Explorer + 7-Model CLI + PDF) | [**Storefront / Whop (`$9`) →**](https://whop.com/laabe-studio/) | [`tools/product64-prompt-cache-calc-mini`](./tools/product64-prompt-cache-calc-mini) |
+| **`Product65`** | **`$12`** | **2027 Solo Founder US Tax Deduction & LLC Compliance QuickStart Kit** (60 Schedule C/LLC Deductions MD/JSON/CSV + Offline Zero-CDN HTML Checker + Tax & Ledger CLI + PDF) | [**Storefront / Whop (`$12`) →**](https://whop.com/laabe-studio/) | [`tools/product65-solo-tax-calc-mini`](./tools/product65-solo-tax-calc-mini) |
+| **`LS-145`** | **`$19`** | **Claude Code `SKILL.md` & Cursor `.cursorrules/.mdc` Production Pack** (25 Modular Skills + 5 `.mdc` Rules + 16-Rule `token_budget_guard.py` SARIF/HTML CLI + PDF) | [**Buy Now (`$19`) →**](https://buy.stripe.com/14A3cx9j13FV4Wvd9ZfQI2k) | [`tools/tripwire-ls145-token-budget-mini`](./tools/tripwire-ls145-token-budget-mini) |
+| **`LS-147`** | **`$24`** | **n8n + AI Agent + MCP Automation Blueprint Pack** (15 Ready-to-Import JSON Workflows + Hardened Postgres/Redis Docker Compose + 18-Rule Validator CLI + PDF) | [**Buy Now (`$24`) →**](https://buy.stripe.com/4gM7sN2UDb8ngFdgmbfQI2m) | [`tools/tripwire-ls147-n8n-validator-mini`](./tools/tripwire-ls147-n8n-validator-mini) |
+| **`LS-146`** | **`$29`** | **Secure MCP Server Starter Boilerplate (Python + TypeScript)** (Tool Poisoning Firewall, Read-Only SQL/File Sandbox, Schema Guard, Rate Limiter, Redactor & `.mcp.json` Auditor) | [**Buy Now (`$29`) →**](https://buy.stripe.com/8x228tan56S70Gf9XNfQI2l) | [`tools/tripwire-ls146-mcp-starter-mini`](./tools/tripwire-ls146-mcp-starter-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
-| SKU | Price | Enterprise Flagship Pro Edition & Core Deliverables | Open-Source Mini Companion |
-|---|---:|---|---|
-| **`LS-148`** | **`$99`** | **AgentFinOps CLI Pro** — 16-Model Multi-LLM Cost Optimizer, Prompt Cache Auditor & Autonomous Infinite-Loop Breaker (24 Rules + Auto Circuit-Breaker Policy + SARIF/HTML) | [`tools/pro-ls148-agent-finops-mini`](./tools/pro-ls148-agent-finops-mini) |
-| **`LS-149`** | **`$119`** | **One-Click Micro-SaaS AI Agent Boilerplate** — Next.js 15 App Router + Stripe Usage Metering Webhook + HMAC Auth/RBAC + MCP Route Guard + 26-Rule Validator CLI | [`tools/pro-ls149-microsaas-guard-mini`](./tools/pro-ls149-microsaas-guard-mini) |
-| **`LS-150`** | **`$129`** | **150th Edition Dark-Gold Milestone: 2027 Enterprise AI Agent Governance & MCP Zero-Trust Suite** — 42 Rules + SOC 2/ISO 42001/NIST/EU AI Act Crosswalk + `--multi-repo` Fleet Engine | [`tools/pro-ls150-agent-gov-150th-mini`](./tools/pro-ls150-agent-gov-150th-mini) |
+| SKU | Price | Enterprise Flagship Pro Edition & Core Deliverables | Direct Stripe Checkout | Open-Source Mini Companion |
+|---|---:|---|---|---|
+| **`LS-148`** | **`$99`** | **AgentFinOps CLI Pro** — 16-Model Multi-LLM Cost Optimizer, Prompt Cache Auditor & Autonomous Infinite-Loop Breaker (24 Rules + Auto Circuit-Breaker Policy + SARIF/HTML) | [**Buy Now (`$99`) →**](https://buy.stripe.com/fZu8wR7aTgsH2On7PFfQI2n) | [`tools/pro-ls148-agent-finops-mini`](./tools/pro-ls148-agent-finops-mini) |
+| **`LS-149`** | **`$119`** | **One-Click Micro-SaaS AI Agent Boilerplate** — Next.js 15 App Router + Stripe Usage Metering Webhook + HMAC Auth/RBAC + MCP Route Guard + 26-Rule Validator CLI | [**Buy Now (`$119`) →**](https://buy.stripe.com/aFadRbfHpa4j4Wv5HxfQI2o) | [`tools/pro-ls149-microsaas-guard-mini`](./tools/pro-ls149-microsaas-guard-mini) |
+| **`LS-150`** | **`$129`** | **150th Edition Dark-Gold Milestone: 2027 Enterprise AI Agent Governance & MCP Zero-Trust Suite** — 42 Rules + SOC 2/ISO 42001/NIST/EU AI Act Crosswalk + `--multi-repo` Fleet Engine | [**Buy Now (`$129`) →**](https://buy.stripe.com/fZu7sN2UDgsH3Src5VfQI2p) | [`tools/pro-ls150-agent-gov-150th-mini`](./tools/pro-ls150-agent-gov-150th-mini) |
 
-Explore all `$9–$29` Tripwire Packs & Pro Editions at **[https://laabe-studio.pages.dev/](https://laabe-studio.pages.dev/)** or **[Whop Flagship Store →](https://whop.com/laabe-studio/)**
+Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[https://laabe-studio.pages.dev/](https://laabe-studio.pages.dev/)** or **[Whop Flagship Store →](https://whop.com/laabe-studio/)**
 
 ---
 
 ## Laabe Studio Open-Source & Enterprise Ecosystem
 
-- **Official Website & Enterprise Pro CLI Suite (141 Live Stripe Checkouts with SARIF 2.1.0, CI Gates & Remediation)**: https://laabe-studio.pages.dev/
+- **Official Website & Enterprise Pro CLI Suite (150 Live Stripe Checkouts with SARIF 2.1.0, CI Gates & Remediation)**: https://laabe-studio.pages.dev/
 - **316 Free Offline Browser DevTools (GitHub Pages Mirror)**: https://himanny607-boop.github.io/laabe-studio-site/tools/
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
