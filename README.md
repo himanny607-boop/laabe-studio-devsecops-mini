@@ -1,10 +1,10 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.28.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.29.0`)
 
-> **🏆 HISTORIC 15,000+ UNIT TESTS MILESTONE (`v2.28.0` — Wave-90 · `LS-213` SBOM/VEX CycloneDX Supply-Chain Guard + `LS-214` API Gateway TokenBucket/Adaptive RateLimit + `LS-215` SAML 2.0 SSO IdP Assertion/XSW Audit + `Product87` curl/HTTP2-3/DNS/TLS/tcpdump Prod Triage 100-Ref)** · **151 Free MIT Utilities** · **15,366 / 15,366 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
+> **🏆 HISTORIC 16,000+ SINGLE-REPO UNIT TESTS MILESTONE (`v2.29.0` — Wave-91 · `LS-216` Zero-Trust Service Mesh mTLS & SPIFFE/SPIRE Cert Rotation + `LS-217` LLM RAG VectorDB Tenant Isolation & Prompt Injection Guard + `LS-218` FinOps K8s GPU Idle Waste & Spot Autoscale + `Product88` SQLite WAL/PRAGMA/FTS5 Prod Triage 100-Ref)** · **155 Free MIT Utilities** · **16,054 / 16,054 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
 
-**151 free, MIT-licensed open-source developer & security utilities** (**150 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**155 free, MIT-licensed open-source developer & security utilities** (**154 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **15,366 passing offline unit tests** across 148 test suites (**🏆 151 Tools · 15,366 Unit Tests — Historic 15,000+ Milestone! Wave-90 SBOM/VEX Pinning, API Gateway TokenBucket, SAML 2.0 SSO/XSW & curl/HTTP2-3/DNS/TLS Network Triage!**).
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **16,054 passing offline unit tests** across 152 test suites (**🏆 155 Tools · 16,054 Unit Tests — Historic 16,000+ Single-Repo Milestone! Wave-91 Service Mesh mTLS/SPIFFE, RAG VectorDB Tenant Isolation, K8s GPU FinOps/Spot & SQLite WAL/FTS5 Prod Triage!**).
 
 ---
 
@@ -123,6 +123,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-213`** | **`$29`** | **SBOM, VEX, CycloneDX & Dependency Pinning Supply-Chain Guard Kit (Py + TS)** (26-Rule SARIF/HTML CLI + `--filter-vex` & `--verify-pinning` + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls213-sbom-vex-pinning-mini`](./tools/tripwire-ls213-sbom-vex-pinning-mini) |
 | **`LS-214`** | **`$24`** | **API Gateway TokenBucket, Adaptive RateLimit & Tenant Quota Kit (Py + TS)** (24-Rule SARIF/HTML CLI + `--simulate-bucket` & `--verify-quota` + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls214-api-gateway-ratelimit-mini`](./tools/tripwire-ls214-api-gateway-ratelimit-mini) |
 | **`LS-215`** | **`$19`** | **SAML 2.0 SSO Enterprise IdP Assertion Signature & XSW Audit Kit (Py + TS)** (22-Rule SARIF/HTML CLI + `--verify-assertion` & `--check-xsw` + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls215-saml2-sso-idp-audit-mini`](./tools/tripwire-ls215-saml2-sso-idp-audit-mini) |
+| **`Product88`** | **`$9`** | **SQLite WAL Mode, PRAGMA Tuning, FTS5 Search & Lock-Timeout Prod Triage — 100-Ref + 20-Rule CLI & Dark-Gold Offline HTML** (MD/JSON/CSV 100% Parity + `--lookup` & `--triage-incident` + Zero-CDN HTML + PDF) | [**Storefront / Whop (`$9`) →**](https://whop.com/laabe-studio/) | [`tools/product88-sqlite-wal-fts5-triage-mini`](./tools/product88-sqlite-wal-fts5-triage-mini) |
+| **`LS-216`** | **`$29`** | **Zero-Trust Service Mesh mTLS, SPIFFE/SPIRE Identity & Cert Rotation Audit Kit (Py + TS)** (26-Rule SARIF/HTML CLI + `--verify-spiffe` & `--simulate-rotation` + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls216-mesh-mtls-spiffe-mini`](./tools/tripwire-ls216-mesh-mtls-spiffe-mini) |
+| **`LS-217`** | **`$24`** | **LLM RAG VectorDB Tenant Isolation, Indirect Prompt Injection & Document ACL Guard Kit (Py + TS)** (24-Rule SARIF/HTML CLI + `--check-acl` & `--scan-chunks` + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls217-rag-tenant-injection-mini`](./tools/tripwire-ls217-rag-tenant-injection-mini) |
+| **`LS-218`** | **`$19`** | **FinOps Kubernetes GPU Cluster Idle Waste, Spot Preemption & Autoscale Guard Kit (Py + TS)** (22-Rule SARIF/HTML CLI + `--estimate-waste` & `--check-spot-eviction` + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls218-k8s-gpu-finops-mini`](./tools/tripwire-ls218-k8s-gpu-finops-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -143,6 +147,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.29.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.29.0) — **🏆 HISTORIC 16,000+ Single-Repo Unit Tests Milestone (Wave-91 · 155 Tools / 16,054 PASS!)** adding 4 MIT Mini validators for `LS-216` (`MeshMtlsSpiffe Mini`), `LS-217` (`RagTenantInjection Mini`), `LS-218` (`K8sGpuFinOps Mini`), and `Product88` (`SqliteWalFts5Triage Mini`) — **155 tools / 16,054/16,054 PASS**
   - [`v2.28.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.28.0) — **🏆 HISTORIC 15,000+ Unit Tests Milestone (Wave-90 · 151 Tools / 15,366 PASS!)** adding 4 MIT Mini validators for `LS-213` (`SbomVexPinning Mini`), `LS-214` (`ApiGatewayRateLimit Mini`), `LS-215` (`Saml2SsoIdpAudit Mini`), and `Product87` (`CurlHttp2DnsTlsTriage Mini`) — **151 tools / 15,366/15,366 PASS**
   - [`v2.27.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.27.0) — **🏆 210th Edition Milestone (Wave-89 · 147 Tools / 14,694 PASS!)** adding 4 MIT Mini validators for `LS-210` (`MultiCloudSecretsKms Mini`), `LS-211` (`ZeroDowntimeSchemaDualWrite Mini`), `LS-212` (`DnssecEmailDeliverability Mini`), and `Product86` (`AwsIamVpcS3CwTriage Mini`) — **147 tools / 14,694/14,694 PASS**
   - [`v2.26.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.26.0) — **🏆 Historic 14,000+ Unit Tests Milestone (Wave-88 · 143 Tools / 14,022 PASS!)** adding 4 MIT Mini validators for `LS-207` (`TfOpenTofuDriftLock Mini`), `LS-208` (`JwtJwksAlgShield Mini`), `LS-209` (`KafkaRedpandaLagDlq Mini`), and `Product85` (`GitInternalsRecoveryTriage Mini`) — **143 tools / 14,022/14,022 PASS**
@@ -176,7 +181,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 
 ---
 
-## Complete Catalog of All 151 Free MIT Tools
+## Complete Catalog of All 155 Free MIT Tools
 
 | # | Tool | Directory | Entry Script | Tests | Domain & Offline Scope |
 |---|---|---|---|---|---|
@@ -327,6 +332,10 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 | 152 | **ApiGatewayRateLimit Mini** | [`tools/tripwire-ls214-api-gateway-ratelimit-mini`](./tools/tripwire-ls214-api-gateway-ratelimit-mini) | `api_gateway_ratelimit_mini.py` | 168 PASS | 8-rule distributed API gateway atomic Lua token bucket, AIMD shedding & tenant quota validator (`RLM001`–`RLM008`) + `--sim-bucket` (companion to `$24 LS-214`) |
 | 153 | **Saml2SsoIdpAudit Mini** | [`tools/tripwire-ls215-saml2-sso-idp-audit-mini`](./tools/tripwire-ls215-saml2-sso-idp-audit-mini) | `saml2_sso_idp_audit_mini.py` | 168 PASS | 8-rule SAML 2.0 XML Signature Wrapping (XSW), XXE, NameID comment injection & tenant domain-lock validator (`SMLM001`–`SMLM008`) + `--check-assertion` (companion to `$19 LS-215`) |
 | 154 | **CurlHttp2DnsTlsTriage Mini** | [`tools/product87-curl-http2-dns-tls-triage-mini`](./tools/product87-curl-http2-dns-tls-triage-mini) | `curl_http2_dns_tls_triage_mini.py` | 168 PASS | 8-rule `curl`, HTTP/2-3, DNSSEC, TLS 1.3, conntrack & MTU production triage validator (`NETM001`–`NETM008`) + `--triage-incident` (companion to `$9 Product87`) |
+| 155 | **MeshMtlsSpiffe Mini** | [`tools/tripwire-ls216-mesh-mtls-spiffe-mini`](./tools/tripwire-ls216-mesh-mtls-spiffe-mini) | `mesh_mtls_spiffe_mini.py` | 172 PASS | 8-rule STRICT Service Mesh mTLS, SPIFFE/SPIRE SVID TTL, KMS/HSM Root CA & dual-CA overlap validator (`MSHM001`–`MSHM008`) + `--check-spiffe` (companion to `$29 LS-216`) |
+| 156 | **RagTenantInjection Mini** | [`tools/tripwire-ls217-rag-tenant-injection-mini`](./tools/tripwire-ls217-rag-tenant-injection-mini) | `rag_tenant_injection_mini.py` | 172 PASS | 8-rule enterprise RAG VectorDB pre-retrieval tenant isolation, document ACL & indirect prompt injection validator (`RAGM001`–`RAGM008`) + `--check-chunk` (companion to `$24 LS-217`) |
+| 157 | **K8sGpuFinOps Mini** | [`tools/tripwire-ls218-k8s-gpu-finops-mini`](./tools/tripwire-ls218-k8s-gpu-finops-mini) | `k8s_gpu_finops_mini.py` | 172 PASS | 8-rule Kubernetes GPU idle reclaim, NVIDIA MIG, Spot 120s checkpoint drain & scale-to-zero validator (`GPUM001`–`GPUM008`) + `--check-spot` (companion to `$19 LS-218`) |
+| 158 | **SqliteWalFts5Triage Mini** | [`tools/product88-sqlite-wal-fts5-triage-mini`](./tools/product88-sqlite-wal-fts5-triage-mini) | `sqlite_wal_fts5_triage_mini.py` | 172 PASS | 8-rule SQLite WAL mode, `busy_timeout`, `BEGIN IMMEDIATE`, FTS5 sanitization & online backup validator (`SQLM001`–`SQLM008`) + `--triage-incident` (companion to `$9 Product88`) |
 
 ---
 
@@ -375,7 +384,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (15,366 Tests)
+## Running All Built-In Unit Test Suites (16,054 Tests)
 
 ```bash
 for d in tools/*; do
@@ -396,5 +405,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 151 utilities in this repository are released under the [MIT License](./LICENSE).
+All 155 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
