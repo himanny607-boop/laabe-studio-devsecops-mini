@@ -1,10 +1,10 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.33.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.34.0`)
 
-> **🏆 230TH MILESTONE (`LS-230`) & TIER-1 CHARGEBACK/EGRESS/COMPLIANCE/REALTOR SUITE (`v2.33.0` — Wave-95 · `LS-228` 2027 Stripe/Shopify/Amazon Chargeback Evidence Pack Engine + `LS-229` 2027 AWS/Cloudflare/Vercel Serverless Egress & Bill Shock Guard + 🏆 `LS-230` 230th Edition PCI-DSS 4.0/SOC 2/HIPAA Continuous Evidence Engine + `Product92` US Realtor & Airbnb Superhost 100 Scripts/Copy + ROI CLI)** · **171 Free MIT Utilities** · **18,958 / 18,958 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
+> **🚀 175 TOOLS & 19,700+ UNIT TESTS MILESTONE (`v2.34.0` — Wave-96 · `LS-231` Multi-Currency Payout & FX Fee Leakage Auditor + `LS-232` GitHub Actions/Docker/SBOM Secret-Leak CI Gatekeeper + `LS-233` Multi-LLM Prompt Caching & Fallback Cost Router + `Product93` US E-Commerce & SaaS 100 Email Flows Vault + Lift CLI)** · **175 Free MIT Utilities** · **19,708 / 19,708 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
 
-**171 free, MIT-licensed open-source developer & security utilities** (**170 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**175 free, MIT-licensed open-source developer & security utilities** (**174 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **18,958 passing offline unit tests** across 168 test suites (**🏆 171 Tools · 18,958 Unit Tests — Wave-95 `LS-230` 230th Milestone PCI-DSS 4.0/SOC 2/HIPAA Continuous Evidence, Stripe/Shopify/Amazon Chargeback Defense, AWS/Cloudflare/Vercel Egress Guard & US Realtor/Airbnb ROI Suite!**).
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **19,708 passing offline unit tests** across 172 test suites (**🚀 175 Tools · 19,708 Unit Tests — Wave-96 Multi-Currency FX Payout Auditor, GHA/Docker SBOM Secret Gatekeeper, Multi-LLM Prompt Cache Router & US E-Commerce/SaaS 100 Email Flows Suite!**).
 
 ---
 
@@ -143,6 +143,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-228`** | **`$29`** | **2027 Stripe, Shopify & Amazon Automated Chargeback & Dispute Evidence Pack Engine (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 18 Visa/MC/Amex/Stripe/Shopify/Amazon Reason Codes + Visa CE 3.0 Win Scorer & VAMP Monitor + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls228-chargeback-dispute-mini`](./tools/tripwire-ls228-chargeback-dispute-mini) |
 | **`LS-229`** | **`$29`** | **2027 AWS, Cloudflare & Vercel Serverless Egress & Bandwidth Bill Shock Guard (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + Infinite Recursion Graph Detector + 16-Rate Egress/R2 ROI Simulator + Py/TS Edge Circuit Breakers + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls229-serverless-egress-bill-mini`](./tools/tripwire-ls229-serverless-egress-bill-mini) |
 | 🏆 **`LS-230`** | **`$29`** | **2027 230th Edition: PCI-DSS 4.0, SOC 2 & HIPAA Continuous Evidence Collector & Audit Engine (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 18-Control Tri-Framework Crosswalk + SHA-256 Chain-of-Custody & Freshness SLA Sealer + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls230-pci-soc2-hipaa-evidence-mini`](./tools/tripwire-ls230-pci-soc2-hipaa-evidence-mini) |
+| **`Product93`** | **`$12`** | **2027 US E-Commerce & SaaS 100 High-Converting Email Flows, Cart Recovery & Win-Back Vault + Lift CLI** (100 Flows MD/JSON/CSV 100% Parity + 22-Rule SPF/DKIM/DMARC/RFC8058 CLI + Annual Lift Estimator + Dark-Gold HTML + PDF) | [**Storefront / Whop (`$12`) →**](https://whop.com/laabe-studio/) | [`tools/product93-email-flows-lift-mini`](./tools/product93-email-flows-lift-mini) |
+| **`LS-231`** | **`$29`** | **2027 Stripe, Shopify & PayPal Multi-Currency Payout & FX Fee Leakage Auditor (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 16 PSP Corridors + Like-for-Like Routing Savings & SHA-256 Seal + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls231-fx-payout-auditor-mini`](./tools/tripwire-ls231-fx-payout-auditor-mini) |
+| **`LS-232`** | **`$29`** | **2027 GitHub Actions, Docker & Supply-Chain SBOM Secret-Leak CI Gatekeeper (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + SHA-40 Pinning + 7 Secret Regexes + CycloneDX/SPDX SLSA KEV Gate + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls232-sbom-secret-ci-gate-mini`](./tools/tripwire-ls232-sbom-secret-ci-gate-mini) |
+| **`LS-233`** | **`$29`** | **2027 Multi-LLM (OpenAI/Anthropic/Gemini) Prompt Caching & Fallback Cost Router Kit (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 15 AI Models 90% Cache Savings + 3-Cloud Fallback Circuit Breaker + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls233-multillm-cache-router-mini`](./tools/tripwire-ls233-multillm-cache-router-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -163,6 +167,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.34.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.34.0) — **🚀 175 Tools & 19,700+ Unit Tests Milestone (Wave-96 · 175 Tools / 19,708 PASS!)** adding 4 MIT Mini validators for `LS-231` (`FxPayoutAuditor Mini`), `LS-232` (`SbomSecretCiGate Mini`), `LS-233` (`MultiLlmCacheRouter Mini`), and `Product93` (`EmailFlowsLift Mini`) — **175 tools / 19,708/19,708 PASS**
   - [`v2.33.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.33.0) — **🏆 230th Milestone (`LS-230`) & Tier-1 Chargeback/Egress/Compliance/Realtor Suite (Wave-95 · 171 Tools / 18,958 PASS!)** adding 4 MIT Mini validators for `LS-228` (`ChargebackDispute Mini`), `LS-229` (`ServerlessEgressBill Mini`), 🏆 `LS-230` (`PciSoc2HipaaEvidence Mini`), and `Product92` (`RealtorAirbnbRoi Mini`) — **171 tools / 18,958/18,958 PASS**
   - [`v2.32.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.32.0) — **🏆 HISTORIC 18,000+ Single-Repo Unit Tests Milestone (Wave-94 · 167 Tools / 18,208 PASS!)** adding 4 MIT Mini validators for `LS-225` (`LlcScorpBookkeeping Mini`), `LS-226` (`EuAiActNistIso42001 Mini`), `LS-227` (`CloudDbQueryCost Mini`), and `Product91` (`AgencyOutreachPricing Mini`) — **167 tools / 18,208/18,208 PASS**
   - [`v2.31.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.31.0) — **🏆 90th Product Milestone & Tier-1 Tax/K8s/MCP Suite (Wave-93 · 163 Tools / 17,474 PASS!)** adding 4 MIT Mini validators for `LS-222` (`UsTaxEuVat Mini`), `LS-223` (`K8sFinOpsWaste Mini`), `LS-224` (`McpAgentFirewall Mini`), and 🏆 `Product90` (`StripeChurnDunning Mini`) — **163 tools / 17,474/17,474 PASS**
@@ -201,7 +206,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 
 ---
 
-## Complete Catalog of All 171 Free MIT Tools
+## Complete Catalog of All 175 Free MIT Tools
 
 | # | Tool | Directory | Entry Script | Tests | Domain & Offline Scope |
 |---|---|---|---|---|---|
@@ -372,6 +377,10 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 | 172 | **ServerlessEgressBill Mini** | [`tools/tripwire-ls229-serverless-egress-bill-mini`](./tools/tripwire-ls229-serverless-egress-bill-mini) | `serverless_egress_mini.py` | 190 PASS | 8-rule AWS, Cloudflare & Vercel serverless recursion loop, NAT Gateway & Fast Data Transfer bill-shock validator (`EGRSM001`–`EGRSM008`) + `--estimate-savings` (companion to `$29 LS-229`) |
 | 173 | **PciSoc2HipaaEvidence Mini** | [`tools/tripwire-ls230-pci-soc2-hipaa-evidence-mini`](./tools/tripwire-ls230-pci-soc2-hipaa-evidence-mini) | `pci_soc2_hipaa_evidence_mini.py` | 190 PASS | 8-rule 🏆 230th Milestone PCI-DSS 4.0 (Req 6.4.3/11.6.1), SOC 2 & HIPAA continuous evidence & SHA-256 SLA validator (`PSHCM001`–`PSHCM008`) + `--seal-evidence` (companion to `$29 LS-230`) |
 | 174 | **RealtorAirbnbRoi Mini** | [`tools/product92-realtor-airbnb-roi-mini`](./tools/product92-realtor-airbnb-roi-mini) | `realtor_airbnb_roi_mini.py` | 180 PASS | 8-rule US Real Estate Agent & Airbnb Superhost Fair Housing, STR permit, DSCR & Cap-Rate ROI validator (`REARM001`–`REARM008`) + `--estimate-roi` (companion to `$12 Product92`) |
+| 175 | **FxPayoutAuditor Mini** | [`tools/tripwire-ls231-fx-payout-auditor-mini`](./tools/tripwire-ls231-fx-payout-auditor-mini) | `fx_payout_auditor_mini.py` | 190 PASS | 8-rule Stripe, Shopify & PayPal multi-currency FX fee leakage & like-for-like settlement validator (`FXLGM001`–`FXLGM008`) + `--analyze-corridor` (companion to `$29 LS-231`) |
+| 176 | **SbomSecretCiGate Mini** | [`tools/tripwire-ls232-sbom-secret-ci-gate-mini`](./tools/tripwire-ls232-sbom-secret-ci-gate-mini) | `sbom_secret_ci_gate_mini.py` | 190 PASS | 8-rule GitHub Actions SHA-40 pinning, Docker digest, SBOM/SLSA & secret-leak CI gatekeeper (`SBCIM001`–`SBCIM008`) + `--gate-check` (companion to `$29 LS-232`) |
+| 177 | **MultiLlmCacheRouter Mini** | [`tools/tripwire-ls233-multillm-cache-router-mini`](./tools/tripwire-ls233-multillm-cache-router-mini) | `multillm_cache_router_mini.py` | 190 PASS | 8-rule OpenAI/Anthropic/Gemini prompt prefix cache, tiered routing & 3-cloud fallback validator (`LLMRM001`–`LLMRM008`) + `--route-cost` (companion to `$29 LS-233`) |
+| 178 | **EmailFlowsLift Mini** | [`tools/product93-email-flows-lift-mini`](./tools/product93-email-flows-lift-mini) | `email_flows_lift_mini.py` | 180 PASS | 8-rule 2027 bulk-sender deliverability (SPF/DKIM/DMARC/RFC8058) & lifecycle revenue lift validator (`EMFLM001`–`EMFLM008`) + `--estimate-lift` (companion to `$12 Product93`) |
 
 ---
 
@@ -420,7 +429,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (18,958 Tests)
+## Running All Built-In Unit Test Suites (19,708 Tests)
 
 ```bash
 for d in tools/*; do
@@ -441,5 +450,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 171 utilities in this repository are released under the [MIT License](./LICENSE).
+All 175 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
