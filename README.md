@@ -1,10 +1,10 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.21.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.22.0`)
 
-> **🏆 10,700+ Unit Tests & 80th Gumroad Milestone (`v2.21.0` · Wave-83 — `LS-192` LLM Guardrails/PII/Jailbreak Firewall + `LS-193` Docker Rootless/Podman/Distroless Hardening + `LS-194` Webhook Fan-Out/SQS/RabbitMQ Backpressure + `Product80` 80th Edition K8s kubectl/Helm/Kustomize Triage 100-Ref)** · **123 Free MIT Utilities** · **10,708 / 10,708 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
+> **🏆 11,360+ Unit Tests & Wave-84 Milestone (`v2.22.0` · Wave-84 — `LS-195` K8s Multi-Tenant NetworkPolicy/Cilium eBPF Zero-Trust MicroSeg + `LS-196` SaaS Stripe/Paddle Billing Reconciliation/Dunning/Fraud + `LS-197` OpenTelemetry Cost Control/Cardinality/PII Scrub + `Product81` Linux `systemd`/`journalctl`/`ss`/`eBPF` Prod Triage 100-Ref)** · **127 Free MIT Utilities** · **11,361 / 11,361 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
 
-**123 free, MIT-licensed open-source developer & security utilities** (**122 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**127 free, MIT-licensed open-source developer & security utilities** (**126 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **10,708 passing offline unit tests** across 120 test suites (**🏆 123 Tools · 10,700+ Unit Tests Milestone!**).
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **11,361 passing offline unit tests** across 124 test suites (**🏆 127 Tools · 11,361 Unit Tests Milestone!**).
 
 ---
 
@@ -95,6 +95,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-192`** | **`$29`** | **LLM Guardrails, PII Redaction, Jailbreak & System Prompt-Leak Firewall Kit (Py + TS)** (26-Rule SARIF/HTML CLI + Offline `--redact-pii` & Canary Shield + Py/TS Runtime Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls192-llm-guardrails-pii-mini`](./tools/tripwire-ls192-llm-guardrails-pii-mini) |
 | **`LS-193`** | **`$24`** | **Zero-Trust Docker Rootless, Podman & Distroless Image Hardening Kit (Py + TS)** (24-Rule SARIF/HTML CLI + `--grade-image` Distroless/Rootless Scorer + Py/TS Admission & Quadlet Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls193-docker-rootless-distroless-mini`](./tools/tripwire-ls193-docker-rootless-distroless-mini) |
 | **`LS-194`** | **`$19`** | **Webhook Fan-Out, SQS/RabbitMQ Idempotent Worker & Backpressure Kit (Py + TS)** (22-Rule SARIF/HTML CLI + `--sim-backpressure` Queue & Visibility-Timeout Simulator + Py/TS Worker Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls194-webhook-fanout-idempotent-mini`](./tools/tripwire-ls194-webhook-fanout-idempotent-mini) |
+| **`Product81`** | **`$9`** | **Linux `systemd`, `journalctl`, `ss` & `eBPF` Production Triage — 100-Command Ref + 20-Rule CLI & Dark-Gold Offline Generator** (MD/JSON/CSV 100% Parity + `--lookup-triage` + Zero-CDN HTML + PDF) | [**Storefront / Whop (`$9`) →**](https://whop.com/laabe-studio/) | [`tools/product81-linux-systemd-ebpf-triage-mini`](./tools/product81-linux-systemd-ebpf-triage-mini) |
+| **`LS-195`** | **`$29`** | **K8s Multi-Tenant NetworkPolicy & Cilium eBPF Zero-Trust Micro-Segmentation Kit (Py + TS)** (26-Rule SARIF/HTML CLI + `--generate-policy` K8s/Cilium YAML Generator + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls195-k8s-ebpf-microseg-mini`](./tools/tripwire-ls195-k8s-ebpf-microseg-mini) |
+| **`LS-196`** | **`$24`** | **SaaS Stripe & Paddle Billing Reconciliation, Dunning & Subscription Fraud Kit (Py + TS)** (24-Rule SARIF/HTML CLI + Offline 2-Way `--reconcile` & `--simulate-dunning` + Py/TS HMAC/Fraud Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls196-billing-reconcile-dunning-mini`](./tools/tripwire-ls196-billing-reconcile-dunning-mini) |
+| **`LS-197`** | **`$19`** | **OpenTelemetry Cost Control, Tail-Sampling, Cardinality & Log PII Scrub Kit (Py + TS)** (22-Rule SARIF/HTML CLI + `--estimate-cost` & `--scrub-telemetry` + Py/TS Cardinality Circuit-Breaker + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls197-otel-cost-pii-mini`](./tools/tripwire-ls197-otel-cost-pii-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -115,6 +119,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.22.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.22.0) — **🏆 Wave-84 Release (127 Tools / 11,361 PASS — Crossing 30,000+ Network-Wide Unit Tests!)** adding 4 MIT Mini validators for `LS-195` (`K8sEbpfMicroSeg Mini`), `LS-196` (`BillingReconcileDunning Mini`), `LS-197` (`OTelCostPIIGuard Mini`), and `Product81` (`LinuxSystemdEbpfTriage Mini`) — **127 tools / 11,361/11,361 PASS**
   - [`v2.21.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.21.0) — **🏆 Wave-83 Release (`Product80` 80th Edition Milestone · 123 Tools / 10,708 PASS)** adding 4 MIT Mini validators for `LS-192` (`LLMGuardrailsPII Mini`), `LS-193` (`DockerRootlessDistroless Mini`), `LS-194` (`WebhookFanOutIdempotent Mini`), and `Product80` (`K8sKubectlHelmTriage Mini`) — **123 tools / 10,708/10,708 PASS**
   - [`v2.20.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.20.0) — **🏆 10,000+ Open-Source Security Unit Tests Milestone (Wave-82 · `LS-190` 190th Edition Dark-Gold)** adding 4 MIT Mini validators for `LS-189` (`TFOpenTofuPolicy Mini`), `LS-190` (`K8sZeroTrustPSS Mini`), `LS-191` (`GraphQLRESTDoS Mini`), and `Product79` (`SQLWindowCTERef Mini`) — **119 tools / 10,068/10,068 PASS**
   - [`v2.19.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.19.0) — **🚀 Wave-81 Release** adding 4 MIT Mini validators for `LS-186` (`OTelTailSampling Mini`), `LS-187` (`OIDCCosignSLSA Mini`), `LS-188` (`RedisValkeyStampede Mini`), and `Product78` (`LinuxPerfEBPFRef Mini`) — **115 tools / 9,440/9,440 PASS**
@@ -264,6 +269,10 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 | 124 | **DockerRootlessDistroless Mini** | [`tools/tripwire-ls193-docker-rootless-distroless-mini`](./tools/tripwire-ls193-docker-rootless-distroless-mini) | `docker_rootless_distroless_mini.py` | 160 PASS | 8-rule Docker Rootless, Podman & Distroless container hardening validator (`DRDM001`–`DRDM008`) + `--check-rootless` (companion to `$24 LS-193`) |
 | 125 | **WebhookFanOutIdempotent Mini** | [`tools/tripwire-ls194-webhook-fanout-idempotent-mini`](./tools/tripwire-ls194-webhook-fanout-idempotent-mini) | `webhook_fanout_idempotent_mini.py` | 160 PASS | 8-rule Webhook fan-out, SQS/RabbitMQ idempotency & backpressure validator (`WFIM001`–`WFIM008`) + `--check-vis-timeout` (companion to `$19 LS-194`) |
 | 126 | **K8sKubectlHelmTriage Mini** | [`tools/product80-k8s-kubectl-helm-triage-mini`](./tools/product80-k8s-kubectl-helm-triage-mini) | `k8s_kubectl_helm_triage_mini.py` | 160 PASS | **🏆 80th Edition Milestone**: 8-rule Kubernetes `kubectl`, Helm & Kustomize triage validator (`K8TM001`–`K8TM008`) + `--triage-exitcode` (companion to `$9 Product80`) |
+| 127 | **K8sEbpfMicroSeg Mini** | [`tools/tripwire-ls195-k8s-ebpf-microseg-mini`](./tools/tripwire-ls195-k8s-ebpf-microseg-mini) | `k8s_ebpf_microseg_mini.py` | 163 PASS | 8-rule K8s multi-tenant NetworkPolicy & Cilium eBPF zero-trust validator (`K8EM001`–`K8EM008`) + `--generate-policy` (companion to `$29 LS-195`) |
+| 128 | **BillingReconcileDunning Mini** | [`tools/tripwire-ls196-billing-reconcile-dunning-mini`](./tools/tripwire-ls196-billing-reconcile-dunning-mini) | `billing_reconcile_dunning_mini.py` | 162 PASS | 8-rule Stripe/Paddle billing reconciliation, dunning & fraud validator (`BRDM001`–`BRDM008`) + `--reconcile` (companion to `$24 LS-196`) |
+| 129 | **OTelCostPIIGuard Mini** | [`tools/tripwire-ls197-otel-cost-pii-mini`](./tools/tripwire-ls197-otel-cost-pii-mini) | `otel_cost_pii_mini.py` | 165 PASS | 8-rule OpenTelemetry cost control, cardinality & PII scrub validator (`OTCM001`–`OTCM008`) + `--estimate-cost` (companion to `$19 LS-197`) |
+| 130 | **LinuxSystemdEbpfTriage Mini** | [`tools/product81-linux-systemd-ebpf-triage-mini`](./tools/product81-linux-systemd-ebpf-triage-mini) | `linux_systemd_ebpf_triage_mini.py` | 163 PASS | 8-rule Linux `systemd`, `journalctl`, `ss` & `eBPF` prod triage validator (`LSEM001`–`LSEM008`) + `--lookup-triage` (companion to `$9 Product81`) |
 
 ---
 
@@ -312,7 +321,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (10,708 Tests)
+## Running All Built-In Unit Test Suites (11,361 Tests)
 
 ```bash
 for d in tools/*; do
@@ -333,5 +342,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 123 utilities in this repository are released under the [MIT License](./LICENSE).
+All 127 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
