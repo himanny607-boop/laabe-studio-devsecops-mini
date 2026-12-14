@@ -1,10 +1,10 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.20.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.21.0`)
 
-> **🏆 10,000+ Open-Source Security Unit Tests Milestone (`v2.20.0` · Wave-82 — `LS-190` 190th Edition Dark-Gold K8s Zero-Trust + OpenTofu/Terraform Drift & OPA Gate + GraphQL/REST DoS Shield + Postgres/SQLite/DuckDB Window/CTE 100-Query Ref)** · **119 Free MIT Utilities** · **10,068 / 10,068 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
+> **🏆 10,700+ Unit Tests & 80th Gumroad Milestone (`v2.21.0` · Wave-83 — `LS-192` LLM Guardrails/PII/Jailbreak Firewall + `LS-193` Docker Rootless/Podman/Distroless Hardening + `LS-194` Webhook Fan-Out/SQS/RabbitMQ Backpressure + `Product80` 80th Edition K8s kubectl/Helm/Kustomize Triage 100-Ref)** · **123 Free MIT Utilities** · **10,708 / 10,708 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
 
-**119 free, MIT-licensed open-source developer & security utilities** (**118 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**123 free, MIT-licensed open-source developer & security utilities** (**122 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **10,068 passing offline unit tests** across 116 test suites (**🏆 10,000+ Open-Source Security Unit Tests Milestone!**).
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **10,708 passing offline unit tests** across 120 test suites (**🏆 123 Tools · 10,700+ Unit Tests Milestone!**).
 
 ---
 
@@ -91,6 +91,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-189`** | **`$24`** | **OpenTofu & Terraform State Drift, Secret Scan & OPA Policy Gate Kit (Py + TS)** (24-Rule SARIF/HTML CLI + Live State Drift Comparator + Py/TS CI Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls189-tf-opentofu-policy-mini`](./tools/tripwire-ls189-tf-opentofu-policy-mini) |
 | **`LS-190`** | **`$29`** | **🏆 190th Edition Luxury Dark-Gold (`luxury_dark_gold`): Zero-Trust K8s NetworkPolicy, mTLS & Pod Security Kit (Py + TS)** (28-Rule SARIF/HTML CLI + Namespace PSS Restricted & STRICT mTLS Grader + Dark-Gold Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls190-k8s-zerotrust-pss-mini`](./tools/tripwire-ls190-k8s-zerotrust-pss-mini) |
 | **`LS-191`** | **`$19`** | **GraphQL & REST Schema Breaking-Change & Depth-Limit DoS Shield Kit (Py + TS)** (22-Rule SARIF/HTML CLI + Query Depth/Complexity DoS Scorer + Schema Diff Gate + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls191-graphql-rest-dos-mini`](./tools/tripwire-ls191-graphql-rest-dos-mini) |
+| **`Product80`** | **`$9`** | **🏆 80th Edition Milestone: Kubernetes `kubectl`, Helm & Kustomize Production Triage — 100-Command Ref + Offline Generator** (100 Recipes `K8ST001`–`K8ST100` MD/JSON/CSV 100% Parity + 20-Rule K8s Manifest Triage CLI + Zero-CDN Dark-Gold Generator + PDF) | [**Storefront / Whop (`$9`) →**](https://whop.com/laabe-studio/) | [`tools/product80-k8s-kubectl-helm-triage-mini`](./tools/product80-k8s-kubectl-helm-triage-mini) |
+| **`LS-192`** | **`$29`** | **LLM Guardrails, PII Redaction, Jailbreak & System Prompt-Leak Firewall Kit (Py + TS)** (26-Rule SARIF/HTML CLI + Offline `--redact-pii` & Canary Shield + Py/TS Runtime Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls192-llm-guardrails-pii-mini`](./tools/tripwire-ls192-llm-guardrails-pii-mini) |
+| **`LS-193`** | **`$24`** | **Zero-Trust Docker Rootless, Podman & Distroless Image Hardening Kit (Py + TS)** (24-Rule SARIF/HTML CLI + `--grade-image` Distroless/Rootless Scorer + Py/TS Admission & Quadlet Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls193-docker-rootless-distroless-mini`](./tools/tripwire-ls193-docker-rootless-distroless-mini) |
+| **`LS-194`** | **`$19`** | **Webhook Fan-Out, SQS/RabbitMQ Idempotent Worker & Backpressure Kit (Py + TS)** (22-Rule SARIF/HTML CLI + `--sim-backpressure` Queue & Visibility-Timeout Simulator + Py/TS Worker Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls194-webhook-fanout-idempotent-mini`](./tools/tripwire-ls194-webhook-fanout-idempotent-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -111,6 +115,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.21.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.21.0) — **🏆 Wave-83 Release (`Product80` 80th Edition Milestone · 123 Tools / 10,708 PASS)** adding 4 MIT Mini validators for `LS-192` (`LLMGuardrailsPII Mini`), `LS-193` (`DockerRootlessDistroless Mini`), `LS-194` (`WebhookFanOutIdempotent Mini`), and `Product80` (`K8sKubectlHelmTriage Mini`) — **123 tools / 10,708/10,708 PASS**
   - [`v2.20.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.20.0) — **🏆 10,000+ Open-Source Security Unit Tests Milestone (Wave-82 · `LS-190` 190th Edition Dark-Gold)** adding 4 MIT Mini validators for `LS-189` (`TFOpenTofuPolicy Mini`), `LS-190` (`K8sZeroTrustPSS Mini`), `LS-191` (`GraphQLRESTDoS Mini`), and `Product79` (`SQLWindowCTERef Mini`) — **119 tools / 10,068/10,068 PASS**
   - [`v2.19.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.19.0) — **🚀 Wave-81 Release** adding 4 MIT Mini validators for `LS-186` (`OTelTailSampling Mini`), `LS-187` (`OIDCCosignSLSA Mini`), `LS-188` (`RedisValkeyStampede Mini`), and `Product78` (`LinuxPerfEBPFRef Mini`) — **115 tools / 9,440/9,440 PASS**
   - [`v2.18.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.18.0) — **🏆 Wave-80 Platinum Grand Slam** adding 3 MIT Mini validators for `LS-184` (`MultiAgentGuardrail Mini`), `LS-185` (`Platinum80thSchemaMigrationGate Mini` · `platinum_80th`), and `Product77` (`ReverseProxyTLS13Ref Mini`) — **111 tools / 8,840/8,840 PASS**
@@ -255,6 +260,10 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 | 120 | **K8sZeroTrustPSS Mini** | [`tools/tripwire-ls190-k8s-zerotrust-pss-mini`](./tools/tripwire-ls190-k8s-zerotrust-pss-mini) | `k8s_zerotrust_pss_mini.py` | 160 PASS | 8-rule Zero-Trust K8s NetworkPolicy, STRICT mTLS & PSS Restricted validator (`ZKPM001`–`ZKPM008`) + `--check-pss` (companion to `$29 LS-190` 190th Dark-Gold) |
 | 121 | **GraphQLRESTDoS Mini** | [`tools/tripwire-ls191-graphql-rest-dos-mini`](./tools/tripwire-ls191-graphql-rest-dos-mini) | `graphql_rest_dos_mini.py` | 156 PASS | 8-rule GraphQL query depth/complexity DoS & REST breaking-change validator (`GQLM001`–`GQLM008`) + `--calc-depth` (companion to `$19 LS-191`) |
 | 122 | **SQLWindowCTERef Mini** | [`tools/product79-sql-window-cte-ref-mini`](./tools/product79-sql-window-cte-ref-mini) | `sql_window_cte_mini.py` | 156 PASS | 8-rule Postgres/SQLite/DuckDB window function & CTE performance validator (`SQLM001`–`SQLM008`) + `--check-window` (companion to `$9 Product79`) |
+| 123 | **LLMGuardrailsPII Mini** | [`tools/tripwire-ls192-llm-guardrails-pii-mini`](./tools/tripwire-ls192-llm-guardrails-pii-mini) | `llm_guardrails_pii_mini.py` | 160 PASS | 8-rule LLM PII redaction, jailbreak & prompt-leak firewall validator (`LGFM001`–`LGFM008`) + `--redact-pii` (companion to `$29 LS-192`) |
+| 124 | **DockerRootlessDistroless Mini** | [`tools/tripwire-ls193-docker-rootless-distroless-mini`](./tools/tripwire-ls193-docker-rootless-distroless-mini) | `docker_rootless_distroless_mini.py` | 160 PASS | 8-rule Docker Rootless, Podman & Distroless container hardening validator (`DRDM001`–`DRDM008`) + `--check-rootless` (companion to `$24 LS-193`) |
+| 125 | **WebhookFanOutIdempotent Mini** | [`tools/tripwire-ls194-webhook-fanout-idempotent-mini`](./tools/tripwire-ls194-webhook-fanout-idempotent-mini) | `webhook_fanout_idempotent_mini.py` | 160 PASS | 8-rule Webhook fan-out, SQS/RabbitMQ idempotency & backpressure validator (`WFIM001`–`WFIM008`) + `--check-vis-timeout` (companion to `$19 LS-194`) |
+| 126 | **K8sKubectlHelmTriage Mini** | [`tools/product80-k8s-kubectl-helm-triage-mini`](./tools/product80-k8s-kubectl-helm-triage-mini) | `k8s_kubectl_helm_triage_mini.py` | 160 PASS | **🏆 80th Edition Milestone**: 8-rule Kubernetes `kubectl`, Helm & Kustomize triage validator (`K8TM001`–`K8TM008`) + `--triage-exitcode` (companion to `$9 Product80`) |
 
 ---
 
@@ -303,7 +312,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (10,068 Tests)
+## Running All Built-In Unit Test Suites (10,708 Tests)
 
 ```bash
 for d in tools/*; do
@@ -324,5 +333,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 119 utilities in this repository are released under the [MIT License](./LICENSE).
+All 123 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
