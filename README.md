@@ -1,10 +1,10 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.46.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.47.0`)
 
-> **🏆 WAVE-108 223-TOOL & 28,708-TEST MILESTONE (`v2.46.0` — Wave-108 · `LS-267` Stripe/Shopify Subscription Proration & ASC 606 Auditor + `LS-268` Multi-Cloud Serverless Cold-Start & Cost Optimizer + `LS-269` Enterprise Git/CI/CD SLSA Level-3 Provenance Guard + `Product105` US DTC 100 SMS, Upsell & VIP Retention Flows + LTV CLI)** · **223 Free MIT Utilities** · **28,708 / 28,708 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
+> **🏆 WAVE-109 227-TOOL & 29,458-TEST MILESTONE (`v2.47.0` — Wave-109 · 🏆 `LS-270` 270th Ed. Multi-Region Stripe/Adyen/PayPal Payment Failover & Fee-Routing Optimizer + `LS-271` AWS/GCP/Azure Cloud Backup & Orphan Snapshot Auditor + `LS-272` Enterprise AI Agent Sandbox, SSRF Egress & Tool-Call Policy Guard + `Product106` US B2B SaaS 100 PLG Paywall, Free-Trial & Annual-Upgrade Copy Vault + CLI)** · **227 Free MIT Utilities** · **29,458 / 29,458 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
 
-**223 free, MIT-licensed open-source developer & security utilities** (**222 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**227 free, MIT-licensed open-source developer & security utilities** (**226 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **28,708 passing offline unit tests** across 220 test suites (**🏆 Wave-108: 223 Tools / 28,708 Unit Tests — ASC 606 Proration, Serverless FinOps, SLSA Level-3 Provenance & DTC LTV Suite!**).
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **29,458 passing offline unit tests** across 224 test suites (**🏆 Wave-109: 227 Tools / 29,458 Unit Tests — 🏆 270th Payment Failover Mesh, Cloud Backup FinOps, AI Agent SSRF Sandbox & B2B PLG Conversion Suite!**).
 
 ---
 
@@ -193,6 +193,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-268`** | **`$29`** | **2027 Multi-Cloud Serverless Cold-Start, Memory Right-Sizing & Lambda/CloudRun Cost Optimizer (Py + TS)** (28-Rule ARM64/SnapStart/PowerTune/Zero-NAT CLI + 16 Serverless Profiles + FinOps Gate + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls268-serverless-finops-mini`](./tools/tripwire-ls268-serverless-finops-mini) |
 | **`LS-269`** | **`$29`** | **2027 Enterprise Git, CI/CD & Artifact Provenance SLSA Level-3 Attestation Guard (Py + TS)** (28-Rule 40-Hex-SHA/OIDC-Sigstore/Rekor/Ephemeral-Runner CLI + 16 SLSA Profiles + Provenance Gate + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls269-slsa-provenance-mini`](./tools/tripwire-ls269-slsa-provenance-mini) |
 | **`Product105`** | **`$12`** | **2027 US E-Commerce & DTC Brand 100 SMS, Post-Purchase Upsell & VIP Loyalty Retention Flows + LTV CLI** (100 Flows JSON/CSV/MD + 22-Rule LTV CLI + Offline Explorer + 187 Tests + PDF) | [**Storefront / Whop (`$12`) →**](https://whop.com/laabe-studio/) | [`tools/product105-dtc-ltv-mini`](./tools/product105-dtc-ltv-mini) |
+| 🏆 **`LS-270`** | **`$29`** | **2027 270th Edition: Multi-Region Stripe, Adyen & PayPal Payment Failover & Fee-Routing Optimizer (Py + TS)** (28-Rule Multi-PSP/Token-Vault/Idempotency/Durbin/IC++ CLI + 16 Routing Profiles + Failover Gate + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls270-payment-routing-mini`](./tools/tripwire-ls270-payment-routing-mini) |
+| **`LS-271`** | **`$29`** | **2027 AWS, GCP & Azure Cloud Backup, Snapshot Orphan & Storage-Retention Cost Auditor (Py + TS)** (28-Rule Orphan-Snap/WORM-Lock/CMK/Lifecycle-Tiering CLI + 16 FinOps Profiles + Retention Gate + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls271-cloud-backup-mini`](./tools/tripwire-ls271-cloud-backup-mini) |
+| **`LS-272`** | **`$29`** | **2027 Enterprise AI Agent Sandbox, SSRF Egress & Tool-Call Policy Enforcement Guard (Py + TS)** (28-Rule MicroVM/RFC1918-IMDS-Blackhole/DNS-Pin/HITL-Gate CLI + 16 Sandbox Profiles + SSRF Gate + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls272-agent-sandbox-mini`](./tools/tripwire-ls272-agent-sandbox-mini) |
+| **`Product106`** | **`$12`** | **2027 US B2B SaaS 100 Product-Led Growth (PLG) Paywall, Free-Trial & Annual-Upgrade Copy Vault + Conversion CLI** (100 Templates JSON/CSV/MD + 22-Rule PLG ARR CLI + Offline Explorer + 187 Tests + PDF) | [**Storefront / Whop (`$12`) →**](https://whop.com/laabe-studio/) | [`tools/product106-plg-conversion-mini`](./tools/product106-plg-conversion-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -213,6 +217,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.47.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.47.0) — **🏆 Wave-109 227-Tool & 29,458-Test Milestone (`LS-270` 270th Ed.)!** adding 4 MIT Mini validators for `LS-270` (`PaymentRouting Mini`), `LS-271` (`CloudBackup Mini`), `LS-272` (`AgentSandbox Mini`), and `Product106` (`PlgConversion Mini`) — **227 tools / 29,458/29,458 PASS**
   - [`v2.46.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.46.0) — **🏆 Wave-108 223-Tool & 28,708-Test Milestone!** adding 4 MIT Mini validators for `LS-267` (`ProrationAsc606 Mini`), `LS-268` (`ServerlessFinOps Mini`), `LS-269` (`SlsaProvenance Mini`), and `Product105` (`DtcLtv Mini`) — **223 tools / 28,708/28,708 PASS**
   - [`v2.45.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.45.0) — **🏆 Wave-107 219-Tool & 27,958-Test Milestone!** adding 4 MIT Mini validators for `LS-264` (`RefundPromoFraud Mini`), `LS-265` (`K8sTenantGpu Mini`), `LS-266` (`VendorTprm Mini`), and `Product104` (`SponsorCpm Mini`) — **219 tools / 27,958/27,958 PASS**
   - [`v2.44.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.43.0) — **🏆 Wave-105 260th Milestone (`LS-260`), `211` Tools & `26,458` PASS!** adding 4 MIT Mini validators for `LS-258` (`UsageTokenBilling Mini`), `LS-259` (`EgressNatSlasher Mini`), 🏆 `LS-260` (`IsoSoc2Dora260th Mini`), and `Product102` (`NrrRetention Mini`) — **211 tools / 26,458/26,458 PASS**
@@ -486,6 +491,10 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 | 224 | **ServerlessFinOps Mini** | [`tools/tripwire-ls268-serverless-finops-mini`](./tools/tripwire-ls268-serverless-finops-mini) | `serverless_finops_mini.py` | 190 PASS | 8-rule ARM64 Graviton, >=0.85 power-tuning, SnapStart/CPU-boost, zero VPC NAT, concurrency cap, <=50MB bundle, <=30s sync timeout & loop break (`SVLSM001`–`SVLSM008`) + `--analyze-serverless` (companion to `$29 LS-268`) |
 | 225 | **SlsaProvenance Mini** | [`tools/tripwire-ls269-slsa-provenance-mini`](./tools/tripwire-ls269-slsa-provenance-mini) | `slsa_provenance_mini.py` | 190 PASS | 8-rule 40-hex SHA pinning, SLSA v1.0 L3 provenance, keyless OIDC Sigstore, Rekor TLog, ephemeral runner, signed commits, >=2 rev & admission gate (`SLSAM001`–`SLSAM008`) + `--analyze-slsa` (companion to `$29 LS-269`) |
 | 226 | **DtcLtv Mini** | [`tools/product105-dtc-ltv-mini`](./tools/product105-dtc-ltv-mini) | `dtc_ltv_mini.py` | 180 PASS | 8-rule TCPA double opt-in, quiet hours, 1-click upsell, >=28% 90d repeat, VIP top-10% tier, <=4 SMS/mo, >=55% margin & depletion trigger (`DTCFM001`–`DTCFM008`) + `--estimate-ltv` (companion to `$12 Product105`) |
+| 227 | **PaymentRouting Mini** | [`tools/tripwire-ls270-payment-routing-mini`](./tools/tripwire-ls270-payment-routing-mini) | `payment_routing_mini.py` | 190 PASS | 8-rule multi-PSP failover, agnostic token vault, soft-decline reroute, idempotency, local acquiring, HMAC webhook, PCI SAQ-A & Durbin debit (`PAYRM001`–`PAYRM008`) + `--analyze-routing` (companion to `$29 LS-270` 🏆 270th) |
+| 228 | **CloudBackup Mini** | [`tools/tripwire-ls271-cloud-backup-mini`](./tools/tripwire-ls271-cloud-backup-mini) | `cloud_backup_mini.py` | 190 PASS | 8-rule orphan snapshot purge, unattached disk GC, immutable WORM lock, cross-account DR, KMS CMK, restore drill, lifecycle & zero public snaps (`BKUPM001`–`BKUPM008`) + `--analyze-backup` (companion to `$29 LS-271`) |
+| 229 | **AgentSandbox Mini** | [`tools/tripwire-ls272-agent-sandbox-mini`](./tools/tripwire-ls272-agent-sandbox-mini) | `agent_sandbox_mini.py` | 190 PASS | 8-rule MicroVM/gVisor sandbox, RFC1918/loopback block, IMDS blackhole, DNS rebinding pin, tool allowlist, zero docker.sock, proxy creds & HITL (`AGSBM001`–`AGSBM008`) + `--analyze-sandbox` (companion to `$29 LS-272`) |
+| 230 | **PlgConversion Mini** | [`tools/product106-plg-conversion-mini`](./tools/product106-plg-conversion-mini) | `plg_conversion_mini.py` | 180 PASS | 8-rule <=10m TTV, 14d reverse trial, >=17% annual discount, paywall ROI preview, 80% quota warn, cardless trial & graceful downgrade (`PLGM001`–`PLGM008`) + `--estimate-plg` (companion to `$12 Product106`) |
 
 ---
 
@@ -534,7 +543,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (28,708 Tests)
+## Running All Built-In Unit Test Suites (29,458 Tests)
 
 ```bash
 for d in tools/*; do
@@ -555,5 +564,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 223 utilities in this repository are released under the [MIT License](./LICENSE).
+All 227 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
