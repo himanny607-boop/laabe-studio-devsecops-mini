@@ -1,10 +1,10 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.17.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.18.0`)
 
-> **🚀 Wave-79 Release (`v2.17.0` — Edge RateLimit + SOC2/ISO27001 + Zero-Trust APIKey/RBAC + SQLite WAL/FTS5)** · **108 Free MIT Utilities** · **8,390 / 8,390 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
+> **🏆 Wave-80 Platinum Grand Slam (`v2.18.0` — Multi-Agent Guardrail + 80th Wave Platinum Schema Migration Gate + Nginx/Caddy/CF Tunnel TLS 1.3)** · **111 Free MIT Utilities** · **8,840 / 8,840 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
 
-**108 free, MIT-licensed open-source developer & security utilities** (**107 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**111 free, MIT-licensed open-source developer & security utilities** (**110 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **8,390 passing offline unit tests** across 105 test suites.
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **8,840 passing offline unit tests** across 108 test suites.
 
 ---
 
@@ -80,6 +80,9 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-181`** | **`$24`** | **Cloudflare Workers, D1 & R2 Edge Rate-Limit & Bot Defense Kit (Py + TS)** (24-Rule SARIF/HTML CLI + Sliding-Window Limiter, Turnstile/HMAC Verifier & R2 Path Sanitizer Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls181-cf-edge-ratelimit-mini`](./tools/tripwire-ls181-cf-edge-ratelimit-mini) |
 | **`LS-182`** | **`$29`** | **SOC2 Type II & ISO 27001:2022 Automated Evidence & Control Auditor Kit (Py + TS · B2B Flagship)** (26-Rule Dual-Framework Crosswalk CLI + SHA-256 Evidence Sealer & 90-Day Freshness Gate + Zero-CDN Workbench + PDF; Educational Readiness Utility Only — Not Formal CPA Attestation) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls182-soc2-iso27001-evidence-mini`](./tools/tripwire-ls182-soc2-iso27001-evidence-mini) |
 | **`LS-183`** | **`$19`** | **FastAPI & Next.js Zero-Trust API Key Rotation, RBAC & Tamper-Evident AuditLog Kit (Py + TS)** (22-Rule SARIF/HTML CLI + Dual-Key Grace Rotation, Deny-by-Default RBAC & SHA-256 Hash-Chain Verifier + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls183-zerotrust-apikey-rbac-mini`](./tools/tripwire-ls183-zerotrust-apikey-rbac-mini) |
+| **`Product77`** | **`$9`** | **2027 Nginx, Caddy, Cloudflare Tunnel & TLS 1.3 Reverse Proxy — 100-Ref Playbook + Offline Generator** (100 Recipes `PRXY001`–`PRXY100` MD/JSON/CSV 100% Parity + 20-Rule Security Auditor CLI + Zero-CDN Config Generator + PDF) | [**Storefront / Whop (`$9`) →**](https://whop.com/laabe-studio/) | [`tools/product77-reverseproxy-tls13-ref-mini`](./tools/product77-reverseproxy-tls13-ref-mini) |
+| **`LS-184`** | **`$29`** | **Multi-Agent Tool-Call Guardrail, Loop Breaker & Cost-Cap Kit (LangGraph/CrewAI/MCP · Py + TS)** (26-Rule SARIF/HTML CLI + Consecutive/Ping-Pong Loop Breaker + Integer Micro-USD Cost-Cap Runtime Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls184-multiagent-guardrail-mini`](./tools/tripwire-ls184-multiagent-guardrail-mini) |
+| **`LS-185`** | **`$29`** | **🏆 80th Wave Platinum Milestone (`platinum_80th`): Zero-Downtime Expand-Contract Schema Migration & Auto-Rollback Gate (Postgres/SQLite · Py + TS)** (28-Rule DDL/Rollback Gate CLI + Live SQLite Up/Down Dry-Run Engine + Platinum Dark-Gold Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls185-platinum-schema-migration-mini`](./tools/tripwire-ls185-platinum-schema-migration-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -100,6 +103,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.18.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.18.0) — **🏆 Wave-80 Platinum Grand Slam** adding 3 MIT Mini validators for `LS-184` (`MultiAgentGuardrail Mini`), `LS-185` (`Platinum80thSchemaMigrationGate Mini` · `platinum_80th`), and `Product77` (`ReverseProxyTLS13Ref Mini`) — **111 tools / 8,840/8,840 PASS**
   - [`v2.17.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.17.0) — **🚀 Wave-79 Release** adding 4 MIT Mini validators for `LS-181` (`CFEdgeRateLimit Mini`), `LS-182` (`SOC2ISO27001Evidence Mini`), `LS-183` (`ZeroTrustAPIKeyRBAC Mini`), and `Product76` (`SQLiteWALFTS5Tuning Mini`) — **108 tools / 8,390/8,390 PASS**
   - [`v2.16.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.16.0) — **💎 Wave-78 Milestone Release** adding 4 MIT Mini validators for `LS-178`, `LS-179`, `LS-180` (180th Dark-Gold), and `Product75` (75th Diamond) — **104 tools / 7,846/7,846 PASS**
   - [`v2.15.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.15.0) — **🏆 Historic 100th Open-Source Tool Milestone (Wave-77)** release adding 4 MIT Mini validators for `LS-175` (`MCPScaffoldGuardrail Mini`), `LS-176` (`TokenCostWatchdog Mini`), `LS-177` (`ScheduleCCSVCategorizer Mini`), and `Product74` (`ObsidianVaultAI Mini`) — **100 tools / 7,302/7,302 PASS**
@@ -230,6 +234,9 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 | 109 | **StripeWebhookBilling Mini** | [`tools/tripwire-ls179-stripe-webhook-billing-mini`](./tools/tripwire-ls179-stripe-webhook-billing-mini) | `stripe_webhook_billing_mini.py` | 136 PASS | 8-rule Stripe Webhook HMAC, SQLite idempotency, metering & churn recovery validator (`SBIM001`–`SBIM008`) (companion to `$29 LS-179`) |
 | 110 | **MultiCloudIAMDrift Mini** | [`tools/tripwire-ls180-multicloud-iam-drift-mini`](./tools/tripwire-ls180-multicloud-iam-drift-mini) | `multicloud_iam_drift_mini.py` | 136 PASS | 🏆 **180th Edition Dark-Gold Companion**: 8-rule AWS/GCP/Cloudflare IAM least-privilege & drift validator (`MIAM001`–`MIAM008`) (companion to `$29 LS-180`) |
 | 111 | **CICDSupplyChainRef Mini** | [`tools/product75-cicd-supplychain-ref-mini`](./tools/product75-cicd-supplychain-ref-mini) | `cicd_supplychain_ref_mini.py` | 136 PASS | 💎 **75th Edition Diamond Companion**: 8-rule GitHub Actions & supply-chain CI/CD validator (`CSCM001`–`CSCM008`) + SHA-pin checker (companion to `$9 Product75`) |
+| 112 | **MultiAgentGuardrail Mini** | [`tools/tripwire-ls184-multiagent-guardrail-mini`](./tools/tripwire-ls184-multiagent-guardrail-mini) | `multiagent_guardrail_mini.py` | 150 PASS | 8-rule LangGraph/CrewAI/MCP tool-call guardrail, loop-breaker & micro-USD cost-cap validator (`MAGM001`–`MAGM008`) (companion to `$29 LS-184`) |
+| 113 | **Platinum80thSchemaMigrationGate Mini** | [`tools/tripwire-ls185-platinum-schema-migration-mini`](./tools/tripwire-ls185-platinum-schema-migration-mini) | `schema_migration_gate_mini.py` | 150 PASS | 🏆 **80th Wave Platinum Companion (`platinum_80th`)**: 8-rule Postgres/SQLite Expand-Contract DDL & rollback validator (`MIGM001`–`MIGM008`) + live SQLite dry-run (companion to `$29 LS-185`) |
+| 114 | **ReverseProxyTLS13Ref Mini** | [`tools/product77-reverseproxy-tls13-ref-mini`](./tools/product77-reverseproxy-tls13-ref-mini) | `reverseproxy_tls13_mini.py` | 150 PASS | 8-rule Nginx, Caddy, Cloudflare Tunnel & TLS 1.3 security validator (`RPXM001`–`RPXM008`) + catch-all checker (companion to `$9 Product77`) |
 
 ---
 
@@ -278,7 +285,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (8,390 Tests)
+## Running All Built-In Unit Test Suites (8,840 Tests)
 
 ```bash
 for d in tools/*; do
@@ -299,5 +306,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 108 utilities in this repository are released under the [MIT License](./LICENSE).
+All 111 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
