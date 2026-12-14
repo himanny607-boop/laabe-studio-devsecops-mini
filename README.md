@@ -1,10 +1,10 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.35.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.36.0`)
 
-> **🏆 HISTORIC 20,000+ SINGLE-REPO UNIT TESTS MILESTONE (`v2.35.0` — Wave-97 · `LS-234` SaaS MRR/ARR & Churn Cohort Engine + `LS-235` TF/K8s/AWS IAM Drift & Blast-Radius Auditor + `LS-236` AI RAG Vector DB Hallucination/Latency/Cost Profiler + `Product94` US Agency 100 SOW/SLA Vault + Margin CLI)** · **179 Free MIT Utilities** · **20,458 / 20,458 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
+> **🏆 21,200+ SINGLE-REPO UNIT TESTS MILESTONE (`v2.36.0` — Wave-98 · `LS-237` Stripe/Shopify/Meta/Google True Contribution Margin & ROAS Engine + `LS-238` Cloud GPU AWS/GCP/RunPod/Lambda Idle Burn Auditor + `LS-239` GDPR/CCPA/CPRA Automated DSAR & Consent Engine + `Product95` US SaaS 100 Landing/Pricing/Upsell Vault + CRO CLI)** · **183 Free MIT Utilities** · **21,208 / 21,208 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
 
-**179 free, MIT-licensed open-source developer & security utilities** (**178 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**183 free, MIT-licensed open-source developer & security utilities** (**182 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **20,458 passing offline unit tests** across 176 test suites (**🏆 179 Tools · 20,458 Unit Tests — Historic 20,000+ Single-Repo Milestone · Wave-97 SaaS MRR/Churn Cohort Engine, TF/K8s/IAM Blast Auditor, AI RAG Vector DB Profiler & US Agency 100 SOW/SLA Margin Suite!**).
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **21,208 passing offline unit tests** across 180 test suites (**🏆 183 Tools · 21,208 Unit Tests — Wave-98 Contribution Margin/ROAS Engine, Cloud GPU Idle Burn Auditor, GDPR/CCPA/CPRA DSAR Engine & US SaaS 100 CRO Swipe Suite!**).
 
 ---
 
@@ -151,6 +151,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-234`** | **`$29`** | **2027 Stripe, Paddle & Lemon Squeezy SaaS MRR/ARR & Churn Cohort Analytics Engine (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 16 PSP Cohort Profiles + NRR/GRR & Dunning Recovery Simulator + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls234-mrr-churn-cohort-mini`](./tools/tripwire-ls234-mrr-churn-cohort-mini) |
 | **`LS-235`** | **`$29`** | **2027 Terraform, Kubernetes & AWS IAM Least-Privilege Drift & Blast-Radius Auditor (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 16 Blast-Radius Profiles + CI Merge Gate & Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls235-iam-drift-blast-mini`](./tools/tripwire-ls235-iam-drift-blast-mini) |
 | **`LS-236`** | **`$29`** | **2027 AI RAG Vector DB (Pinecone/pgvector/Qdrant) Hallucination, Latency & Cost Profiler (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 16 Vector Index Profiles + p95/Recall/Cost Simulator + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls236-rag-vectordb-profiler-mini`](./tools/tripwire-ls236-rag-vectordb-profiler-mini) |
+| **`Product95`** | **`$12`** | **2027 US SaaS & Digital Product 100 High-Converting Landing Page, Pricing & Upsell Swipe Vault + CRO CLI** (100 Swipes MD/JSON/CSV 100% Parity + 22-Rule CRO/Pricing CLI + Funnel Lift Estimator + Dark-Gold HTML + PDF) | [**Storefront / Whop (`$12`) →**](https://whop.com/laabe-studio/) | [`tools/product95-cro-swipe-lift-mini`](./tools/product95-cro-swipe-lift-mini) |
+| **`LS-237`** | **`$29`** | **2027 Stripe, Shopify & Meta/Google Ads True Contribution Margin & ROAS Attribution Engine (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 16 Vertical Profiles + CM3/MER/Breakeven ROAS Simulator + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls237-contribution-margin-mini`](./tools/tripwire-ls237-contribution-margin-mini) |
+| **`LS-238`** | **`$29`** | **2027 Cloud GPU (AWS/GCP/RunPod/Lambda) LLM Training & Inference Idle Burn Auditor (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 16 GPU Cluster Profiles + Spot/Auto-Stop & $/1M Tokens Simulator + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls238-gpu-idle-burn-mini`](./tools/tripwire-ls238-gpu-idle-burn-mini) |
+| **`LS-239`** | **`$29`** | **2027 GDPR, CCPA & CPRA Automated DSAR & Cookie Consent Compliance Engine (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 16 Regulatory Profiles + GPC/Consent Mode v2 & DSAR SLA Simulator + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls239-gdpr-ccpa-dsar-mini`](./tools/tripwire-ls239-gdpr-ccpa-dsar-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -171,6 +175,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.36.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.36.0) — **🏆 21,200+ Single-Repo Unit Tests Milestone (Wave-98 · 183 Tools / 21,208 PASS!)** adding 4 MIT Mini validators for `LS-237` (`ContributionMargin Mini`), `LS-238` (`GpuIdleBurn Mini`), `LS-239` (`GdprCcpaDsar Mini`), and `Product95` (`CroSwipeLift Mini`) — **183 tools / 21,208/21,208 PASS**
   - [`v2.35.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.35.0) — **🏆 HISTORIC 20,000+ Single-Repo Unit Tests Milestone (Wave-97 · 179 Tools / 20,458 PASS!)** adding 4 MIT Mini validators for `LS-234` (`MrrChurnCohort Mini`), `LS-235` (`IamDriftBlast Mini`), `LS-236` (`RagVectorDbProfiler Mini`), and `Product94` (`AgencySowMargin Mini`) — **179 tools / 20,458/20,458 PASS**
   - [`v2.34.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.34.0) — **🚀 175 Tools & 19,700+ Unit Tests Milestone (Wave-96 · 175 Tools / 19,708 PASS!)** adding 4 MIT Mini validators for `LS-231` (`FxPayoutAuditor Mini`), `LS-232` (`SbomSecretCiGate Mini`), `LS-233` (`MultiLlmCacheRouter Mini`), and `Product93` (`EmailFlowsLift Mini`) — **175 tools / 19,708/19,708 PASS**
   - [`v2.33.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.33.0) — **🏆 230th Milestone (`LS-230`) & Tier-1 Chargeback/Egress/Compliance/Realtor Suite (Wave-95 · 171 Tools / 18,958 PASS!)** adding 4 MIT Mini validators for `LS-228` (`ChargebackDispute Mini`), `LS-229` (`ServerlessEgressBill Mini`), 🏆 `LS-230` (`PciSoc2HipaaEvidence Mini`), and `Product92` (`RealtorAirbnbRoi Mini`) — **171 tools / 18,958/18,958 PASS**
@@ -390,6 +395,10 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 | 180 | **IamDriftBlast Mini** | [`tools/tripwire-ls235-iam-drift-blast-mini`](./tools/tripwire-ls235-iam-drift-blast-mini) | `iam_drift_blast_mini.py` | 190 PASS | 8-rule Terraform state drift, Kubernetes PSS/RBAC & AWS IAM least-privilege blast-radius validator (`IAMDM001`–`IAMDM008`) + `--analyze-blast` (companion to `$29 LS-235`) |
 | 181 | **RagVectorDbProfiler Mini** | [`tools/tripwire-ls236-rag-vectordb-profiler-mini`](./tools/tripwire-ls236-rag-vectordb-profiler-mini) | `rag_vectordb_profiler_mini.py` | 190 PASS | 8-rule Pinecone, pgvector & Qdrant hallucination cutoff, tenant filter, p95 latency & quantization profiler (`RAGVM001`–`RAGVM008`) + `--profile-rag` (companion to `$29 LS-236`) |
 | 182 | **AgencySowMargin Mini** | [`tools/product94-agency-sow-margin-mini`](./tools/product94-agency-sow-margin-mini) | `agency_sow_margin_mini.py` | 180 PASS | 8-rule US B2B consulting & agency deposit, change-order, IP carveout, liability cap & gross-margin validator (`SOWMM001`–`SOWMM008`) + `--estimate-margin` (companion to `$12 Product94`) |
+| 183 | **ContributionMargin Mini** | [`tools/tripwire-ls237-contribution-margin-mini`](./tools/tripwire-ls237-contribution-margin-mini) | `contribution_margin_mini.py` | 190 PASS | 8-rule Stripe, Shopify & Meta/Google Ads tax stripping, landed COGS, 3PL, CAPI dedup & CM3/MER validator (`CMROM001`–`CMROM008`) + `--analyze-margin` (companion to `$29 LS-237`) |
+| 184 | **GpuIdleBurn Mini** | [`tools/tripwire-ls238-gpu-idle-burn-mini`](./tools/tripwire-ls238-gpu-idle-burn-mini) | `gpu_idle_burn_mini.py` | 190 PASS | 8-rule AWS/GCP/RunPod/Lambda idle autostop, Spot checkpointing, FP8 & vLLM batching validator (`GPUBM001`–`GPUBM008`) + `--analyze-burn` (companion to `$29 LS-238`) |
+| 185 | **GdprCcpaDsar Mini** | [`tools/tripwire-ls239-gdpr-ccpa-dsar-mini`](./tools/tripwire-ls239-gdpr-ccpa-dsar-mini) | `gdpr_ccpa_dsar_mini.py` | 190 PASS | 8-rule GDPR 30d DSAR SLA, Sec-GPC signal, prior opt-in & Consent Mode v2 validator (`DSARM001`–`DSARM008`) + `--analyze-dsar` (companion to `$29 LS-239`) |
+| 186 | **CroSwipeLift Mini** | [`tools/product95-cro-swipe-lift-mini`](./tools/product95-cro-swipe-lift-mini) | `cro_swipe_lift_mini.py` | 180 PASS | 8-rule SaaS landing 5s clarity, 3-tier pricing, <=4-field checkout & receipt upsell validator (`CROMM001`–`CROMM008`) + `--estimate-cro` (companion to `$12 Product95`) |
 
 ---
 
@@ -438,7 +447,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (20,458 Tests)
+## Running All Built-In Unit Test Suites (21,208 Tests)
 
 ```bash
 for d in tools/*; do
@@ -459,5 +468,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 179 utilities in this repository are released under the [MIT License](./LICENSE).
+All 183 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
