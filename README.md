@@ -1,10 +1,10 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.51.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.52.0`)
 
-> **🏆 WAVE-113 `v2.51.0` 2,000+ SKU NEW ERA — 32,458-TEST & 243-TOOL MILESTONE (`LS-282` SOC2 Type II & ISO-27001 Continuous Cloud Evidence Collector + `LS-283` K8s GPU Nodepool Bin-Packing & Spot-Preemption Cost Killer + `LS-284` Stripe/Adyen/Braintree Subscription Dunning & Chargeback Guard + `Product110` US SaaS Founder 100 Cold-Outbound, LinkedIn ABM & Demo Conversion Playbook + CLI)** · **243 Free MIT Utilities** · **32,458 / 32,458 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
+> **🏆 WAVE-114 `v2.52.0` 33,208-TEST & 247-TOOL MILESTONE (`LS-285` Snowflake/BigQuery/Databricks Warehouse Idle-Query & BI Cost-Killer + `LS-286` Enterprise RAG Vector-DB Accuracy, Citation & Hallucination Guard + `LS-287` Terraform IaC & AWS/GCP Cross-Account IAM Privilege Drift Auditor + `Product111` US SaaS Pricing, Packaging & Tier-Upgrade 100 Experiment Playbook + ARPU CLI)** · **247 Free MIT Utilities** · **33,208 / 33,208 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
 
-**243 free, MIT-licensed open-source developer & security utilities** (**242 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**247 free, MIT-licensed open-source developer & security utilities** (**246 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **32,458 passing offline unit tests** across 240 test suites (**🏆 Wave-113 (`v2.51.0` · 2,000+ SKU Era): 243 Tools / 32,458 Unit Tests — SOC2/ISO-27001 Continuous Cloud Evidence, K8s GPU Bin-Packing & Spot Preemption, Multi-PSP Dunning/Chargeback Guard & SaaS Outbound/ABM/Demo Conversion CLI!**).
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **33,208 passing offline unit tests** across 244 test suites (**🏆 Wave-114 (`v2.52.0`): 247 Tools / 33,208 Unit Tests — Snowflake/BigQuery/Databricks BI Cost Killer, Enterprise RAG Citation/Hallucination Guard, Terraform/AWS/GCP Cross-Account IAM Drift Auditor & SaaS Pricing/ARPU CLI!**).
 
 ---
 
@@ -213,6 +213,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-283`** | **`$29`** | **2027 Kubernetes GPU Nodepool Bin-Packing, Spot-Preemption & Idle VRAM Cost Killer Engine (Py + TS)** (28-Rule Idle-30m/MIG/120s-Spot-Drain/Kueue CLI + 16 GPU Profiles + GPU Gate + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls283-k8s-gpu-binpack-mini`](./tools/tripwire-ls283-k8s-gpu-binpack-mini) |
 | **`LS-284`** | **`$29`** | **2027 Stripe, Adyen & Braintree Subscription Dunning, Involuntary Churn & Chargeback Guard (Py + TS)** (28-Rule Smart-Retry/VAMP<=0.65%/CE3.0/HMAC CLI + 16 PSP Profiles + Dunning Gate + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls284-psp-dunning-chargeback-mini`](./tools/tripwire-ls284-psp-dunning-chargeback-mini) |
 | **`Product110`** | **`$12`** | **2027 US SaaS Founder 100 Cold-Outbound, LinkedIn ABM & Product-Demo Conversion Playbook + CLI** (100 Templates JSON/CSV/MD + 22-Rule Conversion CLI + Offline Explorer + 187 Tests + PDF) | [**Storefront / Whop (`$12`) →**](https://whop.com/laabe-studio/) | [`tools/product110-saas-abm-demo-mini`](./tools/product110-saas-abm-demo-mini) |
+| **`LS-285`** | **`$29`** | **2027 Snowflake, BigQuery & Databricks Warehouse Idle-Query & BI Cost-Killer Engine (Py + TS)** (28-Rule Auto-Suspend<=60s/Partition-Filter/DBX-10m/BI-Poll CLI + 16 FinOps Profiles + Cost Gate + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls285-warehouse-bi-cost-killer-mini`](./tools/tripwire-ls285-warehouse-bi-cost-killer-mini) |
+| **`LS-286`** | **`$29`** | **2027 Enterprise RAG Vector-DB Retrieval Accuracy, Citation & Hallucination Guard Engine (Py + TS)** (28-Rule Grounding>=0.88/Pre-ACL/IDK-Gate/Recall@5 CLI + 16 RAG Profiles + Truth Gate + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls286-rag-accuracy-citation-guard-mini`](./tools/tripwire-ls286-rag-accuracy-citation-guard-mini) |
+| **`LS-287`** | **`$29`** | **2027 Terraform IaC & AWS/GCP Cross-Account IAM Privilege Drift Auditor (Py + TS)** (28-Rule No-Wildcard/ExternalId/Zero-SA-Keys/PassRole/Drift<=6h CLI + 16 IAM Profiles + Drift Gate + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls287-terraform-iam-drift-mini`](./tools/tripwire-ls287-terraform-iam-drift-mini) |
+| **`Product111`** | **`$12`** | **2027 US SaaS Pricing, Packaging & Tier-Upgrade 100 Experiment Playbook + ARPU CLI** (100 Experiments JSON/CSV/MD + 22-Rule ARPU CLI + Offline Explorer + 187 Tests + PDF) | [**Storefront / Whop (`$12`) →**](https://whop.com/laabe-studio/) | [`tools/product111-saas-pricing-arpu-mini`](./tools/product111-saas-pricing-arpu-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -233,6 +237,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.52.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.52.0) — **🏆 Wave-114 33,208-Test & 247-Tool Milestone!** adding 4 MIT Mini validators for `LS-285` (`WarehouseBiCostKiller Mini`), `LS-286` (`RagAccuracyCitationGuard Mini`), `LS-287` (`TerraformIamDrift Mini`), and `Product111` (`SaasPricingArpu Mini`) — **247 tools / 33,208/33,208 PASS**
   - [`v2.51.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.51.0) — **🏆 Wave-113 32,458-Test & 243-Tool Milestone (2,000+ SKU Era)!** adding 4 MIT Mini validators for `LS-282` (`Soc2Iso27001Evidence Mini`), `LS-283` (`K8sGpuBinpack Mini`), `LS-284` (`PspDunningChargeback Mini`), and `Product110` (`SaasAbmDemo Mini`) — **243 tools / 32,458/32,458 PASS**
   - [`v2.50.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.50.0) — **🏆 Wave-112 31,708-Test & 239-Tool Milestone (2,000 SKU Empire)!** adding 4 MIT Mini validators for `LS-279` (`FinopsGpuChargeback Mini`), `LS-280` (`ZerotrustApiMtls Mini`), `LS-281` (`KafkaCdcPii Mini`), and `Product109` (`EnterpriseDealMap Mini`) — **239 tools / 31,708/31,708 PASS**
   - [`v2.49.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.49.0) — **🏆 Wave-111 30,958-Test & 235-Tool Milestone!** adding 4 MIT Mini validators for `LS-276` (`UsageMetering Mini`), `LS-277` (`MultiRegionDr Mini`), `LS-278` (`DbKmsPii Mini`), and `Product108` (`CsQbrNrr Mini`) — **235 tools / 30,958/30,958 PASS**
@@ -567,7 +572,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (32,458 Tests)
+## Running All Built-In Unit Test Suites (33,208 Tests)
 
 ```bash
 for d in tools/*; do
@@ -588,5 +593,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 243 utilities in this repository are released under the [MIT License](./LICENSE).
+All 247 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
