@@ -1,10 +1,10 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.27.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.28.0`)
 
-> **🏆 210th Edition Milestone & 14,694 Unit Tests (`v2.27.0` — Wave-89 · `LS-210` 210th Edition Multi-Cloud Secrets Rotation/Vault/KMS Envelope + `LS-211` Zero-Downtime DB Schema Migration & Dual-Write Verify + `LS-212` DNSSEC/SPF/DKIM/DMARC/BIMI Email Deliverability + `Product86` AWS CLI/IAM/VPC/S3/CloudWatch Prod Triage 100-Ref)** · **147 Free MIT Utilities** · **14,694 / 14,694 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
+> **🏆 HISTORIC 15,000+ UNIT TESTS MILESTONE (`v2.28.0` — Wave-90 · `LS-213` SBOM/VEX CycloneDX Supply-Chain Guard + `LS-214` API Gateway TokenBucket/Adaptive RateLimit + `LS-215` SAML 2.0 SSO IdP Assertion/XSW Audit + `Product87` curl/HTTP2-3/DNS/TLS/tcpdump Prod Triage 100-Ref)** · **151 Free MIT Utilities** · **15,366 / 15,366 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
 
-**147 free, MIT-licensed open-source developer & security utilities** (**146 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**151 free, MIT-licensed open-source developer & security utilities** (**150 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **14,694 passing offline unit tests** across 144 test suites (**🏆 147 Tools · 14,694 Unit Tests — Wave-89 210th Milestone Multi-Cloud Secrets/KMS, Zero-Downtime Schema Dual-Write, DNSSEC/DMARC/BIMI & AWS Prod Triage!**).
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **15,366 passing offline unit tests** across 148 test suites (**🏆 151 Tools · 15,366 Unit Tests — Historic 15,000+ Milestone! Wave-90 SBOM/VEX Pinning, API Gateway TokenBucket, SAML 2.0 SSO/XSW & curl/HTTP2-3/DNS/TLS Network Triage!**).
 
 ---
 
@@ -119,6 +119,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-210`** | **`$29`** | **🏆 210th Milestone Edition (Dark-Gold): Multi-Cloud Secrets Rotation, Vault & KMS Envelope Guard Kit (Py + TS)** (26-Rule SARIF/HTML CLI + `--simulate-rotation` & `--verify-envelope` + Py/TS Starters + Dark-Gold Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls210-multicloud-secrets-kms-mini`](./tools/tripwire-ls210-multicloud-secrets-kms-mini) |
 | **`LS-211`** | **`$24`** | **Zero-Downtime Database Schema Migration, Dual-Write Verify & Lock-Timeout Rollback Kit (Py + TS)** (24-Rule SARIF/HTML CLI + `--simulate-migration` & `--verify-dualwrite` + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls211-zerodowntime-schema-dualwrite-mini`](./tools/tripwire-ls211-zerodowntime-schema-dualwrite-mini) |
 | **`LS-212`** | **`$19`** | **DNSSEC, SPF/DKIM/DMARC/BIMI Email Deliverability Audit Kit (Py + TS)** (22-Rule SARIF/HTML CLI + `--evaluate-auth` & `--verify-spf-lookups` + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls212-dnssec-email-deliverability-mini`](./tools/tripwire-ls212-dnssec-email-deliverability-mini) |
+| **`Product87`** | **`$9`** | **`curl`, HTTP/2-3, DNS, TLS & `tcpdump` Network Prod Triage — 100-Ref + 20-Rule CLI & Dark-Gold Offline HTML** (MD/JSON/CSV 100% Parity + `--lookup` & `--triage-incident` + Zero-CDN HTML + PDF) | [**Storefront / Whop (`$9`) →**](https://whop.com/laabe-studio/) | [`tools/product87-curl-http2-dns-tls-triage-mini`](./tools/product87-curl-http2-dns-tls-triage-mini) |
+| **`LS-213`** | **`$29`** | **SBOM, VEX, CycloneDX & Dependency Pinning Supply-Chain Guard Kit (Py + TS)** (26-Rule SARIF/HTML CLI + `--filter-vex` & `--verify-pinning` + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls213-sbom-vex-pinning-mini`](./tools/tripwire-ls213-sbom-vex-pinning-mini) |
+| **`LS-214`** | **`$24`** | **API Gateway TokenBucket, Adaptive RateLimit & Tenant Quota Kit (Py + TS)** (24-Rule SARIF/HTML CLI + `--simulate-bucket` & `--verify-quota` + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls214-api-gateway-ratelimit-mini`](./tools/tripwire-ls214-api-gateway-ratelimit-mini) |
+| **`LS-215`** | **`$19`** | **SAML 2.0 SSO Enterprise IdP Assertion Signature & XSW Audit Kit (Py + TS)** (22-Rule SARIF/HTML CLI + `--verify-assertion` & `--check-xsw` + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls215-saml2-sso-idp-audit-mini`](./tools/tripwire-ls215-saml2-sso-idp-audit-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -139,6 +143,8 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.28.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.28.0) — **🏆 HISTORIC 15,000+ Unit Tests Milestone (Wave-90 · 151 Tools / 15,366 PASS!)** adding 4 MIT Mini validators for `LS-213` (`SbomVexPinning Mini`), `LS-214` (`ApiGatewayRateLimit Mini`), `LS-215` (`Saml2SsoIdpAudit Mini`), and `Product87` (`CurlHttp2DnsTlsTriage Mini`) — **151 tools / 15,366/15,366 PASS**
+  - [`v2.27.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.27.0) — **🏆 210th Edition Milestone (Wave-89 · 147 Tools / 14,694 PASS!)** adding 4 MIT Mini validators for `LS-210` (`MultiCloudSecretsKms Mini`), `LS-211` (`ZeroDowntimeSchemaDualWrite Mini`), `LS-212` (`DnssecEmailDeliverability Mini`), and `Product86` (`AwsIamVpcS3CwTriage Mini`) — **147 tools / 14,694/14,694 PASS**
   - [`v2.26.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.26.0) — **🏆 Historic 14,000+ Unit Tests Milestone (Wave-88 · 143 Tools / 14,022 PASS!)** adding 4 MIT Mini validators for `LS-207` (`TfOpenTofuDriftLock Mini`), `LS-208` (`JwtJwksAlgShield Mini`), `LS-209` (`KafkaRedpandaLagDlq Mini`), and `Product85` (`GitInternalsRecoveryTriage Mini`) — **143 tools / 14,022/14,022 PASS**
   - [`v2.25.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.25.0) — **🏆 Wave-87 1,500-SKU Hall-of-Fame AWS IAM/STS, GraphQL, S3/R2 & Docker OOM Triage Milestone (139 Tools / 13,350 PASS!)** adding 4 MIT Mini validators for `LS-204` (`AwsIamStsBoundary Mini`), `LS-205` (`GraphQLDepthBatchAuthZ Mini`), `LS-206` (`S3R2PresignedShield Mini`), and `Product84` (`DockerBuildxComposeTriage Mini`) — **139 tools / 13,350/13,350 PASS**
   - [`v2.24.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.24.0) — **🚀 Wave-86 Multi-Region PG DR, Edge WAF, OAuth2/Passkey & Proxy TLS/HTTP3 Milestone (135 Tools / 12,686 PASS!)** adding 4 MIT Mini validators for `LS-201` (`PGMultiRegionDR Mini`), `LS-202` (`CFEdgeWAFBotShield Mini`), `LS-203` (`OAuthPKCEPasskeyRevoke Mini`), and `Product83` (`ProxyTlsHttp3Triage Mini`) — **135 tools / 12,686/12,686 PASS**
@@ -170,7 +176,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 
 ---
 
-## Complete Catalog of All 100 Free MIT Tools
+## Complete Catalog of All 151 Free MIT Tools
 
 | # | Tool | Directory | Entry Script | Tests | Domain & Offline Scope |
 |---|---|---|---|---|---|
@@ -317,6 +323,10 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 | 148 | **ZeroDowntimeSchemaDualWrite Mini** | [`tools/tripwire-ls211-zerodowntime-schema-dualwrite-mini`](./tools/tripwire-ls211-zerodowntime-schema-dualwrite-mini) | `zerodowntime_schema_dualwrite_mini.py` | 168 PASS | 8-rule Expand-Contract DDL lock-timeout, concurrent index, chunked backfill & dual-write parity validator (`ZDMM001`–`ZDMM008`) + `--check-ddl` (companion to `$24 LS-211`) |
 | 149 | **DnssecEmailDeliverability Mini** | [`tools/tripwire-ls212-dnssec-email-deliverability-mini`](./tools/tripwire-ls212-dnssec-email-deliverability-mini) | `dnssec_email_deliverability_mini.py` | 168 PASS | 8-rule DNSSEC, RFC 7208 SPF 10-lookup cap, DKIM 2048-bit, DMARC, BIMI & MTA-STS validator (`EMDM001`–`EMDM008`) + `--check-spf` (companion to `$19 LS-212`) |
 | 150 | **AwsIamVpcS3CwTriage Mini** | [`tools/product86-aws-iam-vpc-s3-cw-triage-mini`](./tools/product86-aws-iam-vpc-s3-cw-triage-mini) | `aws_iam_vpc_s3_cw_triage_mini.py` | 168 PASS | 8-rule AWS IAM, VPC, S3, IMDSv2, CloudTrail, KMS, RDS & CloudWatch posture validator (`AWSM001`–`AWSM008`) + `--triage-incident` (companion to `$9 Product86`) |
+| 151 | **SbomVexPinning Mini** | [`tools/tripwire-ls213-sbom-vex-pinning-mini`](./tools/tripwire-ls213-sbom-vex-pinning-mini) | `sbom_vex_pinning_mini.py` | 168 PASS | 8-rule CycloneDX/SPDX SBOM, OpenVEX justification & exact lockfile pinning validator (`SBM001`–`SBM008`) + `--check-pin` (companion to `$29 LS-213`) |
+| 152 | **ApiGatewayRateLimit Mini** | [`tools/tripwire-ls214-api-gateway-ratelimit-mini`](./tools/tripwire-ls214-api-gateway-ratelimit-mini) | `api_gateway_ratelimit_mini.py` | 168 PASS | 8-rule distributed API gateway atomic Lua token bucket, AIMD shedding & tenant quota validator (`RLM001`–`RLM008`) + `--sim-bucket` (companion to `$24 LS-214`) |
+| 153 | **Saml2SsoIdpAudit Mini** | [`tools/tripwire-ls215-saml2-sso-idp-audit-mini`](./tools/tripwire-ls215-saml2-sso-idp-audit-mini) | `saml2_sso_idp_audit_mini.py` | 168 PASS | 8-rule SAML 2.0 XML Signature Wrapping (XSW), XXE, NameID comment injection & tenant domain-lock validator (`SMLM001`–`SMLM008`) + `--check-assertion` (companion to `$19 LS-215`) |
+| 154 | **CurlHttp2DnsTlsTriage Mini** | [`tools/product87-curl-http2-dns-tls-triage-mini`](./tools/product87-curl-http2-dns-tls-triage-mini) | `curl_http2_dns_tls_triage_mini.py` | 168 PASS | 8-rule `curl`, HTTP/2-3, DNSSEC, TLS 1.3, conntrack & MTU production triage validator (`NETM001`–`NETM008`) + `--triage-incident` (companion to `$9 Product87`) |
 
 ---
 
@@ -365,7 +375,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (14,694 Tests)
+## Running All Built-In Unit Test Suites (15,366 Tests)
 
 ```bash
 for d in tools/*; do
@@ -386,5 +396,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 147 utilities in this repository are released under the [MIT License](./LICENSE).
+All 151 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
