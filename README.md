@@ -1,10 +1,10 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.18.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.19.0`)
 
-> **🏆 Wave-80 Platinum Grand Slam (`v2.18.0` — Multi-Agent Guardrail + 80th Wave Platinum Schema Migration Gate + Nginx/Caddy/CF Tunnel TLS 1.3)** · **111 Free MIT Utilities** · **8,840 / 8,840 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
+> **🚀 Wave-81 Release (`v2.19.0` — OpenTelemetry Tail-Sampling 70% Cost-Drop + GitHub Actions OIDC/Cosign/SLSA L3 + Redis/Valkey Stampede Tuner + Linux Performance/eBPF 100-Ref)** · **115 Free MIT Utilities** · **9,440 / 9,440 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
 
-**111 free, MIT-licensed open-source developer & security utilities** (**110 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**115 free, MIT-licensed open-source developer & security utilities** (**114 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **8,840 passing offline unit tests** across 108 test suites.
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **9,440 passing offline unit tests** across 112 test suites.
 
 ---
 
@@ -83,6 +83,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`Product77`** | **`$9`** | **2027 Nginx, Caddy, Cloudflare Tunnel & TLS 1.3 Reverse Proxy — 100-Ref Playbook + Offline Generator** (100 Recipes `PRXY001`–`PRXY100` MD/JSON/CSV 100% Parity + 20-Rule Security Auditor CLI + Zero-CDN Config Generator + PDF) | [**Storefront / Whop (`$9`) →**](https://whop.com/laabe-studio/) | [`tools/product77-reverseproxy-tls13-ref-mini`](./tools/product77-reverseproxy-tls13-ref-mini) |
 | **`LS-184`** | **`$29`** | **Multi-Agent Tool-Call Guardrail, Loop Breaker & Cost-Cap Kit (LangGraph/CrewAI/MCP · Py + TS)** (26-Rule SARIF/HTML CLI + Consecutive/Ping-Pong Loop Breaker + Integer Micro-USD Cost-Cap Runtime Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls184-multiagent-guardrail-mini`](./tools/tripwire-ls184-multiagent-guardrail-mini) |
 | **`LS-185`** | **`$29`** | **🏆 80th Wave Platinum Milestone (`platinum_80th`): Zero-Downtime Expand-Contract Schema Migration & Auto-Rollback Gate (Postgres/SQLite · Py + TS)** (28-Rule DDL/Rollback Gate CLI + Live SQLite Up/Down Dry-Run Engine + Platinum Dark-Gold Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls185-platinum-schema-migration-mini`](./tools/tripwire-ls185-platinum-schema-migration-mini) |
+| **`Product78`** | **`$9`** | **2027 Linux Performance, eBPF, systemd-analyze & Network Debug — 100-Ref Playbook + Offline Generator** (100 Recipes `LNXP001`–`LNXP100` MD/JSON/CSV 100% Parity + 20-Rule `sysctl`/systemd Auditor CLI + Zero-CDN Command Generator + PDF) | [**Storefront / Whop (`$9`) →**](https://whop.com/laabe-studio/) | [`tools/product78-linux-perf-ebpf-ref-mini`](./tools/product78-linux-perf-ebpf-ref-mini) |
+| **`LS-186`** | **`$29`** | **OpenTelemetry Tail-Sampling, Cardinality Guard & 70% Cost-Drop Pipeline Kit (Py + TS)** (26-Rule SARIF/HTML CLI + Tail-Sampling & Cardinality Limiter Runtime Starters + Monthly Bill Simulator + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls186-otel-tailsampling-mini`](./tools/tripwire-ls186-otel-tailsampling-mini) |
+| **`LS-187`** | **`$24`** | **GitHub Actions OIDC, Sigstore Cosign & SLSA Level-3 Attestation Kit (Py + TS)** (24-Rule SARIF/HTML CLI + Offline in-toto SLSA v1.0 Provenance Verifier & OIDC Claim Gate Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls187-oidc-cosign-slsa-mini`](./tools/tripwire-ls187-oidc-cosign-slsa-mini) |
+| **`LS-188`** | **`$19`** | **Redis & Valkey Caching Stampede Protection & Eviction Tuner Kit (Py + TS)** (22-Rule SARIF/HTML CLI + XFetch Early-Refresh, Singleflight & TTL Jitter Starters + Hot-Key Profiler + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls188-redis-valkey-stampede-mini`](./tools/tripwire-ls188-redis-valkey-stampede-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -103,6 +107,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.19.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.19.0) — **🚀 Wave-81 Release** adding 4 MIT Mini validators for `LS-186` (`OTelTailSampling Mini`), `LS-187` (`OIDCCosignSLSA Mini`), `LS-188` (`RedisValkeyStampede Mini`), and `Product78` (`LinuxPerfEBPFRef Mini`) — **115 tools / 9,440/9,440 PASS**
   - [`v2.18.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.18.0) — **🏆 Wave-80 Platinum Grand Slam** adding 3 MIT Mini validators for `LS-184` (`MultiAgentGuardrail Mini`), `LS-185` (`Platinum80thSchemaMigrationGate Mini` · `platinum_80th`), and `Product77` (`ReverseProxyTLS13Ref Mini`) — **111 tools / 8,840/8,840 PASS**
   - [`v2.17.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.17.0) — **🚀 Wave-79 Release** adding 4 MIT Mini validators for `LS-181` (`CFEdgeRateLimit Mini`), `LS-182` (`SOC2ISO27001Evidence Mini`), `LS-183` (`ZeroTrustAPIKeyRBAC Mini`), and `Product76` (`SQLiteWALFTS5Tuning Mini`) — **108 tools / 8,390/8,390 PASS**
   - [`v2.16.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.16.0) — **💎 Wave-78 Milestone Release** adding 4 MIT Mini validators for `LS-178`, `LS-179`, `LS-180` (180th Dark-Gold), and `Product75` (75th Diamond) — **104 tools / 7,846/7,846 PASS**
@@ -237,6 +242,10 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 | 112 | **MultiAgentGuardrail Mini** | [`tools/tripwire-ls184-multiagent-guardrail-mini`](./tools/tripwire-ls184-multiagent-guardrail-mini) | `multiagent_guardrail_mini.py` | 150 PASS | 8-rule LangGraph/CrewAI/MCP tool-call guardrail, loop-breaker & micro-USD cost-cap validator (`MAGM001`–`MAGM008`) (companion to `$29 LS-184`) |
 | 113 | **Platinum80thSchemaMigrationGate Mini** | [`tools/tripwire-ls185-platinum-schema-migration-mini`](./tools/tripwire-ls185-platinum-schema-migration-mini) | `schema_migration_gate_mini.py` | 150 PASS | 🏆 **80th Wave Platinum Companion (`platinum_80th`)**: 8-rule Postgres/SQLite Expand-Contract DDL & rollback validator (`MIGM001`–`MIGM008`) + live SQLite dry-run (companion to `$29 LS-185`) |
 | 114 | **ReverseProxyTLS13Ref Mini** | [`tools/product77-reverseproxy-tls13-ref-mini`](./tools/product77-reverseproxy-tls13-ref-mini) | `reverseproxy_tls13_mini.py` | 150 PASS | 8-rule Nginx, Caddy, Cloudflare Tunnel & TLS 1.3 security validator (`RPXM001`–`RPXM008`) + catch-all checker (companion to `$9 Product77`) |
+| 115 | **OTelTailSampling Mini** | [`tools/tripwire-ls186-otel-tailsampling-mini`](./tools/tripwire-ls186-otel-tailsampling-mini) | `otel_tailsampling_mini.py` | 150 PASS | 8-rule OpenTelemetry tail-sampling, high-cardinality & 70% bill-drop validator (`OTLM001`–`OTLM008`) + `--simulate-cost` (companion to `$29 LS-186`) |
+| 116 | **OIDCCosignSLSA Mini** | [`tools/tripwire-ls187-oidc-cosign-slsa-mini`](./tools/tripwire-ls187-oidc-cosign-slsa-mini) | `oidc_cosign_slsa_mini.py` | 150 PASS | 8-rule GitHub Actions OIDC, Sigstore Cosign keyless & SLSA Level-3 validator (`SLSM001`–`SLSM008`) + `--check-sha-pin` (companion to `$24 LS-187`) |
+| 117 | **RedisValkeyStampede Mini** | [`tools/tripwire-ls188-redis-valkey-stampede-mini`](./tools/tripwire-ls188-redis-valkey-stampede-mini) | `redis_valkey_stampede_mini.py` | 150 PASS | 8-rule Redis 7 / Valkey 8 stampede, eviction & hot-key validator (`RVSM001`–`RVSM008`) + `--calc-maxmemory` (companion to `$19 LS-188`) |
+| 118 | **LinuxPerfEBPFRef Mini** | [`tools/product78-linux-perf-ebpf-ref-mini`](./tools/product78-linux-perf-ebpf-ref-mini) | `linux_perf_ebpf_mini.py` | 150 PASS | 8-rule Linux performance, eBPF, `sysctl` & BBR/FQ validator (`LNXM001`–`LNXM008`) + `--check-bbr` (companion to `$9 Product78`) |
 
 ---
 
@@ -285,7 +294,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (8,840 Tests)
+## Running All Built-In Unit Test Suites (9,440 Tests)
 
 ```bash
 for d in tools/*; do
@@ -306,5 +315,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 111 utilities in this repository are released under the [MIT License](./LICENSE).
+All 115 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
