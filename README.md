@@ -1,10 +1,10 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.37.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.38.0`)
 
-> **🏆 240th MILESTONE (`LS-240`) & 21,950+ SINGLE-REPO UNIT TESTS MILESTONE (`v2.37.0` — Wave-99 · 🏆 `LS-240` 240th Edition API Rate-Limit, Webhook Retry & Payment Idempotency Guard + `LS-241` AWS S3/CloudFront/R2 Storage Tiering Cost Slasher + `LS-242` B2B SaaS Enterprise Security Questionnaire SIG/CAIQ/VSA Mapper + `Product96` US LinkedIn & Cold B2B Outbound 100 Sequences + Pipeline ROI CLI)** · **187 Free MIT Utilities** · **21,958 / 21,958 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
+> **🏆 WAVE-100 CENTENNIAL EDITION & 22,700+ SINGLE-REPO UNIT TESTS MILESTONE (`v2.38.0` — Wave-100 · 🏆 `LS-243` Centennial Stripe/PayPal/Multi-Entity Bank Treasury Reconciliation Engine + `LS-244` Datadog/Prometheus/OTel Observability Bill Slasher & Cardinality Guard + `LS-245` Production AI Agent Eval, Regression & Cost SLA Gatekeeper + `Product97` US SaaS & Creator 100 Affiliate Program & Viral Referral Vault + Commission CLI)** · **191 Free MIT Utilities** · **22,708 / 22,708 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
 
-**187 free, MIT-licensed open-source developer & security utilities** (**186 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**191 free, MIT-licensed open-source developer & security utilities** (**190 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **21,958 passing offline unit tests** across 184 test suites (**🏆 187 Tools · 21,958 Unit Tests — Wave-99 `LS-240` 240th API Idempotency Guard, S3/R2 Storage Tiering Slasher, SIG/CAIQ/VSA Auto-Responder & B2B Outbound 100 Sequences Suite!**).
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **22,708 passing offline unit tests** across 188 test suites (**🏆 191 Tools · 22,708 Unit Tests — Wave-100 Centennial Treasury Reconciliation, Datadog/OTel Cardinality Guard, AI Agent Eval SLA Gatekeeper & SaaS Affiliate Vault Suite!**).
 
 ---
 
@@ -159,6 +159,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-240`** | **`$29`** | **🏆 240th Edition: 2027 Enterprise API Rate-Limit, Webhook Retry & Payment Idempotency Guard (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 16 Gateway Profiles + Double-Charge & Retry-Storm Simulator + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls240-api-idempotency-240th-mini`](./tools/tripwire-ls240-api-idempotency-240th-mini) |
 | **`LS-241`** | **`$29`** | **2027 AWS S3, CloudFront & Cloudflare R2 Object Storage Tiering Cost Slasher (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 16 Storage Profiles + S3-vs-R2 Zero-Egress Simulator + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls241-storage-tiering-mini`](./tools/tripwire-ls241-storage-tiering-mini) |
 | **`LS-242`** | **`$29`** | **2027 B2B SaaS Enterprise Security Questionnaire (SIG/CAIQ/VSA) Auto-Responder & Evidence Mapper (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 16 Buyer Profiles + SE Hours & Deal-Velocity Simulator + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls242-sec-questionnaire-mini`](./tools/tripwire-ls242-sec-questionnaire-mini) |
+| **`Product97`** | **`$12`** | **2027 US SaaS & Creator 100 Affiliate Program, Partner Onboarding & Viral Referral Vault + Commission CLI** (100 Plays MD/JSON/CSV 100% Parity + 22-Rule Anti-Fraud/Clawback CLI + Program ROI Estimator + Dark-Gold HTML + PDF) | [**Storefront / Whop (`$12`) →**](https://whop.com/laabe-studio/) | [`tools/product97-affiliate-commission-mini`](./tools/product97-affiliate-commission-mini) |
+| **`LS-243`** | **`$29`** | **🏆 Wave-100 Centennial Edition: 2027 Stripe, PayPal & Multi-Entity Bank Treasury Reconciliation Engine (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 16 Rail Profiles + Fee-Leakage & Close Simulator + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls243-treasury-reconcile-mini`](./tools/tripwire-ls243-treasury-reconcile-mini) |
+| **`LS-244`** | **`$29`** | **2027 Datadog, Prometheus & OpenTelemetry Observability Bill Slasher & Cardinality Guard (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 16 Telemetry Profiles + Cardinality & Tail-Sampling Simulator + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls244-observability-cardinality-mini`](./tools/tripwire-ls244-observability-cardinality-mini) |
+| **`LS-245`** | **`$29`** | **2027 Production AI Agent Eval, Regression Testing & Cost SLA Gatekeeper Engine (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 16 Agent Profiles + Regression & Loop-Cost Gate + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls245-agent-eval-sla-mini`](./tools/tripwire-ls245-agent-eval-sla-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -179,6 +183,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.38.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.38.0) — **🏆 Wave-100 Centennial Edition & 22,700+ Single-Repo Unit Tests Milestone (Wave-100 · 191 Tools / 22,708 PASS!)** adding 4 MIT Mini validators for 🏆 `LS-243` (`TreasuryReconcile Mini`), `LS-244` (`ObservabilityCardinality Mini`), `LS-245` (`AgentEvalSla Mini`), and `Product97` (`AffiliateCommission Mini`) — **191 tools / 22,708/22,708 PASS**
   - [`v2.37.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.37.0) — **🏆 240th Milestone (`LS-240`) & 21,950+ Single-Repo Unit Tests Milestone (Wave-99 · 187 Tools / 21,958 PASS!)** adding 4 MIT Mini validators for 🏆 `LS-240` (`ApiIdempotency240th Mini`), `LS-241` (`StorageTiering Mini`), `LS-242` (`SecQuestionnaire Mini`), and `Product96` (`B2BOutboundPipeline Mini`) — **187 tools / 21,958/21,958 PASS**
   - [`v2.36.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.36.0) — **🏆 21,200+ Single-Repo Unit Tests Milestone (Wave-98 · 183 Tools / 21,208 PASS!)** adding 4 MIT Mini validators for `LS-237` (`ContributionMargin Mini`), `LS-238` (`GpuIdleBurn Mini`), `LS-239` (`GdprCcpaDsar Mini`), and `Product95` (`CroSwipeLift Mini`) — **183 tools / 21,208/21,208 PASS**
   - [`v2.35.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.35.0) — **🏆 HISTORIC 20,000+ Single-Repo Unit Tests Milestone (Wave-97 · 179 Tools / 20,458 PASS!)** adding 4 MIT Mini validators for `LS-234` (`MrrChurnCohort Mini`), `LS-235` (`IamDriftBlast Mini`), `LS-236` (`RagVectorDbProfiler Mini`), and `Product94` (`AgencySowMargin Mini`) — **179 tools / 20,458/20,458 PASS**
@@ -408,6 +413,10 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 | 188 | **StorageTiering Mini** | [`tools/tripwire-ls241-storage-tiering-mini`](./tools/tripwire-ls241-storage-tiering-mini) | `storage_tiering_mini.py` | 190 PASS | 8-rule AWS S3 Intelligent-Tiering, MPU abort <=7d, VPC Gateway Endpoint, CloudFront OAC & R2 offload validator (`STORM001`–`STORM008`) + `--analyze-tiering` (companion to `$29 LS-241`) |
 | 189 | **SecQuestionnaire Mini** | [`tools/tripwire-ls242-sec-questionnaire-mini`](./tools/tripwire-ls242-sec-questionnaire-mini) | `sec_questionnaire_mini.py` | 190 PASS | 8-rule Enterprise SIG/CAIQ/VSA crosswalk, 90d evidence freshness, SAML2/MFA & zero-AI-train validator (`SECQM001`–`SECQM008`) + `--analyze-velocity` (companion to `$29 LS-242`) |
 | 190 | **B2BOutboundPipeline Mini** | [`tools/product96-b2b-outbound-pipeline-mini`](./tools/product96-b2b-outbound-pipeline-mini) | `b2b_outbound_pipeline_mini.py` | 180 PASS | 8-rule SPF/DKIM/DMARC, <=35/day inbox cap, <2% bounce, <=85-word touch-1 & CAN-SPAM validator (`OUTMM001`–`OUTMM008`) + `--estimate-pipeline` (companion to `$12 Product96`) |
+| 191 | **TreasuryReconcile Mini** | [`tools/tripwire-ls243-treasury-reconcile-mini`](./tools/tripwire-ls243-treasury-reconcile-mini) | `treasury_reconcile_mini.py` | 190 PASS | 🏆 Wave-100 Centennial 8-rule Stripe/PayPal settlement, CAMT.053/MT940, duplicate payout, <=48h suspense & <=5 bps fee validator (`TREASM001`–`TREASM008`) + `--analyze-reconciliation` (companion to `$29 LS-243`) |
+| 192 | **ObservabilityCardinality Mini** | [`tools/tripwire-ls244-observability-cardinality-mini`](./tools/tripwire-ls244-observability-cardinality-mini) | `observability_cardinality_mini.py` | 190 PASS | 8-rule Datadog/Prometheus/OTel label cardinality ban, tail-sampling, debug-log drop & <=14d hot retention validator (`OBSVM001`–`OBSVM008`) + `--analyze-observability` (companion to `$29 LS-244`) |
+| 193 | **AgentEvalSla Mini** | [`tools/tripwire-ls245-agent-eval-sla-mini`](./tools/tripwire-ls245-agent-eval-sla-mini) | `agent_eval_sla_mini.py` | 190 PASS | 8-rule AI Agent golden dataset, strict tool schema, <=12-step cap, cost circuit-breaker & regression gate (`AEVLM001`–`AEVLM008`) + `--analyze-eval` (companion to `$29 LS-245`) |
+| 194 | **AffiliateCommission Mini** | [`tools/product97-affiliate-commission-mini`](./tools/product97-affiliate-commission-mini) | `affiliate_commission_mini.py` | 180 PASS | 8-rule self-referral block, brand-PPC ban, W-9/W-8BEN gate, >=30d clawback & FTC disclosure validator (`AFFMM001`–`AFFMM008`) + `--estimate-program` (companion to `$12 Product97`) |
 
 ---
 
@@ -456,7 +465,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (21,958 Tests)
+## Running All Built-In Unit Test Suites (22,708 Tests)
 
 ```bash
 for d in tools/*; do
@@ -477,5 +486,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 187 utilities in this repository are released under the [MIT License](./LICENSE).
+All 191 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
