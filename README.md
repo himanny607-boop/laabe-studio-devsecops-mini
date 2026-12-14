@@ -1,10 +1,10 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.31.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.32.0`)
 
-> **🏆 90TH PRODUCT MILESTONE & TIER-1 TAX/K8S/MCP SUITE (`v2.31.0` — Wave-93 · `LS-222` 2027 US Sales Tax Nexus & EU VAT OSS Compliance Engine + `LS-223` Multi-Cloud Kubernetes & FinOps Waste Hunter + `LS-224` Enterprise MCP Server & AI Agent Tool-Use Firewall + 🏆 `Product90` 90th Edition Stripe SaaS Churn Prevention & Dunning 100-Rule Playbook)** · **163 Free MIT Utilities** · **17,474 / 17,474 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
+> **🏆 HISTORIC 18,000+ SINGLE-REPO UNIT TESTS MILESTONE (`v2.32.0` — Wave-94 · `LS-225` 2027 US LLC & S-Corp Stripe/QuickBooks/Xero Bookkeeping & Tax Categorizer + `LS-226` 2027 EU AI Act, NIST AI RMF & ISO 42001 Compliance Audit Engine + `LS-227` 2027 Cloud DB PostgreSQL/AWS RDS/Snowflake Query Cost & Index Optimizer + `Product91` US Freelancer & Agency 100 Outreach/Proposal/Retainer Vault + Pricing CLI)** · **167 Free MIT Utilities** · **18,208 / 18,208 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
 
-**163 free, MIT-licensed open-source developer & security utilities** (**162 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**167 free, MIT-licensed open-source developer & security utilities** (**166 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **17,474 passing offline unit tests** across 160 test suites (**🏆 163 Tools · 17,474 Unit Tests — Wave-93 90th Milestone Stripe Churn & Dunning, US Sales Tax Nexus/EU VAT OSS, Multi-Cloud K8s FinOps & Enterprise MCP Firewall!**).
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **18,208 passing offline unit tests** across 164 test suites (**🏆 167 Tools · 18,208 Unit Tests — Crossing 18,000+ Single-Repo Unit Tests with Wave-94 US LLC/S-Corp Bookkeeping, EU AI Act/ISO 42001, Cloud DB FinOps & Agency Pricing Suite!**).
 
 ---
 
@@ -135,6 +135,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-222`** | **`$29`** | **2027 US Sales Tax Nexus & EU VAT OSS Compliance Engine (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 50-State & EU-27 Ruleset + `--check-nexus`, `--calc-eu-vat` & `--reconcile-filing` + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls222-us-tax-eu-vat-mini`](./tools/tripwire-ls222-us-tax-eu-vat-mini) |
 | **`LS-223`** | **`$29`** | **Multi-Cloud Kubernetes & FinOps Waste Hunter (AWS/GCP/Azure, Py + TS)** (28-Rule SARIF/HTML/CSV CLI + YAML/JSON Waste Hunter + USD ROI Quantifier + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls223-k8s-finops-waste-mini`](./tools/tripwire-ls223-k8s-finops-waste-mini) |
 | **`LS-224`** | **`$29`** | **Enterprise MCP Server & AI Agent Tool-Use Firewall (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + Tool Poisoning/Rug-Pull Scanner + Secret Exfil/SSRF/Traversal Inspector + Py/TS Redactors + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls224-mcp-agent-firewall-mini`](./tools/tripwire-ls224-mcp-agent-firewall-mini) |
+| **`Product91`** | **`$12`** | **2027 US Freelancer & Agency 100 High-Converting Cold Outreach, Proposal & Retainer Vault + Pricing Estimator CLI** (100 Templates MD/JSON/CSV 100% Parity + 22-Rule Margin/Contract CLI + 3-Tier Value Quote Estimator + Dark-Gold HTML + PDF) | [**Storefront / Whop (`$12`) →**](https://whop.com/laabe-studio/) | [`tools/product91-agency-outreach-pricing-mini`](./tools/product91-agency-outreach-pricing-mini) |
+| **`LS-225`** | **`$29`** | **2027 US LLC & S-Corp Stripe/QuickBooks/Xero Automated Bookkeeping & Tax Categorizer Engine (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 24-Category IRS Schedule C/1120-S Auto-Categorizer + 2027 1040-ES Quarterly Tax & Invoice Reconciler + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls225-llc-scorp-bookkeeping-mini`](./tools/tripwire-ls225-llc-scorp-bookkeeping-mini) |
+| **`LS-226`** | **`$29`** | **2027 EU AI Act, NIST AI RMF & ISO 42001 Enterprise Compliance Audit Engine (Py + TS)** (28-Rule Tri-Framework SARIF/HTML/CSV CLI + EU Risk Tier & GPAI Systemic Classifier + SHA-256 Model Lineage & Red-Team Evidence Chain + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls226-eu-ai-act-nist-iso42001-mini`](./tools/tripwire-ls226-eu-ai-act-nist-iso42001-mini) |
+| **`LS-227`** | **`$29`** | **2027 Cloud Database (PostgreSQL, AWS RDS & Snowflake) Query Cost & Index Optimizer Kit (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + EXPLAIN `CREATE INDEX CONCURRENTLY` Analyzer + Dead/Redundant Index Hunter + Snowflake Idle-Burn Stop-Loss + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls227-cloud-db-query-cost-mini`](./tools/tripwire-ls227-cloud-db-query-cost-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -155,6 +159,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.32.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.32.0) — **🏆 HISTORIC 18,000+ Single-Repo Unit Tests Milestone (Wave-94 · 167 Tools / 18,208 PASS!)** adding 4 MIT Mini validators for `LS-225` (`LlcScorpBookkeeping Mini`), `LS-226` (`EuAiActNistIso42001 Mini`), `LS-227` (`CloudDbQueryCost Mini`), and `Product91` (`AgencyOutreachPricing Mini`) — **167 tools / 18,208/18,208 PASS**
   - [`v2.31.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.31.0) — **🏆 90th Product Milestone & Tier-1 Tax/K8s/MCP Suite (Wave-93 · 163 Tools / 17,474 PASS!)** adding 4 MIT Mini validators for `LS-222` (`UsTaxEuVat Mini`), `LS-223` (`K8sFinOpsWaste Mini`), `LS-224` (`McpAgentFirewall Mini`), and 🏆 `Product90` (`StripeChurnDunning Mini`) — **163 tools / 17,474/17,474 PASS**
   - [`v2.30.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.30.0) — **🏆 220th Edition & Tier-1 AI/Compliance Milestone (Wave-92 · 159 Tools / 16,750 PASS!)** adding 4 MIT Mini validators for `LS-219` (`AgentFinOpsCache Mini`), 🏆 `LS-220` (`Soc2GdprHipaa Mini`), `LS-221` (`CommerceWebhookFraud Mini`), and `Product89` (`PyNodeMemLeakAsync Mini`) — **159 tools / 16,750/16,750 PASS**
   - [`v2.29.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.29.0) — **🏆 HISTORIC 16,000+ Single-Repo Unit Tests Milestone (Wave-91 · 155 Tools / 16,054 PASS!)** adding 4 MIT Mini validators for `LS-216` (`MeshMtlsSpiffe Mini`), `LS-217` (`RagTenantInjection Mini`), `LS-218` (`K8sGpuFinOps Mini`), and `Product88` (`SqliteWalFts5Triage Mini`) — **155 tools / 16,054/16,054 PASS**
@@ -191,7 +196,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 
 ---
 
-## Complete Catalog of All 155 Free MIT Tools
+## Complete Catalog of All 167 Free MIT Tools
 
 | # | Tool | Directory | Entry Script | Tests | Domain & Offline Scope |
 |---|---|---|---|---|---|
@@ -354,6 +359,10 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 | 164 | **K8sFinOpsWaste Mini** | [`tools/tripwire-ls223-k8s-finops-waste-mini`](./tools/tripwire-ls223-k8s-finops-waste-mini) | `k8s_finops_waste_mini.py` | 184 PASS | 8-rule Multi-Cloud (AWS/GCP/Azure) Kubernetes idle pod, orphan PVC, GPU waste & FinOps ROI validator (`KFINM001`–`KFINM008`) + `--estimate-waste` (companion to `$29 LS-223`) |
 | 165 | **McpAgentFirewall Mini** | [`tools/tripwire-ls224-mcp-agent-firewall-mini`](./tools/tripwire-ls224-mcp-agent-firewall-mini) | `mcp_agent_firewall_mini.py` | 184 PASS | 8-rule Enterprise MCP Server & AI Agent tool allowlist, prompt injection, secret exfil, SSRF & traversal validator (`MCPFM001`–`MCPFM008`) + `--inspect-text` (companion to `$29 LS-224`) |
 | 166 | **StripeChurnDunning Mini** | [`tools/product90-stripe-churn-dunning-mini`](./tools/product90-stripe-churn-dunning-mini) | `stripe_churn_dunning_mini.py` | 172 PASS | 8-rule 🏆 90th Edition Stripe Smart Retries, 3DS2 SCA recovery, idempotent webhook ledger & MRR dunning validator (`SDUNM001`–`SDUNM008`) + `--simulate-dunning` (companion to `$12 Product90`) |
+| 167 | **LlcScorpBookkeeping Mini** | [`tools/tripwire-ls225-llc-scorp-bookkeeping-mini`](./tools/tripwire-ls225-llc-scorp-bookkeeping-mini) | `llc_scorp_bookkeeping_mini.py` | 186 PASS | 8-rule US LLC & S-Corp Stripe/QuickBooks/Xero bookkeeping separation, Schedule C/1120-S categorizer & 1040-ES quarterly tax validator (`BKTXM001`–`BKTXM008`) + `--categorize` & `--calc-quarterly-tax` (companion to `$29 LS-225`) |
+| 168 | **EuAiActNistIso42001 Mini** | [`tools/tripwire-ls226-eu-ai-act-nist-iso42001-mini`](./tools/tripwire-ls226-eu-ai-act-nist-iso42001-mini) | `ai_compliance_audit_mini.py` | 186 PASS | 8-rule EU AI Act, NIST AI RMF & ISO 42001 risk-tier, GPAI systemic (`>= 1e25 FLOPs`) & SHA-256 lineage validator (`AICMM001`–`AICMM008`) + `--classify-risk` & `--check-lineage` (companion to `$29 LS-226`) |
+| 169 | **CloudDbQueryCost Mini** | [`tools/tripwire-ls227-cloud-db-query-cost-mini`](./tools/tripwire-ls227-cloud-db-query-cost-mini) | `cloud_db_cost_optimizer_mini.py` | 186 PASS | 8-rule PostgreSQL, AWS RDS & Snowflake slow-query, dead-index & AUTO_SUSPEND idle-burn validator (`DBOPM001`–`DBOPM008`) + `--snowflake-waste` & `--rds-index-waste` (companion to `$29 LS-227`) |
+| 170 | **AgencyOutreachPricing Mini** | [`tools/product91-agency-outreach-pricing-mini`](./tools/product91-agency-outreach-pricing-mini) | `agency_outreach_pricing_mini.py` | 176 PASS | 8-rule US Freelancer & Agency 50% deposit, IP gating, >=55% margin & 3-tier Good/Better/Best pricing validator (`PRCGM001`–`PRCGM008`) + `--estimate-pricing` (companion to `$12 Product91`) |
 
 ---
 
@@ -402,7 +411,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (17,474 Tests)
+## Running All Built-In Unit Test Suites (18,208 Tests)
 
 ```bash
 for d in tools/*; do
@@ -423,5 +432,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 163 utilities in this repository are released under the [MIT License](./LICENSE).
+All 167 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
