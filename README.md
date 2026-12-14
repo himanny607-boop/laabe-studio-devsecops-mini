@@ -1,10 +1,10 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.30.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.31.0`)
 
-> **🏆 TIER-1 AI/COMPLIANCE & 220TH EDITION MILESTONE (`v2.30.0` — Wave-92 · `LS-219` AI Coding Agent Token Cost Governor & Prompt-Cache FinOps + 🏆 `LS-220` 220th Edition SOC2 Type II + GDPR + HIPAA Compliance Evidence Kit + `LS-221` Stripe/Shopify/Etsy Multi-Channel Webhook Reconcile & Fraud Kit + `Product89` Python/Node.js Memory Leak & Async Prod Triage 100-Ref)** · **159 Free MIT Utilities** · **16,750 / 16,750 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
+> **🏆 90TH PRODUCT MILESTONE & TIER-1 TAX/K8S/MCP SUITE (`v2.31.0` — Wave-93 · `LS-222` 2027 US Sales Tax Nexus & EU VAT OSS Compliance Engine + `LS-223` Multi-Cloud Kubernetes & FinOps Waste Hunter + `LS-224` Enterprise MCP Server & AI Agent Tool-Use Firewall + 🏆 `Product90` 90th Edition Stripe SaaS Churn Prevention & Dunning 100-Rule Playbook)** · **163 Free MIT Utilities** · **17,474 / 17,474 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
 
-**159 free, MIT-licensed open-source developer & security utilities** (**158 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**163 free, MIT-licensed open-source developer & security utilities** (**162 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **16,750 passing offline unit tests** across 156 test suites (**🏆 159 Tools · 16,750 Unit Tests — Wave-92 Tier-1 AI Coding Agent FinOps, 220th Edition SOC2+GDPR+HIPAA Compliance, Multi-Channel Commerce Reconcile/Fraud & Python/Node.js Memory Leak Prod Triage!**).
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **17,474 passing offline unit tests** across 160 test suites (**🏆 163 Tools · 17,474 Unit Tests — Wave-93 90th Milestone Stripe Churn & Dunning, US Sales Tax Nexus/EU VAT OSS, Multi-Cloud K8s FinOps & Enterprise MCP Firewall!**).
 
 ---
 
@@ -131,6 +131,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-219`** | **`$29`** | **AI Coding Agent Token Cost Governor, Prompt-Cache FinOps & Budget Circuit-Breaker Kit (Py + TS)** (26-Rule SARIF/HTML CLI + `--estimate-cost` & `--simulate-cache` + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls219-agent-finops-cache-mini`](./tools/tripwire-ls219-agent-finops-cache-mini) |
 | **`LS-220`** | **`$29`** | **🏆 220th Edition — SOC2 Type II, GDPR & HIPAA Compliance Evidence Collector & Audit Firewall Kit (Py + TS)** (28-Rule SARIF/HTML CLI + `--collect-evidence` & `--verify-chain` + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls220-soc2-gdpr-hipaa-mini`](./tools/tripwire-ls220-soc2-gdpr-hipaa-mini) |
 | **`LS-221`** | **`$19`** | **Stripe, Shopify & Etsy Multi-Channel Webhook Reconciliation, Chargeback Fraud & Tax Validation Kit (Py + TS)** (22-Rule SARIF/HTML CLI + `--reconcile-ledger` & `--score-fraud` + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls221-commerce-webhook-fraud-mini`](./tools/tripwire-ls221-commerce-webhook-fraud-mini) |
+| **`Product90`** | **`$12`** | **🏆 90th Edition — 2027 Stripe SaaS Churn Prevention & Dunning Automation Playbook (100 Rules + 22-Rule Python Audit Kit)** (MD/JSON/CSV 100% Parity + `--simulate-dunning`, `--verify-webhooks` & `--score-churn` + Dark-Gold HTML + PDF) | [**Storefront / Whop (`$12`) →**](https://whop.com/laabe-studio/) | [`tools/product90-stripe-churn-dunning-mini`](./tools/product90-stripe-churn-dunning-mini) |
+| **`LS-222`** | **`$29`** | **2027 US Sales Tax Nexus & EU VAT OSS Compliance Engine (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + 50-State & EU-27 Ruleset + `--check-nexus`, `--calc-eu-vat` & `--reconcile-filing` + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls222-us-tax-eu-vat-mini`](./tools/tripwire-ls222-us-tax-eu-vat-mini) |
+| **`LS-223`** | **`$29`** | **Multi-Cloud Kubernetes & FinOps Waste Hunter (AWS/GCP/Azure, Py + TS)** (28-Rule SARIF/HTML/CSV CLI + YAML/JSON Waste Hunter + USD ROI Quantifier + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls223-k8s-finops-waste-mini`](./tools/tripwire-ls223-k8s-finops-waste-mini) |
+| **`LS-224`** | **`$29`** | **Enterprise MCP Server & AI Agent Tool-Use Firewall (Py + TS)** (28-Rule SARIF/HTML/CSV CLI + Tool Poisoning/Rug-Pull Scanner + Secret Exfil/SSRF/Traversal Inspector + Py/TS Redactors + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls224-mcp-agent-firewall-mini`](./tools/tripwire-ls224-mcp-agent-firewall-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -151,6 +155,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.31.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.31.0) — **🏆 90th Product Milestone & Tier-1 Tax/K8s/MCP Suite (Wave-93 · 163 Tools / 17,474 PASS!)** adding 4 MIT Mini validators for `LS-222` (`UsTaxEuVat Mini`), `LS-223` (`K8sFinOpsWaste Mini`), `LS-224` (`McpAgentFirewall Mini`), and 🏆 `Product90` (`StripeChurnDunning Mini`) — **163 tools / 17,474/17,474 PASS**
   - [`v2.30.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.30.0) — **🏆 220th Edition & Tier-1 AI/Compliance Milestone (Wave-92 · 159 Tools / 16,750 PASS!)** adding 4 MIT Mini validators for `LS-219` (`AgentFinOpsCache Mini`), 🏆 `LS-220` (`Soc2GdprHipaa Mini`), `LS-221` (`CommerceWebhookFraud Mini`), and `Product89` (`PyNodeMemLeakAsync Mini`) — **159 tools / 16,750/16,750 PASS**
   - [`v2.29.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.29.0) — **🏆 HISTORIC 16,000+ Single-Repo Unit Tests Milestone (Wave-91 · 155 Tools / 16,054 PASS!)** adding 4 MIT Mini validators for `LS-216` (`MeshMtlsSpiffe Mini`), `LS-217` (`RagTenantInjection Mini`), `LS-218` (`K8sGpuFinOps Mini`), and `Product88` (`SqliteWalFts5Triage Mini`) — **155 tools / 16,054/16,054 PASS**
   - [`v2.28.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.28.0) — **🏆 HISTORIC 15,000+ Unit Tests Milestone (Wave-90 · 151 Tools / 15,366 PASS!)** adding 4 MIT Mini validators for `LS-213` (`SbomVexPinning Mini`), `LS-214` (`ApiGatewayRateLimit Mini`), `LS-215` (`Saml2SsoIdpAudit Mini`), and `Product87` (`CurlHttp2DnsTlsTriage Mini`) — **151 tools / 15,366/15,366 PASS**
@@ -345,6 +350,10 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 | 160 | **Soc2GdprHipaa Mini** | [`tools/tripwire-ls220-soc2-gdpr-hipaa-mini`](./tools/tripwire-ls220-soc2-gdpr-hipaa-mini) | `soc2_gdpr_hipaa_mini.py` | 174 PASS | 8-rule 220th Edition SOC2 Type II + GDPR + HIPAA BAA/DSAR/WORM log & SHA-256 evidence chain validator (`CMPM001`–`CMPM008`) + `--verify-chain` (companion to `$29 LS-220`) |
 | 161 | **CommerceWebhookFraud Mini** | [`tools/tripwire-ls221-commerce-webhook-fraud-mini`](./tools/tripwire-ls221-commerce-webhook-fraud-mini) | `commerce_webhook_fraud_mini.py` | 174 PASS | 8-rule Stripe/Shopify/Etsy raw-body HMAC, replay window, integer-cent reconciliation, chargeback fraud & EU VAT validator (`ECMM001`–`ECMM008`) + `--check-reconcile` (companion to `$19 LS-221`) |
 | 162 | **PyNodeMemLeakAsync Mini** | [`tools/product89-py-node-memleak-async-mini`](./tools/product89-py-node-memleak-async-mini) | `py_node_memleak_async_mini.py` | 174 PASS | 8-rule Python & Node.js V8 heap headroom, event-loop p99 lag, `MALLOC_ARENA_MAX`, `CLOSE_WAIT` & pooled client triage validator (`RTDM001`–`RTDM008`) + `--triage-incident` (companion to `$9 Product89`) |
+| 163 | **UsTaxEuVat Mini** | [`tools/tripwire-ls222-us-tax-eu-vat-mini`](./tools/tripwire-ls222-us-tax-eu-vat-mini) | `us_tax_eu_vat_mini.py` | 184 PASS | 8-rule US Sales Tax Economic Nexus & EU 27 VAT OSS rate/Reverse-Charge/integer-cent validator (`TAXNM001`–`TAXNM008`) + `--check-nexus` & `--calc-vat` (companion to `$29 LS-222`) |
+| 164 | **K8sFinOpsWaste Mini** | [`tools/tripwire-ls223-k8s-finops-waste-mini`](./tools/tripwire-ls223-k8s-finops-waste-mini) | `k8s_finops_waste_mini.py` | 184 PASS | 8-rule Multi-Cloud (AWS/GCP/Azure) Kubernetes idle pod, orphan PVC, GPU waste & FinOps ROI validator (`KFINM001`–`KFINM008`) + `--estimate-waste` (companion to `$29 LS-223`) |
+| 165 | **McpAgentFirewall Mini** | [`tools/tripwire-ls224-mcp-agent-firewall-mini`](./tools/tripwire-ls224-mcp-agent-firewall-mini) | `mcp_agent_firewall_mini.py` | 184 PASS | 8-rule Enterprise MCP Server & AI Agent tool allowlist, prompt injection, secret exfil, SSRF & traversal validator (`MCPFM001`–`MCPFM008`) + `--inspect-text` (companion to `$29 LS-224`) |
+| 166 | **StripeChurnDunning Mini** | [`tools/product90-stripe-churn-dunning-mini`](./tools/product90-stripe-churn-dunning-mini) | `stripe_churn_dunning_mini.py` | 172 PASS | 8-rule 🏆 90th Edition Stripe Smart Retries, 3DS2 SCA recovery, idempotent webhook ledger & MRR dunning validator (`SDUNM001`–`SDUNM008`) + `--simulate-dunning` (companion to `$12 Product90`) |
 
 ---
 
@@ -393,7 +402,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (16,750 Tests)
+## Running All Built-In Unit Test Suites (17,474 Tests)
 
 ```bash
 for d in tools/*; do
@@ -414,5 +423,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 159 utilities in this repository are released under the [MIT License](./LICENSE).
+All 163 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
