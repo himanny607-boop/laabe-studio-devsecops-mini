@@ -1,10 +1,10 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.24.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.25.0`)
 
-> **🚀 Wave-86 Milestone (`v2.24.0` — `LS-201` Multi-Region PostgreSQL Failover/PITR RPO=0 + `LS-202` Cloudflare Workers Edge WAF/RateLimit/BotShield + `LS-203` OAuth2/OIDC PKCE/Passkey/Session Revocation + `Product83` Nginx/HAProxy/Envoy TLS 1.3/HTTP3 502/504 Prod Triage 100-Ref)** · **135 Free MIT Utilities** · **12,686 / 12,686 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
+> **🏆 Wave-87 1,500-SKU Hall-of-Fame Milestone (`v2.25.0` — `LS-204` AWS IAM Least-Privilege & STS Cross-Account Boundary + `LS-205` GraphQL DepthLimit/BatchAttack/Field AuthZ + `LS-206` S3/R2 Presigned URL & KMS Leak Shield + `Product84` Docker Buildx/Compose/Container OOM Prod Triage 100-Ref)** · **139 Free MIT Utilities** · **13,350 / 13,350 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
 
-**135 free, MIT-licensed open-source developer & security utilities** (**134 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**139 free, MIT-licensed open-source developer & security utilities** (**138 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **12,686 passing offline unit tests** across 132 test suites (**🚀 135 Tools · 12,686 Unit Tests — Wave-86 Production DR, Edge WAF & Zero-Trust Auth Milestone!**).
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **13,350 passing offline unit tests** across 136 test suites (**🏆 139 Tools · 13,350 Unit Tests — Wave-87 1,500-SKU Hall-of-Fame Cloud IAM, GraphQL, Object Storage & Docker Triage Milestone!**).
 
 ---
 
@@ -107,6 +107,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-201`** | **`$29`** | **Multi-Region PostgreSQL Failover, PITR & RPO=0 Chaos DR Kit (Py + TS)** (26-Rule SARIF/HTML CLI + `--simulate-failover` & `--verify-pitr` + Patroni Quorum/WAL Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls201-pg-multiregion-dr-mini`](./tools/tripwire-ls201-pg-multiregion-dr-mini) |
 | **`LS-202`** | **`$24`** | **Cloudflare Workers Edge WAF, Dynamic RateLimit & BotShield Kit (Py + TS)** (24-Rule SARIF/HTML CLI + `--eval-request` WAF/Bot Simulator + Sliding-Window/HMAC Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls202-cf-edge-waf-botshield-mini`](./tools/tripwire-ls202-cf-edge-waf-botshield-mini) |
 | **`LS-203`** | **`$19`** | **OAuth2/OIDC PKCE, Passkey & Zero-Trust Session Revocation Audit Kit (Py + TS)** (22-Rule SARIF/HTML CLI + `--verify-pkce` & `--eval-session` + Token-Family Revoker Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls203-oauth-pkce-passkey-revoke-mini`](./tools/tripwire-ls203-oauth-pkce-passkey-revoke-mini) |
+| **`Product84`** | **`$9`** | **Docker Buildx, Compose, Container Network & OOM Prod Triage — 100-Ref + 20-Rule CLI & Dark-Gold Offline HTML** (MD/JSON/CSV 100% Parity + `--lookup` & `--triage-exit` + Zero-CDN HTML + PDF) | [**Storefront / Whop (`$9`) →**](https://whop.com/laabe-studio/) | [`tools/product84-docker-buildx-compose-triage-mini`](./tools/product84-docker-buildx-compose-triage-mini) |
+| **`LS-204`** | **`$29`** | **AWS IAM Least-Privilege, STS Cross-Account & Boundary Guard Kit (Py + TS)** (26-Rule SARIF/HTML CLI + `--simulate-escalation` & `--verify-trust` + Boundary/ExternalId Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls204-aws-iam-sts-boundary-mini`](./tools/tripwire-ls204-aws-iam-sts-boundary-mini) |
+| **`LS-205`** | **`$24`** | **GraphQL API DepthLimit, BatchAttack & Field AuthZ RateGuard Kit (Py + TS)** (24-Rule SARIF/HTML CLI + `--eval-query` Depth/Alias/AuthZ Firewall + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$24`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls205-graphql-depth-batch-authz-mini`](./tools/tripwire-ls205-graphql-depth-batch-authz-mini) |
+| **`LS-206`** | **`$19`** | **AWS S3 & Cloudflare R2 Presigned URL, KMS Encryption & Leak Shield Kit (Py + TS)** (22-Rule SARIF/HTML CLI + `--verify-presigned` Path/TTL/MIME Guard + Py/TS Starters + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$19`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls206-s3-r2-presigned-shield-mini`](./tools/tripwire-ls206-s3-r2-presigned-shield-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -127,6 +131,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.25.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.25.0) — **🏆 Wave-87 1,500-SKU Hall-of-Fame AWS IAM/STS, GraphQL, S3/R2 & Docker OOM Triage Milestone (139 Tools / 13,350 PASS!)** adding 4 MIT Mini validators for `LS-204` (`AwsIamStsBoundary Mini`), `LS-205` (`GraphQLDepthBatchAuthZ Mini`), `LS-206` (`S3R2PresignedShield Mini`), and `Product84` (`DockerBuildxComposeTriage Mini`) — **139 tools / 13,350/13,350 PASS**
   - [`v2.24.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.24.0) — **🚀 Wave-86 Multi-Region PG DR, Edge WAF, OAuth2/Passkey & Proxy TLS/HTTP3 Milestone (135 Tools / 12,686 PASS!)** adding 4 MIT Mini validators for `LS-201` (`PGMultiRegionDR Mini`), `LS-202` (`CFEdgeWAFBotShield Mini`), `LS-203` (`OAuthPKCEPasskeyRevoke Mini`), and `Product83` (`ProxyTlsHttp3Triage Mini`) — **135 tools / 12,686/12,686 PASS**
   - [`v2.23.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.23.0) — **🏆 Historic 12,000+ Unit Tests & `LS-200` 200th Dark-Gold Milestone (Wave-85 · 131 Tools / 12,026 PASS!)** adding 4 MIT Mini validators for `LS-198` (`GhaOidcSlsa Mini`), `LS-199` (`RedisValkeyStampedeGuard Mini`), `LS-200` (`AIAgentSandboxFirewall Mini` · 200th Milestone), and `Product82` (`PGExplainVacuumLockTriage Mini`) — **131 tools / 12,026/12,026 PASS**
   - [`v2.22.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.22.0) — **🏆 Wave-84 Release (127 Tools / 11,361 PASS — Crossing 30,000+ Network-Wide Unit Tests!)** adding 4 MIT Mini validators for `LS-195` (`K8sEbpfMicroSeg Mini`), `LS-196` (`BillingReconcileDunning Mini`), `LS-197` (`OTelCostPIIGuard Mini`), and `Product81` (`LinuxSystemdEbpfTriage Mini`) — **127 tools / 11,361/11,361 PASS**
@@ -291,6 +296,10 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 | 136 | **CFEdgeWAFBotShield Mini** | [`tools/tripwire-ls202-cf-edge-waf-botshield-mini`](./tools/tripwire-ls202-cf-edge-waf-botshield-mini) | `cf_edge_waf_botshield_mini.py` | 165 PASS | 8-rule Cloudflare Workers Edge WAF, Origin mTLS & BotShield validator (`CFWM001`–`CFWM008`) + `--eval-req` (companion to `$24 LS-202`) |
 | 137 | **OAuthPKCEPasskeyRevoke Mini** | [`tools/tripwire-ls203-oauth-pkce-passkey-revoke-mini`](./tools/tripwire-ls203-oauth-pkce-passkey-revoke-mini) | `oauth_pkce_passkey_revoke_mini.py` | 165 PASS | 8-rule OAuth 2.1 PKCE S256, WebAuthn Passkey & token-family revocation validator (`AUM001`–`AUM008`) + `--verify-pkce` (companion to `$19 LS-203`) |
 | 138 | **ProxyTlsHttp3Triage Mini** | [`tools/product83-proxy-tls-http3-triage-mini`](./tools/product83-proxy-tls-http3-triage-mini) | `proxy_tls_http3_triage_mini.py` | 165 PASS | 8-rule Nginx/HAProxy/Envoy TLS 1.3, HTTP/3 QUIC & 502/504 triage validator (`PXTM001`–`PXTM008`) + `--triage-5xx` (companion to `$9 Product83`) |
+| 139 | **AwsIamStsBoundary Mini** | [`tools/tripwire-ls204-aws-iam-sts-boundary-mini`](./tools/tripwire-ls204-aws-iam-sts-boundary-mini) | `aws_iam_sts_boundary_mini.py` | 166 PASS | 8-rule AWS IAM least-privilege, STS ExternalId & permission boundary validator (`IAMM001`–`IAMM008`) + `--check-boundary` (companion to `$29 LS-204`) |
+| 140 | **GraphQLDepthBatchAuthZ Mini** | [`tools/tripwire-ls205-graphql-depth-batch-authz-mini`](./tools/tripwire-ls205-graphql-depth-batch-authz-mini) | `graphql_depth_batch_authz_mini.py` | 166 PASS | 8-rule GraphQL query depth, alias/batch DoS & field AuthZ validator (`GQLM001`–`GQLM008`) + `--measure-depth` (companion to `$24 LS-205`) |
+| 141 | **S3R2PresignedShield Mini** | [`tools/tripwire-ls206-s3-r2-presigned-shield-mini`](./tools/tripwire-ls206-s3-r2-presigned-shield-mini) | `s3_r2_presigned_shield_mini.py` | 166 PASS | 8-rule AWS S3 / Cloudflare R2 public bucket, KMS & presigned TTL validator (`OBJM001`–`OBJM008`) + `--check-key` (companion to `$19 LS-206`) |
+| 142 | **DockerBuildxComposeTriage Mini** | [`tools/product84-docker-buildx-compose-triage-mini`](./tools/product84-docker-buildx-compose-triage-mini) | `docker_buildx_compose_triage_mini.py` | 166 PASS | 8-rule Docker Buildx, Compose & cgroup v2 OOM triage validator (`DKTM001`–`DKTM008`) + `--triage-exit` (companion to `$9 Product84`) |
 
 ---
 
@@ -339,7 +348,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (12,686 Tests)
+## Running All Built-In Unit Test Suites (13,350 Tests)
 
 ```bash
 for d in tools/*; do
@@ -360,5 +369,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 135 utilities in this repository are released under the [MIT License](./LICENSE).
+All 139 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
