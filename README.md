@@ -1,10 +1,10 @@
-# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.53.0`)
+# Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.54.0`)
 
-> **🏆 WAVE-115 `v2.53.0` 250+ TOOL MILESTONE (`251` Tools · `33,958` PASS · `LS-288` AWS/GCP Egress/NAT/Cross-AZ Cost Killer + `LS-289` GitHub Actions/GitLab CI/Docker Remote-Cache Runner Optimizer + 🏆 `LS-290` GDPR/CCPA/EU AI-Act DSAR Retention & Deletion Compliance Engine + `Product112` US B2B SaaS Partner, Agency Reseller & Affiliate 100 Program Playbook + Channel CLI)** · **251 Free MIT Utilities** · **33,958 / 33,958 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
+> **🏆 WAVE-116 `v2.54.0` 34,708-TEST & 255-TOOL MILESTONE (`255` Tools · `34,708` PASS · `LS-291` Okta/Entra SSO & SCIM Orphan SaaS-License Reclamation + `LS-292` Public API Rate-Limit, AI-Bot Scraping & Compute Cost-Shield + `LS-293` PostgreSQL/MySQL PgBouncer Pool & Read-Replica Scale Guard + `Product113` US B2B SaaS Webinar, Workshop & Virtual Summit 100 Conversion Playbook + ROAS CLI)** · **255 Free MIT Utilities** · **34,708 / 34,708 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
 
-**251 free, MIT-licensed open-source developer & security utilities** (**250 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
+**255 free, MIT-licensed open-source developer & security utilities** (**254 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
 
-Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **33,958 passing offline unit tests** across 248 test suites (**🏆 Wave-115 (`v2.53.0`): 251 Tools / 33,958 Unit Tests — Breaching 250+ Open-Source Utilities Milestone with Multi-Cloud Egress/NAT Cost Killer, CI Runner/Docker Cache Optimizer, DSAR/EU AI-Act Compliance Engine & B2B Partner/Channel CLI!**).
+Zero `pip install`. Zero telemetry. Zero network calls. **100% air-gapped ready** — verified with **34,708 passing offline unit tests** across 252 test suites (**🏆 Wave-116 (`v2.54.0`): 255 Tools / 34,708 Unit Tests — Okta/Entra SSO & SCIM Seat Reclamation, Public API Rate-Limit & AI-Bot Compute Shield, PostgreSQL/MySQL PgBouncer Pool & Replica Scale Guard & B2B Webinar/Summit ROAS CLI!**).
 
 ---
 
@@ -221,6 +221,10 @@ Want instant-impact, low-friction production packs for **Claude Code, Cursor, MC
 | **`LS-289`** | **`$29`** | **2027 GitHub Actions, GitLab CI & Docker Remote-Cache Runner Bill Optimizer (Py + TS)** (28-Rule Concurrency-Cancel/Buildx-Max/ARM64/Spot-ARC/30m-Timeout CLI + 16 CI Profiles + Runner Gate + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls289-ci-runner-cache-cost-mini`](./tools/tripwire-ls289-ci-runner-cache-cost-mini) |
 | **`LS-290` 🏆** | **`$29`** | **2027 GDPR, CCPA & EU AI-Act DSAR Data Retention & Automated Deletion Compliance Engine (Py + TS)** (28-Rule 30d-SLA/KMS-CryptoShred/Cascade-Delete/AI-Act-OptOut CLI + 16 Privacy Profiles + DSAR Gate + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls290-dsar-retention-compliance-mini`](./tools/tripwire-ls290-dsar-retention-compliance-mini) |
 | **`Product112`** | **`$12`** | **2027 US B2B SaaS Partner, Agency Reseller & Affiliate 100 Program Playbook + Channel CLI** (100 Playbooks JSON/CSV/MD + 22-Rule Channel CLI + Offline Explorer + 187 Tests + PDF) | [**Storefront / Whop (`$12`) →**](https://whop.com/laabe-studio/) | [`tools/product112-b2b-partner-channel-mini`](./tools/product112-b2b-partner-channel-mini) |
+| **`LS-291`** | **`$29`** | **2027 Okta/Entra SSO & SCIM Orphan SaaS-License Spend Reclamation Engine (Py + TS)** (28-Rule SCIM-15m/No-Local-Bypass/Dormant-30d/Shadow-OAuth CLI + 16 IdP Profiles + SCIM Gate + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls291-okta-entra-scim-reclaim-mini`](./tools/tripwire-ls291-okta-entra-scim-reclaim-mini) |
+| **`LS-292`** | **`$29`** | **2027 Public API Rate-Limit, AI-Bot Scraping & Compute Cost-Shield Engine (Py + TS)** (28-Rule Edge-TokenBucket/AI-Crawler-WAF/GraphQL-Cost/JA4-Gate CLI + 16 Shield Profiles + Bot Gate + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls292-api-ratelimit-bot-shield-mini`](./tools/tripwire-ls292-api-ratelimit-bot-shield-mini) |
+| **`LS-293`** | **`$29`** | **2027 PostgreSQL & MySQL PgBouncer Connection-Pool & Read-Replica Scale Guard (Py + TS)** (28-Rule TxPool/IdleInTx<=15s/ReplicaLag<=500ms/DDL-Lock<=5s CLI + 16 DB Profiles + Pool Gate + Zero-CDN Workbench + PDF) | [**Storefront / Whop (`$29`) →**](https://laabe-studio.pages.dev/) | [`tools/tripwire-ls293-pgbouncer-replica-scale-mini`](./tools/tripwire-ls293-pgbouncer-replica-scale-mini) |
+| **`Product113`** | **`$12`** | **2027 US B2B SaaS Webinar, Workshop & Virtual Summit 100 Conversion Playbook + ROAS CLI** (100 Playbooks JSON/CSV/MD + 22-Rule ROAS CLI + Offline Explorer + 187 Tests + PDF) | [**Storefront / Whop (`$12`) →**](https://whop.com/laabe-studio/) | [`tools/product113-webinar-summit-roas-mini`](./tools/product113-webinar-summit-roas-mini) |
 
 ### Wave-68 AI Developer Flagship Pro & 150th Edition Dark-Gold Milestone (`$99–$129`)
 
@@ -241,6 +245,7 @@ Explore all `$9–$29` Tripwire Packs & **150 Live Stripe Pro Editions** at **[h
 - **Cyber-Noir Interactive Arcade (58 Offline HTML5 Games)**: https://himanny607-boop.github.io/laabe-studio-cyber-noir-arcade/
 - **KDP Technical Book Companion Code Labs (70 Hardcore DevSecOps Books · 9,078 Tests)**: https://github.com/himanny607-boop/laabe-studio-devsecops-book-labs
 - **Deterministic Offline `.zip` Release Bundles**:
+  - [`v2.54.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.54.0) — **🏆 Wave-116 34,708-Test & 255-Tool Milestone (`255` Tools · `252` Suites · `34,708` PASS)!** adding 4 MIT Mini validators for `LS-291` (`SsoScimReclaim Mini`), `LS-292` (`ApiRatelimitBotShield Mini`), `LS-293` (`PgBouncerReplicaScale Mini`), and `Product113` (`SaasWebinarSummitRoas Mini`) — **255 tools / 34,708/34,708 PASS**
   - [`v2.53.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.53.0) — **🏆 Wave-115 250+ Tool Milestone (`251` Tools · `248` Suites · `33,958` PASS)!** adding 4 MIT Mini validators for `LS-288` (`CloudEgressNatCost Mini`), `LS-289` (`CiRunnerCacheCost Mini`), 🏆 `LS-290` (`DsarRetentionCompliance Mini`), and `Product112` (`SaasPartnerChannel Mini`) — **251 tools / 33,958/33,958 PASS**
   - [`v2.52.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.52.0) — **🏆 Wave-114 33,208-Test & 247-Tool Milestone!** adding 4 MIT Mini validators for `LS-285` (`WarehouseBiCostKiller Mini`), `LS-286` (`RagAccuracyCitationGuard Mini`), `LS-287` (`TerraformIamDrift Mini`), and `Product111` (`SaasPricingArpu Mini`) — **247 tools / 33,208/33,208 PASS**
   - [`v2.51.0`](https://github.com/himanny607-boop/laabe-studio-devsecops-mini/releases/tag/v2.51.0) — **🏆 Wave-113 32,458-Test & 243-Tool Milestone (2,000+ SKU Era)!** adding 4 MIT Mini validators for `LS-282` (`Soc2Iso27001Evidence Mini`), `LS-283` (`K8sGpuBinpack Mini`), `LS-284` (`PspDunningChargeback Mini`), and `Product110` (`SaasAbmDemo Mini`) — **243 tools / 32,458/32,458 PASS**
@@ -577,7 +582,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product55-cloud-finops-mini/cloud_fin
 PYTHONDONTWRITEBYTECODE=1 python3 -B tools/product35-mcpshield-mini/mcpshield_mini.py --help
 ```
 
-## Running All Built-In Unit Test Suites (33,958 Tests)
+## Running All Built-In Unit Test Suites (34,708 Tests)
 
 ```bash
 for d in tools/*; do
@@ -598,5 +603,5 @@ Need expanded **25–45+ enterprise rules per scanner**, **SARIF 2.1.0 GitHub Co
 
 ## License
 
-All 251 utilities in this repository are released under the [MIT License](./LICENSE).
+All 255 utilities in this repository are released under the [MIT License](./LICENSE).
 Copyright © QuanTong Master Inc (Laabe Studio).
