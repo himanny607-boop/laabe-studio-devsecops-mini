@@ -1,5 +1,13 @@
 # Laabe Studio — Complete DevSecOps, Cloud, FinOps & AI Mini CLI Suite (`v2.60.0`)
 
+<!-- LAABE_GH_CONVERSION_BANNER_V1 -->
+> **🎁 Limited-Time Launch Event (30% OFF) & 772 Free Browser Tools by Laabe Studio**
+> - 🛠️ **772 Zero-Login Local Calculators** (1099/S-Corp Tax, AI FinOps, SaaS Pricing, Cashflow): **[Try Free Online →](https://himanny607-boop.github.io/laabe-studio-site/tools/?utm_source=github&utm_medium=readme_banner&utm_campaign=launch30)**
+> - 🛍️ **30% OFF Editable Excel / Google Sheets & Printable Business Kits** (Instant Download on Etsy): **[Shop 30% OFF →](https://www.etsy.com/shop/LaabeStudio?coupon=NEWYEAR2027&utm_source=github&utm_medium=readme_banner&utm_campaign=launch30)**
+> - 🚀 **1,770+ Pro Toolkits & Commercial Bundles** (20% OFF with code `NEWYEAR2027`): **[Browse Whop Store →](https://whop.com/laabe-studio/?utm_source=github&utm_medium=readme_banner&utm_campaign=launch30)**
+> - 📬 **Weekly Engineering & Solopreneur Briefings**: **[Subscribe on Substack →](https://laabestudio.substack.com/)**
+
+
 > **🏆 WAVE-122 `v2.60.0` `LS-309` 100,000+ COMBINED DUAL-REPO TEST MILESTONE (`279` Tools · `39,208` PASS · `276` Suites + `book-labs 61,004` = `100,212` Combined Tests!! · `LS-309` Enterprise Cloud, AI & DevSecOps Platform Consolidation Master FinOps Engine + `LS-310` Zero-Downtime Postgres/MySQL Schema Migration & Table-Lock Outage Guard + `LS-311` B2B SaaS Security Questionnaire, Trust-Center & Enterprise RFP Velocity Engine + `Product119` US B2B SaaS Annual Price-Increase, Grandfathering & NRR Expansion 100 Playbook + CLI)** · **279 Free MIT Utilities** · **39,208 / 39,208 Offline Unit Tests PASS** · **Zero Dependencies · Zero Telemetry**
 
 **279 free, MIT-licensed open-source developer & security utilities** (**278 single-file, zero-dependency Python 3.11+ offline CLIs** + **1 Local AI Solopreneur Quickstart Kit**) released by **Laabe Studio** (QuanTong Master Inc).
